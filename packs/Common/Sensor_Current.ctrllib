@@ -1,0 +1,11 @@
+{
+ "format": "ctrlboard-library",
+ "version": 1,
+ "units": "nm",
+ "footprints": [
+
+ ],
+ "symbols": [
+  {"fields":{"datasheet":"http://www.allegromicro.com/~/media/Files/Datasheets/ACS712-Datasheet.ashx?la=en","source":"ctrlLIBRARY, KiCAD"},"footprint":"SOIC-8_3.9x4.9mm_P1.27mm","graphics":[{"filled":false,"rect":[-7620000,7620000,7620000,-7620000]}],"name":"ACS712","pins":[{"angle":0,"at":[-10160000,5080000],"length":2540000,"name":"IP-","number":"3","type":"passive"},{"angle":0,"at":[-10160000,5080000],"hidden":true,"length":2540000,"name":"IP-","number":"4","type":"passive"},{"angle":90,"at":[-5080000,-10160000],"length":2540000,"name":"VCC","number":"8","type":"power_in"},{"angle":90,"at":[-2540000,-10160000],"length":2540000,"name":"VIOUT","number":"7","type":"output"},{"angle":90,"at":[0,-10160000],"length":2540000,"name":"GND","number":"5","type":"power_in"},{"angle":90,"at":[5080000,-10160000],"length":2540000,"name":"FILTER","number":"6","type":"passive"},{"angle":180,"at":[10160000,5080000],"length":2540000,"name":"IP+","number":"1","type":"passive"},{"angle":180,"at":[10160000,5080000],"hidden":true,"length":2540000,"name":"IP+","number":"2","type":"passive"}],"prefix":"U","value":"ACS712"}
+ ]
+}

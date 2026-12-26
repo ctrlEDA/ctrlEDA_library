@@ -1,0 +1,6 @@
+Driver_GaN: symbols, footprints and 3D models ctrlEDA, GPL-3.0, after the datasheets. The PSpice model of the LMG1210
+(SNOM677) remains the property of Texas Instruments, all rights reserved.
+
+Transistor_GaN_EPC: footprints, symbols, 3D models and SPICE models of EPC (Efficient Power Conversion), from its Altium
+and KiCad libraries and its page Device Models. EPC reserves the copyright; its site gives no express permission to pass
+them on.

@@ -1,0 +1,11 @@
+{
+ "format": "ctrlboard-library",
+ "version": 1,
+ "units": "nm",
+ "footprints": [
+
+ ],
+ "symbols": [
+  {"fields":{"datasheet":"http://pdf.datasheetcatalog.com/datasheet/PowerInnovations/mXyzrtvs.pdf","description":"5A Ion, 400-800V Voff, Silicon Controlled Rectifier (Thyristor), TO-220","keywords":"thyristor","source":"ctrlLIBRARY, KiCAD"},"footprint":"TO-220-3_Vertical","graphics":[{"line":[-1270000,1270000,1270000,1270000]},{"line":[1270000,1270000,0,-1270000]},{"line":[0,-1270000,-1270000,1270000]},{"line":[-1270000,-1270000,1270000,-1270000]},{"line":[-1270000,-2540000,-635000,-1270000]},{"line":[0,-2540000,0,2540000]}],"name":"Thyristor","pins":[{"angle":0,"at":[-3810000,-2540000],"length":2540000,"name":"G","number":"3","type":"input"},{"angle":270,"at":[0,3810000],"length":2540000,"name":"A","number":"2","type":"passive"},{"angle":90,"at":[0,-3810000],"length":2540000,"name":"K","number":"1","type":"passive"}],"prefix":"Q","value":"Thyristor"}
+ ]
+}
