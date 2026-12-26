@@ -10,6 +10,7 @@ Every pack carries the licence terms. A kind no group names goes into "Würth El
 import hashlib
 import json
 import os
+import subprocess
 import sys
 
 LICENCE = "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)"
@@ -67,6 +68,11 @@ def main():
         if mine:
             packs.append({"id": pack_id, "title": title, "description": description, "license": LICENCE, "version": version, "files": paper + mine})
             print(f"{pack_id}: {len(mine)} files, {sum(f['size'] for f in mine) / 1e6:.1f} MB")
+    if sys.argv[2] != "--regroup":   # what the packs hold, for the search in the program
+        parts = os.path.join(os.path.dirname(os.path.abspath(index)), "parts.json")
+        for pack in packs:
+            libraries = [os.path.join(folder, f["name"]) for f in pack["files"] if f["name"].endswith(".ctrllib")]
+            subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "make_parts.py"), parts, pack["id"], *libraries], check=True)
     data["packs"] = sorted([p for p in data["packs"] if not p["id"].startswith("Wurth_")] + packs, key=lambda p: p["title"].lower())
     with open(index, "w", encoding="utf-8") as handle:
         json.dump(data, handle, ensure_ascii=False, indent=1)
