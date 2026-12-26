@@ -1,0 +1,3 @@
+Parts of Würth Elektronik eiSos GmbH & Co. KG collected in the projects of Pavol Krnáč: symbols, footprints and 3D models.
+The 3D models remain the property of Würth Elektronik eiSos and stay under its licence terms.
+The parts are converted to the format of ctrlEDA; they are not the original files of the manufacturer.

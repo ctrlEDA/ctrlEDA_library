@@ -1,0 +1,11 @@
+{
+ "format": "ctrlboard-library",
+ "version": 1,
+ "units": "nm",
+ "footprints": [
+
+ ],
+ "symbols": [
+  {"fields":{"description":"DC Motor, alternative symbol","keywords":"DC Motor","source":"ctrlLIBRARY, Motor"},"graphics":[{"line":[-1270000,2540000,-1270000,3302000]},{"line":[-1270000,3302000,1270000,3302000]},{"line":[1270000,3302000,1270000,2540000]},{"line":[-1270000,-3048000,-1270000,-3810000]},{"line":[-1270000,-3810000,1270000,-3810000]},{"line":[1270000,-3810000,1270000,-3048000]},{"circle":[0,-254000,2971800],"filled":false},{"line":[0,3302000,0,3810000]}],"name":"DC_motor","pins":[{"angle":270,"at":[0,6350000],"length":2540000,"name":"-","number":"1","type":"passive"},{"angle":90,"at":[0,-6350000],"length":2540000,"name":"+","number":"2","type":"passive"}],"prefix":"M","value":"DC_motor"}
+ ]
+}

@@ -1,0 +1,14 @@
+ctrlLIBRARY, Common - symbols, footprints and 3D models for ctrlEDA
+Copyright (c) Pavol Krnáč
+
+Licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt the library for any purpose, also commercially, as long as you give
+credit to its author and say whether you changed it.
+
+Parts taken from other libraries keep their licences: those of the KiCad libraries CC-BY-SA 4.0
+with the design exception, 3D models of manufacturers the terms of the manufacturer. The fields
+"license" and "source" of a part say so where they are filled in.
+
+Names of parts and of their makers are used only to say which part a footprint or a model is for.

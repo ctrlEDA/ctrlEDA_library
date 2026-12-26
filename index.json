@@ -2,281 +2,1091 @@
  "format": 1,
  "packs": [
   {
-   "id": "fabrika",
-   "title": "fabrika - parts of Pavol Krnáč",
-   "description": "Connectors, ESP modules, passives, power parts, enclosures and more, with 3D models",
+   "id": "Common",
+   "title": "Common parts",
+   "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.10",
+   "version": "2026.12.26",
    "files": [
     {
-     "name": "LICENSE.txt",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/LICENSE.txt",
-     "size": 557,
-     "sha256": "a410f9668a39b29eb57ef008b17749f37f2561299d49f9059e8121117e4da70e"
+     "name": "Amplifier_Audio.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Amplifier_Audio.ctrllib",
+     "size": 3997,
+     "sha256": "19d58e2dbd960493c52fdfa5678f61dbd42732457476a4c41d1ff0a759831d93"
     },
     {
-     "name": "fab_ANT.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_ANT.ctrllib",
-     "size": 2781,
-     "sha256": "52d23272d6873f65b0f4e9f92c4a02ba12803f70d4835a1b9f9fb0550533a7d6"
+     "name": "Amplifier_Operational.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Amplifier_Operational.ctrllib",
+     "size": 7569,
+     "sha256": "5c5406596f3df6f9b515a1fe27ce2ebba9b8d01e858b74ab194c1ea391a9e194"
     },
     {
-     "name": "fab_ANT.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_ANT.ctrlmodels",
+     "name": "Analog_ADC.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Analog_ADC.ctrllib",
+     "size": 3049,
+     "sha256": "3f18b56639bffcc9b89dfbacd19ec1a593c821021b21b2224b9b0701bfc9bfc6"
+    },
+    {
+     "name": "Analog_DAC.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Analog_DAC.ctrllib",
+     "size": 2738,
+     "sha256": "e121f9a569945356c5311162f8146ad48bb60ea0ddd7dc8542316c9541afeac8"
+    },
+    {
+     "name": "Antenna.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Antenna.ctrllib",
+     "size": 8091,
+     "sha256": "3fc0123a8658dc9eed8a1963fad9a2ba2b1f1237fd7271c55f13954db6e91700"
+    },
+    {
+     "name": "Antenna.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Antenna.ctrlmodels",
      "size": 9904,
      "sha256": "014313578cecc7267eca0dd405c2df5775a211c2bec0e9383cf89e81e5488097"
     },
     {
-     "name": "fab_C.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_C.ctrllib",
-     "size": 49499,
-     "sha256": "c0ba6e9fae651990da570a0863c7d66d5131b5b49d8c2a3e2ae0e281a8f0cf26"
+     "name": "Battery.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Battery.ctrllib",
+     "size": 10069,
+     "sha256": "34fba2b394a06e6be25bc7d5cc3e395e5856193735d8148308b6e86b95b2d235"
     },
     {
-     "name": "fab_C.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_C.ctrlmodels",
-     "size": 37152,
-     "sha256": "139295b35b993633b2c738f96de0661824252153ce34515b8c3dff178a6aa424"
+     "name": "Battery.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Battery.ctrlmodels",
+     "size": 20525,
+     "sha256": "8f0de1bfdd2472ac3a1f0d055013e82b8a414f23e68573e033aa2f02d3bcf58a"
     },
     {
-     "name": "fab_CON.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_CON.ctrllib",
-     "size": 1079210,
-     "sha256": "2a555e44f7b68206c4bf1a09ec575f86a0864d0beaacfc3a02bb229c9fb38cda"
+     "name": "Battery_Management.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Battery_Management.ctrllib",
+     "size": 17278,
+     "sha256": "c6681a451fcbdb169af85fbd9839ab2e8ae3cfeb1c7dc16199ff76e1afe123d7"
     },
     {
-     "name": "fab_CON.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_CON.ctrlmodels",
-     "size": 7474555,
-     "sha256": "1ddf70078c02150819f1a2f76a85d26812cb90494d82ac8acce86f02921a8a38"
+     "name": "Battery_Management.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Battery_Management.ctrlmodels",
+     "size": 33022,
+     "sha256": "9cf3d5c0cdca0bfe2842814d704c94ff9bfdff33747e11d6ff6788b60aab32b8"
     },
     {
-     "name": "fab_C_Pol.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_C_Pol.ctrllib",
-     "size": 15676,
-     "sha256": "00c37e10f69377fc76d211b8a438863550dce916c14bae7b8993b13a11098dd0"
+     "name": "Capacitor.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Capacitor.ctrllib",
+     "size": 65974,
+     "sha256": "61cc57df857e8a00041bab73dab750f44d50389f6c7de7501ce280cb3de45b3d"
     },
     {
-     "name": "fab_C_Pol.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_C_Pol.ctrlmodels",
-     "size": 187821,
-     "sha256": "2f49c1c94571588e17bd93236d7e6fcfda485e75d8cfba78300a94a6a3e05b0c"
+     "name": "Capacitor.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Capacitor.ctrlmodels",
+     "size": 79583,
+     "sha256": "526eadd281e4049462e3cf07247957a73d2ed0b62326276dd0b41df8b973b86b"
     },
     {
-     "name": "fab_D.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_D.ctrllib",
-     "size": 80246,
-     "sha256": "b957e58c1cda31532c9d76d1b0f4285e808e54002dfaee96c006c6dd97e74047"
+     "name": "Capacitor_Polarized.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Capacitor_Polarized.ctrllib",
+     "size": 95319,
+     "sha256": "158a4f3bd0976bfe60b652fe62cf345430bbc06ad301fabb2f96bb5d3fcbbb32"
     },
     {
-     "name": "fab_D.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_D.ctrlmodels",
-     "size": 79479,
-     "sha256": "9bfb58931b7afa26c3778e775d44aef3d51dae4d5c6cb1da69c2730a6e0b3027"
+     "name": "Capacitor_Polarized.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Capacitor_Polarized.ctrlmodels",
+     "size": 377626,
+     "sha256": "6acf1bccc83a182578b725281a03a12d7ee16d607fc3ebdbc217dea13390f575"
     },
     {
-     "name": "fab_EMech.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_EMech.ctrllib",
-     "size": 4409,
-     "sha256": "8023a175c90adf29b220d473d0300945658d7131a283a059e55eff62170ae580"
+     "name": "Connector.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector.ctrllib",
+     "size": 25888,
+     "sha256": "3a52c258f818d7a18c870e6215c870af23d6fd65104ced3debdab928bdc6f8ad"
     },
     {
-     "name": "fab_EMech.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_EMech.ctrlmodels",
-     "size": 8487,
-     "sha256": "6e4c093aa27b5c7a42d8c0658f768826dc99d8824d1c0d87504aa4ae1781e48a"
+     "name": "Connector_Card.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_Card.ctrllib",
+     "size": 28788,
+     "sha256": "66204dc0ff0bb4c988fc9cd323f25cc758a83317f8ad4a2970dfa84edb424384"
     },
     {
-     "name": "fab_ENCLOSURE.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_ENCLOSURE.ctrllib",
-     "size": 87407,
-     "sha256": "fffbb8e9ef2b61d039f87179d388abad31ab0354d822a8ceb3a30410cd670b0f"
+     "name": "Connector_Card.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_Card.ctrlmodels",
+     "size": 156767,
+     "sha256": "af5fe4e3fdbf61ab38f4eadd41dd17b646131d9da14661213168d26bdea8c937"
     },
     {
-     "name": "fab_ENCLOSURE.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_ENCLOSURE.ctrlmodels",
-     "size": 4592744,
-     "sha256": "28b3360bbe79f963d2ddc9351313c200c235d18ddfd34c8797fbcadf0792201a"
+     "name": "Connector_Ethernet.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_Ethernet.ctrllib",
+     "size": 90708,
+     "sha256": "a2642807f944213cd0ae445572be6dcc6375b4c486056fcdd71938f5af59c749"
     },
     {
-     "name": "fab_ESP.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_ESP.ctrllib",
-     "size": 443880,
-     "sha256": "9bd99489edd1fe7988afab1a565c43ef67e1de04e46848037dad90af83123215"
+     "name": "Connector_Ethernet.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_Ethernet.ctrlmodels",
+     "size": 413994,
+     "sha256": "016de90bee4c67ac2c2e8a1d51cb6b242c8f19c258911e1c1ba0d6ffcb88855c"
     },
     {
-     "name": "fab_ESP.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_ESP.ctrlmodels",
-     "size": 10560180,
-     "sha256": "89be9bba20d1e60d657de0d96a06b4876acca40bacc38c2de5a416fe485101e7"
+     "name": "Connector_FPC.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_FPC.ctrllib",
+     "size": 54836,
+     "sha256": "705720da9083b646fe73c0f440242f03d85f9ae4f76ca0a15021d892df391832"
     },
     {
-     "name": "fab_F.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_F.ctrllib",
-     "size": 2684,
-     "sha256": "56a8e6f24aff7ad5fc21a1d3f329812d993f46c41610b51c45098ea853b7d7d9"
+     "name": "Connector_FPC.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_FPC.ctrlmodels",
+     "size": 762654,
+     "sha256": "e1389d54b4e38f346be8de120834d143c376fa366f6e5bc0240e543e56d63773"
     },
     {
-     "name": "fab_F.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_F.ctrlmodels",
-     "size": 25489,
-     "sha256": "ce8ee4c6ddb0bddde6412069ed46d215f1d6d5894bfcacf9f95a0711d99c78d6"
+     "name": "Connector_PinHeader.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_PinHeader.ctrllib",
+     "size": 157539,
+     "sha256": "fcb249d6eedcae982fbac7f378a45059c9ecb285e968fe152a97a2c2fc264a72"
     },
     {
-     "name": "fab_IC.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_IC.ctrllib",
-     "size": 15515,
-     "sha256": "18b02a00f852878bbb984e7d21aefbc77a582ae0170cd36c958935a4458f5a80"
+     "name": "Connector_PinHeader.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_PinHeader.ctrlmodels",
+     "size": 101054,
+     "sha256": "555ca1241799abc7ffd7a734e434db882271337b2fc6a44edfa25f2df76473c6"
     },
     {
-     "name": "fab_IC.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_IC.ctrlmodels",
-     "size": 90650,
-     "sha256": "50a5461ac29cc9ca4c51dfdb543fa95a2af1ad77eeb41fc657ebab3504ca0ed6"
+     "name": "Connector_Terminal.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_Terminal.ctrllib",
+     "size": 37679,
+     "sha256": "f0b9efbfccd90838b58516b99d326b891248071eb836b537733c3e1a2e5d3512"
     },
     {
-     "name": "fab_L.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_L.ctrllib",
-     "size": 22234,
-     "sha256": "5ff51a498d1cb9980f7181f02381ef81de9caccb53cb0de9afdf7455a5160029"
+     "name": "Connector_Terminal.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_Terminal.ctrlmodels",
+     "size": 188553,
+     "sha256": "07aa73db16f19948d5387d418c23c5985e791f33ac68e7c4d626222297887a4f"
     },
     {
-     "name": "fab_L.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_L.ctrlmodels",
-     "size": 441213,
-     "sha256": "abf161a3a4a107052bbe40d35623bbdefd041d0254c616ecddca4c1aca86bbea"
+     "name": "Connector_USB.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_USB.ctrllib",
+     "size": 51692,
+     "sha256": "ea318cc7109112efbca811ebd60c416bd75b7fabf0137bc3021c289c31526826"
     },
     {
-     "name": "fab_PS.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_PS.ctrllib",
-     "size": 1938,
-     "sha256": "6ee1ea8c2a4fb160bd702839da1e1bc5ced57f2a33caf877023b3a9436251237"
+     "name": "Connector_USB.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_USB.ctrlmodels",
+     "size": 440317,
+     "sha256": "47341401c42b3624fc3a58e8b30b2bda826a0c9dd700be6944acecbe7f3e2d35"
     },
     {
-     "name": "fab_PS.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_PS.ctrlmodels",
-     "size": 35076,
-     "sha256": "fa9e2f990edcc0c91c6e344c90643fcb828b46ea697b8c9c13c740bd5ea2a7bb"
+     "name": "Converter_ACDC.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Converter_ACDC.ctrllib",
+     "size": 8055,
+     "sha256": "44e6a89a23fa99d1204bc083bf80c88e6b7295c116f5d31379189b032287306b"
     },
     {
-     "name": "fab_R.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_R.ctrllib",
-     "size": 88685,
-     "sha256": "7ffe503a54a75db574d47e1f3724c738c1bfe6b2da3278058ce3541bb2b70299"
+     "name": "Converter_ACDC.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Converter_ACDC.ctrlmodels",
+     "size": 40891,
+     "sha256": "a07c7132576a780c65f1c6bafbe69601c7ac25843513dab85b2f1a15d5af871b"
     },
     {
-     "name": "fab_R.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_R.ctrlmodels",
-     "size": 136063,
-     "sha256": "4fb75aad8cfba39ec2b01990282008204d5c4fa10029ce9c75485469d29db336"
+     "name": "Converter_DCDC.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Converter_DCDC.ctrllib",
+     "size": 5160,
+     "sha256": "e2c50007310d4d82eb28ff0468661d8733ea3fcb297978746ece848770e3eb92"
     },
     {
-     "name": "fab_S.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_S.ctrllib",
-     "size": 20925,
-     "sha256": "5a64cacd5dba119388f00c76b7f88d95372e6af805baa299ce5f3a7eea0f014d"
+     "name": "Converter_DCDC.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Converter_DCDC.ctrlmodels",
+     "size": 92316,
+     "sha256": "43676c7b552d052bb240203bec8da6624491d09803f60aa48c8654cab9cfe789"
     },
     {
-     "name": "fab_SSR.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_SSR.ctrllib",
-     "size": 17531,
-     "sha256": "812e4d473ed1e0d11d0674a02acab53bbe250f8990cdb54b3e6f9c67061a30ee"
+     "name": "Crystal.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Crystal.ctrllib",
+     "size": 16967,
+     "sha256": "8568a0d7b9e84f98170b4c4606f153afb0a99f7fee08a64c976b1554054e7c86"
     },
     {
-     "name": "fab_SSR.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_SSR.ctrlmodels",
-     "size": 27244,
-     "sha256": "cb49358ea4fef8160362468879854e43a7b5c9b67d5c256e6eee6fb14db10869"
-    },
-    {
-     "name": "fab_SUN.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_SUN.ctrllib",
-     "size": 4749,
-     "sha256": "e7917fa0be034105f4bf2b9888247bc5435e741f9178575ab5aa47b119941246"
-    },
-    {
-     "name": "fab_SUN.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_SUN.ctrlmodels",
-     "size": 3540,
-     "sha256": "c8f9284ecf32f6ebccd92f1179c34a1e873b959a82f766b837668528744c490a"
-    },
-    {
-     "name": "fab_SW.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_SW.ctrllib",
-     "size": 7254,
-     "sha256": "3de6cedbff8f020e1018487e087ff0af7681038fbc114aa5111152a96236508f"
-    },
-    {
-     "name": "fab_SW.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_SW.ctrlmodels",
-     "size": 115033,
-     "sha256": "fdd3ade1189fc94ebfd798a68081a397c7314f364696769758bb8280ec90d5c4"
-    },
-    {
-     "name": "fab_T.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_T.ctrllib",
-     "size": 31822,
-     "sha256": "fe47e9981335bbaab13d0d344f6b23f065d9d2bf4dbcdb8e3ed8425b12ea5c60"
-    },
-    {
-     "name": "fab_T.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_T.ctrlmodels",
-     "size": 47533,
-     "sha256": "8ee392d836a8693a59d7c1115dcacbe0d50e3de0c0548adb8ab8bd6735378b3a"
-    },
-    {
-     "name": "fab_U.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_U.ctrllib",
-     "size": 367963,
-     "sha256": "4a664f4da3bfbfca1f8a14419db74ae0403d05cfae177fe55125eaf5c65ea047"
-    },
-    {
-     "name": "fab_U.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_U.ctrlmodels",
-     "size": 1711670,
-     "sha256": "35cbb4f9ec717852ad0c4dcaae8db4cbb0d2d1859129181389b752e9a50fefe4"
-    },
-    {
-     "name": "fab_X.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_X.ctrllib",
-     "size": 8246,
-     "sha256": "07ac82e3e762d08580cd389bb3dfbe8100a5a6c696ad042ff7710504f73f00c2"
-    },
-    {
-     "name": "fab_X.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_X.ctrlmodels",
+     "name": "Crystal.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Crystal.ctrlmodels",
      "size": 51398,
      "sha256": "f837f18ca247ca62e37940370b70ee6c049a3fb2a4ab6ff90bce240114bbe057"
     },
     {
-     "name": "fab_hydraulics.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_hydraulics.ctrllib",
-     "size": 76927,
-     "sha256": "ca074162653669c7511af1e90df2265385e6f32524fc387e315e813879c9602c"
+     "name": "Diode.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Diode.ctrllib",
+     "size": 73320,
+     "sha256": "f9b76d7ea0b5029cd46f2b18430ebfc83ffea320053b95dc2cad03a15bb3b265"
     },
     {
-     "name": "fab_zvt.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_zvt.ctrllib",
-     "size": 33900,
-     "sha256": "b9a00951c4bcb24dc1eca5f25baf44a4bf32d484bf2697de4d1cfd6c30908408"
+     "name": "Diode.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Diode.ctrlmodels",
+     "size": 44580,
+     "sha256": "cc5e89b9e4f711a4742f9959456cc616d71ee559d2c9ca527d4dc94715e27330"
     },
     {
-     "name": "fab_zvt.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fab_zvt.ctrlmodels",
-     "size": 6416748,
-     "sha256": "1cee426a77789f3732fed374ab2aa11f8a2a71caa4571b29cf4b0758ce95888c"
+     "name": "Diode_TVS.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Diode_TVS.ctrllib",
+     "size": 33714,
+     "sha256": "4edd93e8ee43010c5d8b66ff028467161243511aaf16b801d9eb73a2af383fcf"
     },
     {
-     "name": "fabrika_lib.ctrllib",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fabrika_lib.ctrllib",
-     "size": 773913,
-     "sha256": "53f25e8103dfe5f0e0f406f3957fc3bc835da5abfef8526d18c0bba96860512a"
+     "name": "Diode_TVS.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Diode_TVS.ctrlmodels",
+     "size": 13260,
+     "sha256": "b5b0d20092d653f3e9108909bcbaf7283713d8a37f2653f418e08b49b6bf603f"
     },
     {
-     "name": "fabrika_lib.ctrlmodels",
-     "url": "https://raw.githubusercontent.com/palo-krnac/ctrlBOARD-libraries/main/packs/fabrika/fabrika_lib.ctrlmodels",
-     "size": 7743532,
-     "sha256": "cf8d74d0aaa899a00ceac0bdae8649a485830d7827317722bff1abbb7a0a873c"
+     "name": "Diode_Zener.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Diode_Zener.ctrllib",
+     "size": 7694,
+     "sha256": "12fc3799551c4f5db07c6c5a2a248294291f853789a731db5eef3dd1e95a1d8e"
+    },
+    {
+     "name": "Driver_Display.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Driver_Display.ctrllib",
+     "size": 29176,
+     "sha256": "d4e5007f33d1af7e00a7abcd911a48d8e0c16f1cd5bfa492815dc5113df41180"
+    },
+    {
+     "name": "Driver_FET.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Driver_FET.ctrllib",
+     "size": 6599,
+     "sha256": "e4d7576e8eb4ba71e728d2924c55717a928ac0119df687db8809d615064607de"
+    },
+    {
+     "name": "Driver_Motor.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Driver_Motor.ctrllib",
+     "size": 26729,
+     "sha256": "54e97ad682a2fd6cca5a09b3965f602be2de429c372efecb6b06b63400b8e0a4"
+    },
+    {
+     "name": "ESP32_MCU.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/ESP32_MCU.ctrllib",
+     "size": 17361,
+     "sha256": "4f48d20701a690ad38c34a07f013d5e10bc89c0d3aa4fa5d7ee20e1c1c71597b"
+    },
+    {
+     "name": "ESP32_Module.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/ESP32_Module.ctrllib",
+     "size": 316371,
+     "sha256": "672319d1394b041ebda2f2edeb759d8ef1bf7af266ff6285d90b365347d1d81f"
+    },
+    {
+     "name": "ESP32_Module.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/ESP32_Module.ctrlmodels",
+     "size": 177417,
+     "sha256": "aee0d83884c4bda125260b9d48a43d7e8d1bbcb1340b9def8ed4b3c21b7db69b"
+    },
+    {
+     "name": "Fuse.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Fuse.ctrllib",
+     "size": 9123,
+     "sha256": "7a3ef2b88ac0ec13701db633ed35f00e0d424174c63fa38674530f2777057d0a"
+    },
+    {
+     "name": "Fuse.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Fuse.ctrlmodels",
+     "size": 121260,
+     "sha256": "685014991603f13b0eef9661cdbd6609d56c6462ec6a55211cdaa44039fbc320"
+    },
+    {
+     "name": "Hydraulics.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Hydraulics.ctrllib",
+     "size": 78364,
+     "sha256": "9106632fddb6482ece6cff70a14d0890f0652194453ab1cbb3349836d2c4b15b"
+    },
+    {
+     "name": "Inductor.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Inductor.ctrllib",
+     "size": 89188,
+     "sha256": "e75adce22218bb247c010b93c8ca50060c7d015429fc17ac1d01bd452eae65d1"
+    },
+    {
+     "name": "Inductor.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Inductor.ctrlmodels",
+     "size": 1385410,
+     "sha256": "570179679a41c8402ce5818b57767d78d7055776955f1d1a0468ab14cc228c36"
+    },
+    {
+     "name": "Interface_CAN.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Interface_CAN.ctrllib",
+     "size": 13048,
+     "sha256": "cca49ee44ea5f998f46303e5e80b2f4cd5219704b933c749af3bc14f3a06f6a4"
+    },
+    {
+     "name": "Interface_Ethernet.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Interface_Ethernet.ctrllib",
+     "size": 31573,
+     "sha256": "a47a8a8fbd1ef160a7a039d97ed9b26747ff1f206231c486d0bd7a79a1bc66a5"
+    },
+    {
+     "name": "Interface_Ethernet_Switch.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Interface_Ethernet_Switch.ctrllib",
+     "size": 36955,
+     "sha256": "f6c63b1907b73e253b9651aa96826c754b89025538444fd7b558fc933c58ada9"
+    },
+    {
+     "name": "Interface_Ethernet_Switch.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Interface_Ethernet_Switch.ctrlmodels",
+     "size": 17974,
+     "sha256": "b36bf7ad09a0185d15f896469d46735df625960f97a8092b9d50e9469f750e0d"
+    },
+    {
+     "name": "Interface_Expansion.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Interface_Expansion.ctrllib",
+     "size": 6582,
+     "sha256": "51d3fead430ec637a3001be56ec7299e1dd08e9937390035a3f8185de79682ab"
+    },
+    {
+     "name": "Interface_Fieldbus.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Interface_Fieldbus.ctrllib",
+     "size": 8417,
+     "sha256": "03b379e62616007322bf3e0a00f0bee16f5f1c5f5e500caa87a7ce12e31de8a2"
+    },
+    {
+     "name": "Interface_UART.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Interface_UART.ctrllib",
+     "size": 9725,
+     "sha256": "4ca10b3f32d12983d4da884a645c48d132ed53c453b75d090132a56b379ec89d"
+    },
+    {
+     "name": "Interface_USB.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Interface_USB.ctrllib",
+     "size": 8092,
+     "sha256": "fd6646f01ec643d82b9b706e3f90cefbe0ed918251ad39934c349a668296e2cb"
+    },
+    {
+     "name": "Isolator.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Isolator.ctrllib",
+     "size": 27741,
+     "sha256": "50846482fdf1c0809b61a8f3ef5501427cff256db93b25508ee86a3c6d56b9b4"
+    },
+    {
+     "name": "Isolator.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Isolator.ctrlmodels",
+     "size": 16586,
+     "sha256": "0893c4e364cc4cf2b8f2c55e8d167c94ec0181446b7d814b44470e3e916b2be8"
+    },
+    {
+     "name": "LED.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/LED.ctrllib",
+     "size": 50789,
+     "sha256": "005accaf4bffba33ebf54f46e4abc57a127a5009ad78ad7f1391c2fddb96d06f"
+    },
+    {
+     "name": "LED.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/LED.ctrlmodels",
+     "size": 195676,
+     "sha256": "46858431624c60fba66efee01bd9866785c56059d1559fc9c72de1fbb9f820e7"
+    },
+    {
+     "name": "LICENSE.txt",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/LICENSE.txt",
+     "size": 733,
+     "sha256": "7687415538c08d95d563cde2219c42eca9026646e505b50dad5aae5246fbd4be"
+    },
+    {
+     "name": "Logic.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Logic.ctrllib",
+     "size": 16489,
+     "sha256": "882cc7c1e8f8395f28ae3c41f6c17c566d2da2698103d6653c7b83015dc609b4"
+    },
+    {
+     "name": "Logo.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Logo.ctrllib",
+     "size": 195120,
+     "sha256": "00ca631153bb5e084100ead1a7dc9c3374a56c5f43c315399a7eea452126bac9"
+    },
+    {
+     "name": "Mechanical.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Mechanical.ctrllib",
+     "size": 172492,
+     "sha256": "212ff631e4154e9b9b6ee18dc4eabfca00c6143fce8da063a4af14ebc8f3323e"
+    },
+    {
+     "name": "Mechanical.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Mechanical.ctrlmodels",
+     "size": 284239,
+     "sha256": "997be1bf176e94380d3993827aafd437cfb9807fa2e580987c903d814d578090"
+    },
+    {
+     "name": "Memory.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Memory.ctrllib",
+     "size": 11932,
+     "sha256": "6859824e9dbd285f41f7d91fe5d45de3f64af726e8309085e776817e6980ce26"
+    },
+    {
+     "name": "Microchip_MCU.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Microchip_MCU.ctrllib",
+     "size": 3717,
+     "sha256": "e8f32e070399966e5df30589a62121deec2cf4b071b90a94237015dea6af8118"
+    },
+    {
+     "name": "Module.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Module.ctrllib",
+     "size": 159711,
+     "sha256": "3a75a4db0176ffab7237dd92d5885ae8f91b10399b49d17b10a8b1fa1aaba6c0"
+    },
+    {
+     "name": "Module.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Module.ctrlmodels",
+     "size": 10934111,
+     "sha256": "a22d5df7acf205cddba1b0e4348a8c092e55e86fa95e7125e0bb963f0b9a1452"
+    },
+    {
+     "name": "Motor.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Motor.ctrllib",
+     "size": 815,
+     "sha256": "c8482daef4139fd143836325979bd563f52f03214df33df204e5bcd7157f2807"
+    },
+    {
+     "name": "Package_BGA.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_BGA.ctrllib",
+     "size": 21539,
+     "sha256": "b5d400df5e373e52188528238391949d61efab446dfa172ab99e9faef40baf61"
+    },
+    {
+     "name": "Package_BGA.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_BGA.ctrlmodels",
+     "size": 434989,
+     "sha256": "70b19d072cf4460e1d76419d6f40d489be5af07d1be63302b21f06839e2bcfe5"
+    },
+    {
+     "name": "Package_DFN_QFN.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrllib",
+     "size": 157768,
+     "sha256": "8d126a2abccfe2a2e1288b0d4b660a909c6da2993a4bc3358c8771fdad6a8eff"
+    },
+    {
+     "name": "Package_DFN_QFN.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrlmodels",
+     "size": 440503,
+     "sha256": "4af34819761bfe9fdd0c2efde80d35ff91b1506fa2822ca54c1037f7154774b8"
+    },
+    {
+     "name": "Package_DIP.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DIP.ctrllib",
+     "size": 12110,
+     "sha256": "edec70d4e119b57b7507404f5381b3ea4c142c497af827e57cdd913531d2b96a"
+    },
+    {
+     "name": "Package_DIP.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DIP.ctrlmodels",
+     "size": 6990,
+     "sha256": "f71f8da079315f13ebe4f24a897243139a6f6a1659e7015fbf4873a96e00174e"
+    },
+    {
+     "name": "Package_QFP.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_QFP.ctrllib",
+     "size": 40043,
+     "sha256": "636782f8304d198abf6552e7dfbf28c9079e19e4ac9f19cfa66e0291c98c0130"
+    },
+    {
+     "name": "Package_QFP.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_QFP.ctrlmodels",
+     "size": 67051,
+     "sha256": "ef2ad7f0a727308da6bd84302bc74ef18e40649b68cc753b89e42be0641c7a91"
+    },
+    {
+     "name": "Package_SO.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_SO.ctrllib",
+     "size": 100773,
+     "sha256": "f53e5b984d0f621b17fd0b678a7a06b90d5ce7aa35fb9b64a6f6c5bdf19f6bb1"
+    },
+    {
+     "name": "Package_SO.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_SO.ctrlmodels",
+     "size": 488800,
+     "sha256": "d81e69356ceff8e9fc865a96f8237191cee0fc383d2952ae1fa750074ebb10a2"
+    },
+    {
+     "name": "Package_TO_SOT.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_TO_SOT.ctrllib",
+     "size": 54006,
+     "sha256": "b1591c191e0706ca255abb56accdb6069fd666debc1f98940c8b5dae3818e49e"
+    },
+    {
+     "name": "Package_TO_SOT.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_TO_SOT.ctrlmodels",
+     "size": 86108,
+     "sha256": "d4e5e6e41dc3a98893e88699f5d2214552d4dce029cbfd3a963445ea652438a7"
+    },
+    {
+     "name": "Power_Protection.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Power_Protection.ctrllib",
+     "size": 3959,
+     "sha256": "487f7985fb2d36ce311306fb8056f076414dfe013f898e8287d4ad75ab9845be"
+    },
+    {
+     "name": "Power_Supervisor.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Power_Supervisor.ctrllib",
+     "size": 1150,
+     "sha256": "6d4135a10996c92a8c3777f098a7abfad8a7c255ccf7865e30036de0e6835261"
+    },
+    {
+     "name": "Power_over_Ethernet.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Power_over_Ethernet.ctrllib",
+     "size": 2627,
+     "sha256": "9b996c9242ca677d1f67a3c182cddf8a9c64dfdc96812b920b91f42fcbf4f82f"
+    },
+    {
+     "name": "RF.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/RF.ctrllib",
+     "size": 4779,
+     "sha256": "2576ad2c2df16598082f5bef1a73eb08f580fda49c4267807a636dad38435329"
+    },
+    {
+     "name": "RF_Module.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/RF_Module.ctrllib",
+     "size": 25093,
+     "sha256": "df1722f6ae9e2400812ee5780a9ebb0f7b3e9539e55be45dec83335e722a0d81"
+    },
+    {
+     "name": "RF_Module.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/RF_Module.ctrlmodels",
+     "size": 455819,
+     "sha256": "8cc48a4dfc5bce0d4c129aee4cb56f3ed3b7f472f2706129ced1d02e6be118e9"
+    },
+    {
+     "name": "RaspberryPi.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/RaspberryPi.ctrllib",
+     "size": 220013,
+     "sha256": "2a5cdfd2124884a207b976f381ceee90d71c889605c55e476fdbd58c73938c44"
+    },
+    {
+     "name": "RaspberryPi.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/RaspberryPi.ctrlmodels",
+     "size": 850687,
+     "sha256": "05e3200e4b911e93c1c0d7b62d22e31636fd8ad4498c8cbb67147361a260a9b2"
+    },
+    {
+     "name": "Reference_Voltage.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Reference_Voltage.ctrllib",
+     "size": 2172,
+     "sha256": "a382277bce4de87f4f768bd1ccbe662e03dc5294363433389c4dd0e60258624e"
+    },
+    {
+     "name": "Regulator_Linear.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Regulator_Linear.ctrllib",
+     "size": 9419,
+     "sha256": "a719601030ffa98bcdc6b44cf4b305a730fc320772aa5ab4ba8dce9a75d778a7"
+    },
+    {
+     "name": "Regulator_Switching.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Regulator_Switching.ctrllib",
+     "size": 42824,
+     "sha256": "028d9bf5325db555511f5d695d04c15d322d10d219c8038eff7223439e1dcc0c"
+    },
+    {
+     "name": "Regulator_Switching.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Regulator_Switching.ctrlmodels",
+     "size": 4621,
+     "sha256": "522fe0ed2ca6397bd61e718cb7486d2ce31ec5af959b6c592d35c2c3e2a911f4"
+    },
+    {
+     "name": "Relay.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Relay.ctrllib",
+     "size": 24283,
+     "sha256": "ef5af9de4ed012c03407f193658f0ad8ef9bef48015f985aeac1b301b24518f6"
+    },
+    {
+     "name": "Relay.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Relay.ctrlmodels",
+     "size": 23222,
+     "sha256": "8d0f7579a78195158c15a650f408d5b88bc885fccb5d47792b68314820773636"
+    },
+    {
+     "name": "Resistor.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Resistor.ctrllib",
+     "size": 106330,
+     "sha256": "ca9f423fdb0fd6880e2c6aa64bf6909ba2e536e48a0dc9d9fef702387af24f84"
+    },
+    {
+     "name": "Resistor.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Resistor.ctrlmodels",
+     "size": 136063,
+     "sha256": "4fb75aad8cfba39ec2b01990282008204d5c4fa10029ce9c75485469d29db336"
+    },
+    {
+     "name": "Sensor_Audio.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Sensor_Audio.ctrllib",
+     "size": 5075,
+     "sha256": "7029fd387071c395a7c64e22b5ffe7718e178b5b6f0395909dcf700f054ccffb"
+    },
+    {
+     "name": "Sensor_Current.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Sensor_Current.ctrllib",
+     "size": 1225,
+     "sha256": "ababf254b95258be2de43701d2bce145f1ed28a1bdc3256d42d5fe2f6f0fa6f9"
+    },
+    {
+     "name": "Sensor_Environment.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Sensor_Environment.ctrllib",
+     "size": 22146,
+     "sha256": "85ecb20892183b55a17a69b9580626cc832e9b56cd0d45c5c4f9b5da9ca805d6"
+    },
+    {
+     "name": "Sensor_Environment.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Sensor_Environment.ctrlmodels",
+     "size": 49151,
+     "sha256": "a92f546cb941a54dd3da9810bf60a66b71a44b4a774dc2ecd55ae3175cd61d3d"
+    },
+    {
+     "name": "Sensor_Humidity.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Sensor_Humidity.ctrllib",
+     "size": 22939,
+     "sha256": "9529114852c1a8a1bc589846be0039aaaa1953fd6ac3f041bdce086d1f080df8"
+    },
+    {
+     "name": "Sensor_Temperature.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Sensor_Temperature.ctrllib",
+     "size": 5211,
+     "sha256": "25f4153f377af2300680340e27f6507a46669e9cbd2ffd953c8d1462ef10fbb6"
+    },
+    {
+     "name": "Switch.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Switch.ctrllib",
+     "size": 22762,
+     "sha256": "ee67a46771a22ae5f18384a1751fb29cbb93aaf6de2cf4d0a24e6fa178da8cb4"
+    },
+    {
+     "name": "Switch.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Switch.ctrlmodels",
+     "size": 182317,
+     "sha256": "621fb980601442e31e2da2989bbebf183d33d8d66f0cc32a877149a744fc9419"
+    },
+    {
+     "name": "TI_MCU.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/TI_MCU.ctrllib",
+     "size": 11436,
+     "sha256": "a429b6dfbec48cd0694794936553ed83672fb75cbee76c6b9dad4d6b32f95cba"
+    },
+    {
+     "name": "Thyristor.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Thyristor.ctrllib",
+     "size": 970,
+     "sha256": "52b57559bd0fe4a148dded1906f1ffcd96915eeb2f50a57f50e7f601c88e8c3e"
+    },
+    {
+     "name": "Timer_RTC.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Timer_RTC.ctrllib",
+     "size": 2355,
+     "sha256": "25bce882c879fb70e3808f327bbb91e9eed8d14b0fa51227ee533a0f1a5a3c42"
+    },
+    {
+     "name": "Transistor_BJT.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Transistor_BJT.ctrllib",
+     "size": 10917,
+     "sha256": "13a444c82bf4c4bb5fb1bd8ee6f8302150eb80d256a46a7dcc204e3117e8ee9a"
+    },
+    {
+     "name": "Transistor_FET.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Transistor_FET.ctrllib",
+     "size": 22792,
+     "sha256": "e27082149249818b321bdbe149b40d3047b98a5da9c7430fcb9492c558332243"
+    },
+    {
+     "name": "Transistor_IGBT.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Transistor_IGBT.ctrllib",
+     "size": 15482,
+     "sha256": "5640890efafdee9fc2e944cf2e2953e6c2b5f7c3a9c270ff35d1d4f55593a788"
+    },
+    {
+     "name": "Transistor_IGBT.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Transistor_IGBT.ctrlmodels",
+     "size": 656968,
+     "sha256": "7ecd1661e12e51bc7756a474acfb36d217b2b1b78090ab6ff011248f03716360"
+    },
+    {
+     "name": "Valve.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Valve.ctrllib",
+     "size": 16419,
+     "sha256": "90c508f9d16d927ba0de71f59bfe9c4bdd4866a36607dec69ad490252f26dae7"
+    },
+    {
+     "name": "Varistor.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Varistor.ctrllib",
+     "size": 779,
+     "sha256": "ae58ac3768af35094c4dc40eea5041939db7d2ac83ee710d93ae6bd063937248"
+    }
+   ]
+  },
+  {
+   "id": "GaN",
+   "title": "GaN transistors and drivers",
+   "description": "eGaN transistors and power stages of EPC and GaN gate drivers, with 3D and SPICE models",
+   "license": "see LICENSE.txt",
+   "version": "2026.12.26",
+   "files": [
+    {
+     "name": "Driver_GaN.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/GaN/Driver_GaN.ctrllib",
+     "size": 71994,
+     "sha256": "e0a1edfbb012b73f60e786a78e65d947b90badbb13d723c5ee08393d8b61bf96"
+    },
+    {
+     "name": "Driver_GaN.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/GaN/Driver_GaN.ctrlmodels",
+     "size": 11592,
+     "sha256": "e2452eaeac5404c03242ed4e5f5b3b80663f1de73906db05545f321c5e786978"
+    },
+    {
+     "name": "LICENSE.txt",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/GaN/LICENSE.txt",
+     "size": 444,
+     "sha256": "5476b34c9e1d2f2dcebe0303f102faf7349312b84b0fb156d8d5a40266513a81"
+    },
+    {
+     "name": "Transistor_GaN_EPC.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/GaN/Transistor_GaN_EPC.ctrllib",
+     "size": 2066821,
+     "sha256": "96ef17caa7f853a5062cf881d1a35989efd5ed2f520df10179d7d4fcfe6f426e"
+    },
+    {
+     "name": "Transistor_GaN_EPC.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/GaN/Transistor_GaN_EPC.ctrlmodels",
+     "size": 3768697,
+     "sha256": "3d4881a4ffcd3b7a2c476c62b70c197ca63a91dab4337329b340a5e5cc827338"
+    }
+   ]
+  },
+  {
+   "id": "NXP_MCU",
+   "title": "NXP MCX microcontrollers",
+   "description": "MCX A and MCX N with their packages and 3D models",
+   "license": "GPL-3.0; KiCad parts CC-BY-SA 4.0 (LICENSE.md)",
+   "version": "2026.12.26",
+   "files": [
+    {
+     "name": "LICENSE.md",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/NXP_MCU/LICENSE.md",
+     "size": 258,
+     "sha256": "570893561fb72cc17cee555b1ea5aeff1eba9465f35602033be8823211103f24"
+    },
+    {
+     "name": "NXP_MCU_MCX_A.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/NXP_MCU/NXP_MCU_MCX_A.ctrllib",
+     "size": 638713,
+     "sha256": "c2bd1e686eb4c89ed8ece577782d5fec25b9011142d20d7f508fa1d3c65ec444"
+    },
+    {
+     "name": "NXP_MCU_MCX_N.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/NXP_MCU/NXP_MCU_MCX_N.ctrllib",
+     "size": 1101227,
+     "sha256": "3a29ecd9b958170e377e225bf1c90ff0f5b4ca1005e23e0e14e0a4278a13d729"
+    },
+    {
+     "name": "NXP_MCU_Packages.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/NXP_MCU/NXP_MCU_Packages.ctrllib",
+     "size": 104312,
+     "sha256": "42033351b70340840071f8f71e413eafcdba64b55ae899b40848769a63333a6a"
+    },
+    {
+     "name": "NXP_MCU_Packages.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/NXP_MCU/NXP_MCU_Packages.ctrlmodels",
+     "size": 1107480,
+     "sha256": "1ddbf23bef515cced07bfa54a6323522ced2b771311d0305454185cdfb19eb9f"
+    }
+   ]
+  },
+  {
+   "id": "OpenHardware",
+   "title": "Open hardware projects",
+   "description": "Parts of STMBL, OpenDrone, VESC and HADES, with 3D models",
+   "license": "that of each project (LICENSE.txt)",
+   "version": "2026.12.26",
+   "files": [
+    {
+     "name": "LICENSE.txt",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/OpenHardware/LICENSE.txt",
+     "size": 266,
+     "sha256": "c3fe7d7329aee0f3bc7cfb5283d2e7cbc3246d02634b62fa70a749d57f595021"
+    },
+    {
+     "name": "oh_HADES.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/OpenHardware/oh_HADES.ctrllib",
+     "size": 154733,
+     "sha256": "bd66a250a55613d82a45cdf0499ae5998268212f48acded1ff1fe7742dd92973"
+    },
+    {
+     "name": "oh_HADES.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/OpenHardware/oh_HADES.ctrlmodels",
+     "size": 1003846,
+     "sha256": "5b02f4b162644116328fdfc95593db91ca9c6e5829e14a283cd72a9eaa1b40a7"
+    },
+    {
+     "name": "oh_OpenDrone.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/OpenHardware/oh_OpenDrone.ctrllib",
+     "size": 172836,
+     "sha256": "aaff34a18c29aebe10434c478c2f4d530ca03f6cc8df1e4affbb43f6a68b0251"
+    },
+    {
+     "name": "oh_OpenDrone.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/OpenHardware/oh_OpenDrone.ctrlmodels",
+     "size": 1194412,
+     "sha256": "fad8ea7c46499140a6e9f436a08760f85c384534561968c6d363d141fe9b2546"
+    },
+    {
+     "name": "oh_STMBL.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/OpenHardware/oh_STMBL.ctrllib",
+     "size": 195936,
+     "sha256": "8c5b9bca39e9ea4a348dc29599b4b8a386f757119ce52a4d89869415697f8ace"
+    },
+    {
+     "name": "oh_STMBL.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/OpenHardware/oh_STMBL.ctrlmodels",
+     "size": 1247468,
+     "sha256": "7c282e6d78e10057ea87b74ac44b621c34d7cd294d30afbc455967155da57bdf"
+    },
+    {
+     "name": "oh_VESC.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/OpenHardware/oh_VESC.ctrllib",
+     "size": 74804,
+     "sha256": "93d4363d73d9e49f7dcee4a2afe2b95b6073379162d430f91613d46700878697"
+    },
+    {
+     "name": "oh_VESC.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/OpenHardware/oh_VESC.ctrlmodels",
+     "size": 597782,
+     "sha256": "8014b07ff603539462400added0856a0f5ad798be885cdfb422c6133f2a75e11"
+    }
+   ]
+  },
+  {
+   "id": "Power_Module",
+   "title": "Power modules (IPM)",
+   "description": "Three-phase power modules of Fuji Electric, Mitsubishi Electric and Silan, with 3D models",
+   "license": "GPL-3.0; 3D models of the manufacturers (LICENSE.txt)",
+   "version": "2026.12.26",
+   "files": [
+    {
+     "name": "LICENSE.txt",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Power_Module/LICENSE.txt",
+     "size": 199,
+     "sha256": "9bfc0836ee0501ae2f3d63f48ba5c566bb93372b3a573571596682b66dc032bc"
+    },
+    {
+     "name": "Power_Module_Fuji.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Power_Module/Power_Module_Fuji.ctrllib",
+     "size": 326668,
+     "sha256": "881e7bd4282252e2e6a19009aab92eba71d829de092e1d56414fb3fc3224b824"
+    },
+    {
+     "name": "Power_Module_Fuji.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Power_Module/Power_Module_Fuji.ctrlmodels",
+     "size": 260415,
+     "sha256": "fedb47626b7c05626ef20449032551aa970137039cacd65b65c0a5ee6de132fa"
+    },
+    {
+     "name": "Power_Module_Mitsubishi.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Power_Module/Power_Module_Mitsubishi.ctrllib",
+     "size": 1214427,
+     "sha256": "5972af71f39b5ae8918f4456a68d2fdf696e2a5e0e5b52b0b699b689ab71c96e"
+    },
+    {
+     "name": "Power_Module_Mitsubishi.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Power_Module/Power_Module_Mitsubishi.ctrlmodels",
+     "size": 363753,
+     "sha256": "8536bd6c82b6580c247b70636def16498c2b581dc28c25e1c8b8a7c136622976"
+    },
+    {
+     "name": "Power_Module_Silan.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Power_Module/Power_Module_Silan.ctrllib",
+     "size": 1553754,
+     "sha256": "14eeb79e245770caaabb3466a4e33af846fa57bc88cc44194480af557e1fe516"
+    },
+    {
+     "name": "Power_Module_Silan.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Power_Module/Power_Module_Silan.ctrlmodels",
+     "size": 190121,
+     "sha256": "343ab68ec013b1579dbbb8a07a0a674210fbc2591281faa964d630003a5c760b"
+    }
+   ]
+  },
+  {
+   "id": "STM32_MCU",
+   "title": "STM32 microcontrollers",
+   "description": "A library for every series (C0 to WL) and one of their packages, with 3D models",
+   "license": "CC-BY-SA 4.0 with the design exception (LICENSE.md)",
+   "version": "2026.12.26",
+   "files": [
+    {
+     "name": "LICENSE.md",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/LICENSE.md",
+     "size": 2105,
+     "sha256": "285b027a721577d0bc0198f36e948c6c282ddaa4b58fef8ed826749576eb0aef"
+    },
+    {
+     "name": "STM32_MCU_C0.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_C0.ctrllib",
+     "size": 239080,
+     "sha256": "170f9962a93918ae263e6242173dcaa82ae77a4dfcc031a854544c91354fbcbc"
+    },
+    {
+     "name": "STM32_MCU_F0.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_F0.ctrllib",
+     "size": 825192,
+     "sha256": "b9c8f70aac0d0ec535525cb7945ddffda1b3b1ab6b08ae2613625e4a6887e282"
+    },
+    {
+     "name": "STM32_MCU_F1.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_F1.ctrllib",
+     "size": 1616085,
+     "sha256": "4f3b28e09500aff26094a1c59ef8e3b3db3b74ce0d557ade8457177ba095d04b"
+    },
+    {
+     "name": "STM32_MCU_F2.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_F2.ctrllib",
+     "size": 870267,
+     "sha256": "b19956b581be862808b5aec402adef292d48025b75a90f5caacab7973f16273d"
+    },
+    {
+     "name": "STM32_MCU_F3.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_F3.ctrllib",
+     "size": 967148,
+     "sha256": "98008df9362d96f7b918a28b5922af760c8dc338a0d39c8c04c59a45a5cb09b5"
+    },
+    {
+     "name": "STM32_MCU_F4.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_F4.ctrllib",
+     "size": 4270648,
+     "sha256": "979c4c97dd7be7b1d8e56d1610e5dd18ed0b34d0605036980eda527588e16d54"
+    },
+    {
+     "name": "STM32_MCU_F7.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_F7.ctrllib",
+     "size": 2709766,
+     "sha256": "6518ca3d1a86c9298c95fc67f9d23db03e889fa987212aaa94a354fe0e701186"
+    },
+    {
+     "name": "STM32_MCU_G0.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_G0.ctrllib",
+     "size": 1216067,
+     "sha256": "2cdef322087cdda3a7a46be10049e829c63053873b820544c78780986935092e"
+    },
+    {
+     "name": "STM32_MCU_G4.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_G4.ctrllib",
+     "size": 1390037,
+     "sha256": "7d7105d1035dbc38755c7a5ab2276b3fb0bcdd15a6e3f7c52d7d322dd0e85e14"
+    },
+    {
+     "name": "STM32_MCU_H5.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_H5.ctrllib",
+     "size": 948704,
+     "sha256": "41f87b97715871715bb69071923fdeaa257ef3ea3ccb525e79e1b993ae17a885"
+    },
+    {
+     "name": "STM32_MCU_H7.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_H7.ctrllib",
+     "size": 3980690,
+     "sha256": "afcf12464a7082f578fd1074ef77cb3fa8dc82a0ed5de431bc6dc79a36d23f93"
+    },
+    {
+     "name": "STM32_MCU_H7RS.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_H7RS.ctrllib",
+     "size": 10811,
+     "sha256": "e88d099c78fd5c1e9196580acee8f2195e89c37335648f3fcb57ab545979093d"
+    },
+    {
+     "name": "STM32_MCU_L0.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_L0.ctrllib",
+     "size": 1458354,
+     "sha256": "9d14e31a9ed258f60820a2281f85449e982d6c07880afeaa46843b1fdd321af6"
+    },
+    {
+     "name": "STM32_MCU_L1.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_L1.ctrllib",
+     "size": 1409340,
+     "sha256": "4aa7f68a4c921cecf04b73d8f003342908f3eb90c18248ef9e97791cc7cc35b0"
+    },
+    {
+     "name": "STM32_MCU_L4.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_L4.ctrllib",
+     "size": 3344132,
+     "sha256": "3c4a9739ef95c8367a177ca2762a336afbe8cfe5341ddf70d4cedbcb8d744e23"
+    },
+    {
+     "name": "STM32_MCU_L5.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_L5.ctrllib",
+     "size": 443319,
+     "sha256": "184310a921bd2322f0c7f1066761819d8a31370ed0579d33bfc7483cc50d6c69"
+    },
+    {
+     "name": "STM32_MCU_MP1.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_MP1.ctrllib",
+     "size": 3096661,
+     "sha256": "34790c7877e93a2130dbda493b307c684f62fc88d849ed1ed87170f9fe382587"
+    },
+    {
+     "name": "STM32_MCU_Packages.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_Packages.ctrllib",
+     "size": 1302352,
+     "sha256": "ccc3416f09ce0ca511851df1dbec70ce53c761f9b652c3e6dbaed38fd9174985"
+    },
+    {
+     "name": "STM32_MCU_Packages.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_Packages.ctrlmodels",
+     "size": 26547045,
+     "sha256": "ce34fd5a23e6f29f9a5d285a7534b671faaa8cc1ec122e588c8d9d18a67d0d1a"
+    },
+    {
+     "name": "STM32_MCU_U0.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_U0.ctrllib",
+     "size": 292260,
+     "sha256": "af39c095dc60424a52b3b3b61eb57cec21e68e83d16f27e3c4fc0f43e838133d"
+    },
+    {
+     "name": "STM32_MCU_U5.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_U5.ctrllib",
+     "size": 1901272,
+     "sha256": "593e3a39d47e3d919a213b8862e1abd6cd87cbc2961a590fac3dbca88a8625e0"
+    },
+    {
+     "name": "STM32_MCU_WB.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_WB.ctrllib",
+     "size": 271207,
+     "sha256": "98d591a934abf7394b8c06b890a129dd316a448cbf53d46268fefef9aa86455b"
+    },
+    {
+     "name": "STM32_MCU_WL.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/STM32_MCU/STM32_MCU_WL.ctrllib",
+     "size": 112581,
+     "sha256": "6e8d08648fff6033d7a6ec6eacf99b876d8bc748db50889c9745145c8c383e0a"
+    }
+   ]
+  },
+  {
+   "id": "Parts_Wurth",
+   "title": "Würth Elektronik - a small selection",
+   "description": "Connectors and LAN transformers of Würth Elektronik used in the author's projects, with 3D models",
+   "license": "terms of Würth Elektronik eiSos (LICENSE.txt)",
+   "version": "2026.12.26",
+   "files": [
+    {
+     "name": "Connector_Wurth.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Parts_Wurth/Connector_Wurth.ctrllib",
+     "size": 1448567,
+     "sha256": "b0d087870a0450c251f42cf1b72cd591a2c5788568ad9d133b0d9960449c1016"
+    },
+    {
+     "name": "Connector_Wurth.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Parts_Wurth/Connector_Wurth.ctrlmodels",
+     "size": 7577249,
+     "sha256": "aa106eb7ca6f92c0fce6cebe35493aea4fd16556db413e2c614ed461773aa7d8"
+    },
+    {
+     "name": "LICENSE.txt",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Parts_Wurth/LICENSE.txt",
+     "size": 324,
+     "sha256": "c9db6bec2e67fd748fec5b24f50fa23ed0667f9c4a38e96b21e543de379f473d"
+    },
+    {
+     "name": "Transformer_Wurth.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Parts_Wurth/Transformer_Wurth.ctrllib",
+     "size": 819875,
+     "sha256": "a721b44a2bba0f2a2cb114586042de84c8876b17c59d6ee9234ddb4da49a38ae"
+    },
+    {
+     "name": "Transformer_Wurth.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Parts_Wurth/Transformer_Wurth.ctrlmodels",
+     "size": 12679917,
+     "sha256": "16c4ca049855f7eedd9f961e120525114b834cfa519835aec2173778aa761888"
     }
    ]
   },
@@ -289,55 +1099,55 @@
    "files": [
     {
      "name": "License_Terms_WE_KiCad_library.pdf",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
     },
     {
      "name": "Wurth_Capacitor.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Capacitor.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Capacitor.ctrllib",
      "size": 6205642,
      "sha256": "fd5d8f6e21d3a90d96819eac630c64fd662014a5e082d161af33ed96519d4a7d"
     },
     {
      "name": "Wurth_Capacitor.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Capacitor.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Capacitor.ctrlmodels",
      "size": 44000045,
      "sha256": "24e6f7e9061665dc4da9eba1136f53e6bcceeaf2881e3afc59a1d4599bfc3a86"
     },
     {
      "name": "Wurth_Crystal.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Crystal.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Crystal.ctrllib",
      "size": 992673,
      "sha256": "89173b48a6f08c97d0d080d82026814041248341f7b85ed0644b552b66291f64"
     },
     {
      "name": "Wurth_Crystal.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Crystal.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Crystal.ctrlmodels",
      "size": 774631,
      "sha256": "3b46ec82a0b77998ade3de1ade64901169c14b9a73281852ac5d0ac51f6486fd"
     },
     {
      "name": "Wurth_Resistor.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Resistor.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Resistor.ctrllib",
      "size": 755738,
      "sha256": "99256fd9f04a141f0856d728689a503d68ea293b0271e2bfb8ef47dc90ee1400"
     },
     {
      "name": "Wurth_Resistor.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Resistor.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Resistor.ctrlmodels",
      "size": 218970,
      "sha256": "02281895f179c3efd81461be28ac82087883aaab99cc9befdda602fd8ae42018"
     },
     {
      "name": "Wurth_Varistor.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Varistor.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Varistor.ctrllib",
      "size": 259270,
      "sha256": "b7c539352a8af31f88a89a41e258fa5cb690d80f48cbc4aafa30a86852e0b67a"
     },
     {
      "name": "Wurth_Varistor.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Varistor.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Varistor.ctrlmodels",
      "size": 3800104,
      "sha256": "a597c7ff4bca3b533a6bb9c8276278e7698718d2b6e76b5b6827b793cd7d5b31"
     }
@@ -352,31 +1162,31 @@
    "files": [
     {
      "name": "License_Terms_WE_KiCad_library.pdf",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
     },
     {
      "name": "Wurth_Connector.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Connector.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Connector.ctrllib",
      "size": 27464228,
      "sha256": "d348937ea514bf64a6985037bf9d7fc1a5b62ca3178dd009d297403a4cd5b9e3"
     },
     {
      "name": "Wurth_Connector.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Connector.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Connector.ctrlmodels",
      "size": 358336844,
      "sha256": "d6efbba870c62bf6b5d3bf7cc67bef0cb6449a845e38fcebedfa06ca31d0b870"
     },
     {
      "name": "Wurth_Redcube.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Redcube.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Redcube.ctrllib",
      "size": 994526,
      "sha256": "3cbace647b95a944634852839beddd91a7df6aea8d9ae2efa9411f58986bf7c2"
     },
     {
      "name": "Wurth_Redcube.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Redcube.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Redcube.ctrlmodels",
      "size": 1651087,
      "sha256": "23478fd147c6ca8a47cf463cc33c7f4194f4a46016ca1761a3774cfc2a2279d5"
     }
@@ -391,67 +1201,67 @@
    "files": [
     {
      "name": "License_Terms_WE_KiCad_library.pdf",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
     },
     {
      "name": "Wurth_Balun.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Balun.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Balun.ctrllib",
      "size": 36410,
      "sha256": "e4213b40fe295075359a8a66bdeed67cf53dda7a4ffac2c508fabdafcf136c8c"
     },
     {
      "name": "Wurth_Balun.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Balun.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Balun.ctrlmodels",
      "size": 5228,
      "sha256": "6f7c4ef24347eadf37aea0e81a2c6c4ddb7903ace9c137a8ef2f06ac381ceccd"
     },
     {
      "name": "Wurth_Ferrite.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Ferrite.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Ferrite.ctrllib",
      "size": 635003,
      "sha256": "0e98b87198b702e4b98aa3f6ccc9997ab8885acca97affd05147cf3fa88cf5d3"
     },
     {
      "name": "Wurth_Ferrite.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Ferrite.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Ferrite.ctrlmodels",
      "size": 2126583,
      "sha256": "fa2ecfae3e79ed3d4143b6957d47a9ac694673f1d5a69f3214fb7f5fa89ff3ff"
     },
     {
      "name": "Wurth_Filter.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Filter.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Filter.ctrllib",
      "size": 19984,
      "sha256": "7f39bbc5caf516dbcbec5a9f07aef7e0dc8808c3ebb0cba8607f0af135f10481"
     },
     {
      "name": "Wurth_Filter.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Filter.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Filter.ctrlmodels",
      "size": 15224,
      "sha256": "64218e791bc1f13551d083b9eb2e5eabab22ad3bec4c5d28db9b0a55187982f2"
     },
     {
      "name": "Wurth_Inductor.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Inductor.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Inductor.ctrllib",
      "size": 9406296,
      "sha256": "cf01aabc5e51720197a0136b9a3613b985e24ddd9b6f889994bbe82e947a5b16"
     },
     {
      "name": "Wurth_Inductor.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Inductor.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Inductor.ctrlmodels",
      "size": 271775030,
      "sha256": "175a4425a40d891772125e81ebdb16d3806880fa6be0247ab40c5a814d6b06e3"
     },
     {
      "name": "Wurth_Transformer.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Transformer.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Transformer.ctrllib",
      "size": 4960018,
      "sha256": "d8047e261963b08f35808df82c01e1615870c856779db1462c081961be0502f0"
     },
     {
      "name": "Wurth_Transformer.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Transformer.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Transformer.ctrlmodels",
      "size": 45906272,
      "sha256": "de09e5a97e46e0dcd9a08c22b3a155ff911bcb6b36df4f82bcfaa82ec823821b"
     }
@@ -466,103 +1276,103 @@
    "files": [
     {
      "name": "License_Terms_WE_KiCad_library.pdf",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
     },
     {
      "name": "Wurth_Display7segment.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Display7segment.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Display7segment.ctrllib",
      "size": 347642,
      "sha256": "6bac0c69ef155c4e431ed986ef1014fb0b0a017ddccb2ef45ad02db3ed958c2c"
     },
     {
      "name": "Wurth_Display7segment.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Display7segment.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Display7segment.ctrlmodels",
      "size": 452364,
      "sha256": "9fd20be116456117260b7f6c288ee6e2911f8b377f627781a330239685c9746f"
     },
     {
      "name": "Wurth_Icled.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Icled.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Icled.ctrllib",
      "size": 23776,
      "sha256": "cea3313f04eb12fe4bde669011d8ce0ce26106c001cb7aee9ae09b248f4a2232"
     },
     {
      "name": "Wurth_Icled.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Icled.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Icled.ctrlmodels",
      "size": 1016420,
      "sha256": "4e2575fdbb4d8b6262117160a17ed3a0680ed988bf92f8023477ee7623453309"
     },
     {
      "name": "Wurth_Infrared.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Infrared.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Infrared.ctrllib",
      "size": 283150,
      "sha256": "64c5909db0807c3ee5b840ba48e26ec736cffba81437c3a88ebe022669764f90"
     },
     {
      "name": "Wurth_Infrared.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Infrared.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Infrared.ctrlmodels",
      "size": 903175,
      "sha256": "6d356198dbee5056b45d0cbbcefa83192e2f7b0474762ab3060b30ee452f74ac"
     },
     {
      "name": "Wurth_Laser.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Laser.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Laser.ctrllib",
      "size": 8736,
      "sha256": "be1efa316ca95d4beeedfaf630f70d1f69c4a0ac7fd8a5ce404f2c0bf1a73300"
     },
     {
      "name": "Wurth_Laser.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Laser.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Laser.ctrlmodels",
      "size": 5087,
      "sha256": "d37403867f47863025751f37ad1efb691542f848adade9d31dc7a23f584b76b9"
     },
     {
      "name": "Wurth_Led.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Led.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Led.ctrllib",
      "size": 1013261,
      "sha256": "319fbbf73b1e54adbd70eef8fcbdb6fbcee6cfdb8aa2863213a371fbd0ec0def"
     },
     {
      "name": "Wurth_Led.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Led.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Led.ctrlmodels",
      "size": 1561061,
      "sha256": "c2a6736fc6aa2f44c7b08e0bb7858702c05a9398a7772e3d443cc617fd99e190"
     },
     {
      "name": "Wurth_Opticalsensor.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Opticalsensor.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Opticalsensor.ctrllib",
      "size": 15065,
      "sha256": "dcb2b2489a0a564b96bb2b4e1ee79eb212aa4facdad7902c150bc43cb5241f29"
     },
     {
      "name": "Wurth_Opticalsensor.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Opticalsensor.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Opticalsensor.ctrlmodels",
      "size": 11309,
      "sha256": "40ced06566fe9d27cb96f41895584ae13d4e4265de50a175ef86cea9397d8451"
     },
     {
      "name": "Wurth_Optocoupler.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Optocoupler.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Optocoupler.ctrllib",
      "size": 761369,
      "sha256": "86e03c44f868a935841c17c426efa9276c8975f48000d7f81eb454f304f47846"
     },
     {
      "name": "Wurth_Optocoupler.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Optocoupler.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Optocoupler.ctrlmodels",
      "size": 898853,
      "sha256": "3c6f7e6a23ffc1ce317c50d0483efa270fcd1acc0970603a2cf12e901079f1fc"
     },
     {
      "name": "Wurth_Ultraviolet.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Ultraviolet.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Ultraviolet.ctrllib",
      "size": 37710,
      "sha256": "c6606feef81f32f9ae54e8d8b0f7b1de64cd8585e51ef3510a0e8f0881e943b5"
     },
     {
      "name": "Wurth_Ultraviolet.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Ultraviolet.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Ultraviolet.ctrlmodels",
      "size": 171416,
      "sha256": "47b7994ef93e1cb324c33cacefe82b0175801544d8fa6512bc338e674fb363f6"
     }
@@ -577,67 +1387,67 @@
    "files": [
     {
      "name": "License_Terms_WE_KiCad_library.pdf",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
     },
     {
      "name": "Wurth_Antenna.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Antenna.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Antenna.ctrllib",
      "size": 46666,
      "sha256": "ad88e21ace23519b2457a4199f9f180ab0d4848b0f63d11da6d067b879d3a04f"
     },
     {
      "name": "Wurth_Antenna.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Antenna.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Antenna.ctrlmodels",
      "size": 49156,
      "sha256": "2819a09bcca68c9c5168bfa5ffe61f0c09ed2f3b3ff3f88e68d7268b8a623005"
     },
     {
      "name": "Wurth_Diode.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Diode.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Diode.ctrllib",
      "size": 753740,
      "sha256": "35c9a45c5bcb7b6168ea4f5a903ce19dcf08cf70c3bfd8d692f644535ff028cc"
     },
     {
      "name": "Wurth_Diode.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Diode.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Diode.ctrlmodels",
      "size": 247814,
      "sha256": "d260b711a65779ae7e148223d1c6992fbd6540503d87a3750adcc4d88f20c811"
     },
     {
      "name": "Wurth_Magic.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Magic.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Magic.ctrllib",
      "size": 426772,
      "sha256": "214cc0e5da08c64e5e0330fa8b906a497b983186379f1568677515c2cb0659c6"
     },
     {
      "name": "Wurth_Magic.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Magic.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Magic.ctrlmodels",
      "size": 4700084,
      "sha256": "c91ef780f6fd791f7cab51965bfa2ce7cd99df4c05cc33a83923160c31ac7a59"
     },
     {
      "name": "Wurth_Radio.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Radio.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Radio.ctrllib",
      "size": 41742,
      "sha256": "76fe96ecf36f4f17fe00c7b3c617cf400ee223609fa60ce2b0205570a4471a7d"
     },
     {
      "name": "Wurth_Radio.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Radio.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Radio.ctrlmodels",
      "size": 161742,
      "sha256": "faacac876a38efbb4ab97767362fd0d67889c140d3ea7eb77a722dfeb56e7850"
     },
     {
      "name": "Wurth_Sensor.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Sensor.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Sensor.ctrllib",
      "size": 65437,
      "sha256": "07c4c3d97d5ee92f841c818ae8c04c4fbeaeb0a7081c3589411cb7f654148c9f"
     },
     {
      "name": "Wurth_Sensor.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Sensor.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Sensor.ctrlmodels",
      "size": 2424385,
      "sha256": "d8ae3ecb8b25c486fc9b534c16b51c0df95ab275291b92e73b0addabb8eaaeee"
     }
@@ -652,43 +1462,43 @@
    "files": [
     {
      "name": "License_Terms_WE_KiCad_library.pdf",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
     },
     {
      "name": "Wurth_Assembly.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Assembly.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Assembly.ctrllib",
      "size": 2467651,
      "sha256": "865ebda438c1c130128a615e0f85a9efc8ac5168d4713b59f7e4679a7882de65"
     },
     {
      "name": "Wurth_Assembly.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Assembly.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Assembly.ctrlmodels",
      "size": 1251774,
      "sha256": "6e7d27324039b19acddd72035462979738b39943ca81bcad52d901e222bc5257"
     },
     {
      "name": "Wurth_Shielding.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Shielding.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Shielding.ctrllib",
      "size": 1861054,
      "sha256": "baed32d8770b5e6ccad64bad14ce2d4189f747e18f53c4b54e6ff801ffa1c8ad"
     },
     {
      "name": "Wurth_Shielding.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Shielding.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Shielding.ctrlmodels",
      "size": 6287707,
      "sha256": "34673958e7b780e6e6cd42131f95653c9b5e02a17567698b20b752914eedb63d"
     },
     {
      "name": "Wurth_Switch.ctrllib",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Switch.ctrllib",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Switch.ctrllib",
      "size": 1636380,
      "sha256": "e522338b59f48973e2df38929a7ff995aa37b2db46e885cf35d4e5606cbc5d5f"
     },
     {
      "name": "Wurth_Switch.ctrlmodels",
-     "url": "https://github.com/palo-krnac/ctrlBOARD-libraries/releases/download/wurth-2026.12.09/Wurth_Switch.ctrlmodels",
+     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Switch.ctrlmodels",
      "size": 17318739,
      "sha256": "b855e5969c794f620adbf95bec196a8ae21f66c43548647d4aac553982b4f0d5"
     }

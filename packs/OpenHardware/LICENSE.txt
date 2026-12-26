@@ -1,0 +1,3 @@
+Parts of open hardware projects, each under the licence of its project (the field "license" of every part):
+STMBL GPL-3.0, OpenDrone CERN-OHL-S-2.0, VESC 4.12 CC-BY-SA-4.0, HADES FCS BSD-3-Clause.
+Standard 3D models of KiCad: CC-BY-SA 4.0 with the design exception.

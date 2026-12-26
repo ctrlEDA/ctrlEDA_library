@@ -1,31 +1,60 @@
-# Balíky knižníc ctrlBOARD
+# ctrlEDA library packs
 
-Knižnice výrobcov s 3D modelmi sú príliš veľké, aby boli pribalené k programu [ctrlBOARD](https://github.com/palo-krnac/ctrlBOARD). Tu sú ako **balíky**: program si ich stiahne sám.
+Libraries of manufacturers with 3D models are too large to come with [ctrlEDA](https://github.com/ctrlEDA/ctrlEDA). Here they are as **packs**, which the program downloads itself.
 
-## Inštalácia
+## Installing
 
-V programe: **Súbor → Balíky knižníc…**, vyber balík a stlač *Nainštalovať alebo aktualizovať*. Balík sa stiahne do priečinka tvojich knižníc (Súbor → Priečinok mojich knižníc) do vlastného podpriečinka a knižnice sa hneď načítajú. Tam istým oknom sa balík odstráni.
+In the program: **File → Library Packs…**, choose a pack and press *Install or Update*. It is downloaded into a subfolder of the folder of your libraries (File → My Libraries Folder), and the libraries are read at once. The same window removes a pack.
 
-Ručne: stiahni súbory balíka z [Releases](../../releases) a ulož ich do podpriečinka v priečinku svojich knižníc.
+By hand: download the files of a pack from [Releases](../../releases) and put them into a subfolder of the folder of your libraries.
 
-## Ako to funguje
+## How it works
 
-- `index.json` je zoznam balíkov, ktorý program číta. Pri každom súbore je adresa, veľkosť a kontrolný súčet SHA-256; program súbor po stiahnutí overí a pri nezhode nenainštaluje nič.
-- Súbory balíkov Würth sú prílohy vydaní (Releases) tohto repozitára; súbory balíka fabrika sú priamo v priečinku `packs/fabrika`.
-- Balík môže obsahovať len knižnice (`.ctrllib`), ich 3D modely (`.ctrlmodels`) a texty licencií (`.pdf`, `.md`, `.txt`). Nič spustiteľné.
-- Balíky vyrába postup **Packs** v GitHub Actions (spúšťa sa ručne): zostaví prevodník z ctrlBOARD, prevedie knižnicu výrobcu pre KiCad, vydá súbory a zapíše ich do `index.json`.
+- `index.json` is the list of packs the program reads. Every file has an address, a size and a SHA-256 checksum; the program checks each file after downloading and installs nothing when one does not match.
+- The files of the Würth packs are attached to the releases of this repository; those of the other packs are in the folder [`packs`](packs), one subfolder for each.
+- A pack may hold only libraries (`.ctrllib`), their 3D models (`.ctrlmodels`) and licence texts (`.pdf`, `.md`, `.txt`). Nothing that runs.
+- The workflow **Packs** in GitHub Actions makes the packs (started by hand): it builds the converter from ctrlEDA, converts the manufacturer's KiCad library, releases the files and writes them into `index.json`.
 
-## Balíky
+## Packs
 
-| Balík | Obsah | Licencia | Zdroj |
+| Pack | Content | Licence | Source |
 | --- | --- | --- | --- |
-| Würth Elektronik (šesť balíkov podľa druhu: konektory; cievky a transformátory; kondenzátory a ďalšie pasívne súčiastky; LED a optoelektronika; spínače, tienenie a montážne diely; napájacie moduly, rádio a snímače) | súčiastky s 3D modelmi | licenčné podmienky Würth Elektronik eiSos, súbor `License_Terms_WE_KiCad_library.pdf` v každom balíku | https://github.com/WurthElektronik/KiCad-Library |
+| Würth Elektronik (six packs by kind: connectors; inductors and transformers; capacitors and other passives; LEDs and optoelectronics; switches, shielding and mounting parts; power modules, radio and sensors) | parts with 3D models | licence terms of Würth Elektronik eiSos, the file `License_Terms_WE_KiCad_library.pdf` in every pack | https://github.com/WurthElektronik/KiCad-Library |
+| Common parts | Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models (693 symbols, 329 footprints) | CC BY 4.0 (LICENSE.txt) | the folder [`packs/Common`](packs/Common) |
+| STM32 microcontrollers | A library for every series (C0 to WL) and one of their packages, with 3D models (2822 symbols, 117 footprints) | CC-BY-SA 4.0 with the design exception (LICENSE.md) | the folder [`packs/STM32_MCU`](packs/STM32_MCU) |
+| NXP MCX microcontrollers | MCX A and MCX N with their packages and 3D models (78 symbols, 7 footprints) | GPL-3.0; KiCad parts CC-BY-SA 4.0 (LICENSE.md) | the folder [`packs/NXP_MCU`](packs/NXP_MCU) |
+| Power modules (IPM) | Three-phase power modules of Fuji Electric, Mitsubishi Electric and Silan, with 3D models (204 symbols, 27 footprints) | GPL-3.0; 3D models of the manufacturers (LICENSE.txt) | the folder [`packs/Power_Module`](packs/Power_Module) |
+| GaN transistors and drivers | eGaN transistors and power stages of EPC and GaN gate drivers, with 3D and SPICE models (126 symbols, 62 footprints) | see LICENSE.txt | the folder [`packs/GaN`](packs/GaN) |
+| Open hardware projects | Parts of STMBL, OpenDrone, VESC and HADES, with 3D models (116 symbols, 141 footprints) | that of each project (LICENSE.txt) | the folder [`packs/OpenHardware`](packs/OpenHardware) |
+| Würth Elektronik - a small selection | Connectors and LAN transformers of Würth Elektronik used in the author's projects, with 3D models (373 symbols, 372 footprints) | terms of Würth Elektronik eiSos (LICENSE.txt) | the folder [`packs/Parts_Wurth`](packs/Parts_Wurth) |
 
-| fabrika | knižnica Pavla Krnáča: konektory, moduly ESP, pasívne a výkonové súčiastky, krabičky a ďalšie, s 3D modelmi | CC BY 4.0, súbor `LICENSE.txt` v balíku | súbory sú v priečinku [`packs/fabrika`](packs/fabrika) tohto repozitára |
+The libraries are **not the original files of the manufacturers**: they are converted from their KiCad libraries to the format of ctrlEDA. The original models remain the property of the manufacturers and stay under their licence terms. Verify the data against the datasheet. The libraries come without any warranty.
 
-Knižnice **nie sú pôvodné súbory výrobcov**: sú prevedené z ich knižníc pre KiCad do formátu ctrlBOARD. Pôvodné modely ostávajú vlastníctvom výrobcov a platia pre ne ich licenčné podmienky. Údaje overuj podľa datasheetu. Knižnice sú poskytované bez záruky.
+## How the libraries are named
 
-## Formát `index.json`
+As in KiCad: the kind first, then what narrows it, joined with underscores.
+
+| Name | Holds |
+| --- | --- |
+| `STM32_MCU_F4`, `STM32_MCU_H7`, `NXP_MCU_MCX_N`, `TI_MCU`, `Microchip_MCU`, `ESP32_MCU` | microcontrollers: the maker, `MCU`, the series |
+| `STM32_MCU_Packages`, `NXP_MCU_Packages` | the footprints of those microcontrollers |
+| `Regulator_Linear`, `Regulator_Switching`, `Interface_CAN`, `Driver_Motor`, `Sensor_Current`… | integrated circuits by what they do |
+| `Capacitor`, `Resistor`, `Inductor`, `Diode_TVS`, `Transistor_FET`, `Connector_USB`… | other parts by kind, with the footprints that are theirs alone |
+| `Package_SO`, `Package_TO_SOT`, `Package_QFP`, `Package_DFN_QFN`, `Package_BGA`, `Package_DIP` | footprints of packages many parts use |
+
+The library of Espressif modules comes with the program.
+
+## Making the packs again
+
+The scripts are in `tools`, each with a README: `stm32`, `nxp`, `ipm` (power modules), `epc` and `gandrv` (GaN), `realtek` (Ethernet switches), `oh` (open hardware projects). They need `ctrleda-cli` built with Open CASCADE. After any change in `packs` run
+
+```
+python3 tools/own_packs.py <version> https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs
+```
+
+It writes the sizes and checksums into `index.json`; the names and descriptions of the packs are in `packs.json`.
+
+## The format of `index.json`
 
 ```json
 {
@@ -45,4 +74,4 @@ Knižnice **nie sú pôvodné súbory výrobcov**: sú prevedené z ich knižní
 }
 ```
 
-`id` je názov podpriečinka balíka. Zápis do zoznamu robí `tools/make_index.py`; balíky Würth delí podľa druhu `tools/wurth_packs.py`.
+`id` is the name of the subfolder of the pack. `tools/make_index.py` writes into the list; `tools/wurth_packs.py` divides the Würth packs by kind.

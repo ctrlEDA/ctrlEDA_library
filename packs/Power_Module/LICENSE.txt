@@ -1,0 +1,2 @@
+Symbols, footprints and drawn 3D models: ctrlEDA, GPL-3.0, after the datasheets of the manufacturers.
+The 3D models of Fuji Electric and Mitsubishi Electric remain the property of the manufacturers.
