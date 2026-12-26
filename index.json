@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.26.2",
+   "version": "2026.12.26.3",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -23,8 +23,8 @@
     {
      "name": "Analog_ADC.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Analog_ADC.ctrllib",
-     "size": 3049,
-     "sha256": "3f18b56639bffcc9b89dfbacd19ec1a593c821021b21b2224b9b0701bfc9bfc6"
+     "size": 3048,
+     "sha256": "acf40d1192fe8d6c556c6887b11172b24f625cd6b4571b77c4aa551d369cbe15"
     },
     {
      "name": "Analog_DAC.ctrllib",
@@ -101,14 +101,14 @@
     {
      "name": "Connector_Card.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_Card.ctrllib",
-     "size": 28788,
-     "sha256": "66204dc0ff0bb4c988fc9cd323f25cc758a83317f8ad4a2970dfa84edb424384"
+     "size": 34733,
+     "sha256": "4b4b8e9ecbdbb5ed718df1778f736f72b82fbaaaf16332aad735314f5094b4a0"
     },
     {
      "name": "Connector_Card.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_Card.ctrlmodels",
-     "size": 156767,
-     "sha256": "af5fe4e3fdbf61ab38f4eadd41dd17b646131d9da14661213168d26bdea8c937"
+     "size": 177039,
+     "sha256": "a3a35587f3259dc3094928517386192b73795bbdb4af2f193c0d24ef5bb1cf7e"
     },
     {
      "name": "Connector_Ethernet.ctrllib",
@@ -137,14 +137,14 @@
     {
      "name": "Connector_PinHeader.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_PinHeader.ctrllib",
-     "size": 157539,
-     "sha256": "fcb249d6eedcae982fbac7f378a45059c9ecb285e968fe152a97a2c2fc264a72"
+     "size": 157586,
+     "sha256": "2765adf916e380ddfa770aff4b2ba0b05bdd81c393da42cd59356fb7975fbf5d"
     },
     {
      "name": "Connector_PinHeader.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_PinHeader.ctrlmodels",
-     "size": 101054,
-     "sha256": "555ca1241799abc7ffd7a734e434db882271337b2fc6a44edfa25f2df76473c6"
+     "size": 138220,
+     "sha256": "f375f35b1e54024d6dce063e1a4244ac2f82798ef993f61210ac5e45a5a7ac01"
     },
     {
      "name": "Connector_Terminal.ctrllib",
@@ -161,8 +161,8 @@
     {
      "name": "Connector_USB.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_USB.ctrllib",
-     "size": 51692,
-     "sha256": "ea318cc7109112efbca811ebd60c416bd75b7fabf0137bc3021c289c31526826"
+     "size": 53859,
+     "sha256": "a5ce5bc8e92fd274e0469bbc6c45bbaeac33ac58646d30491a7ea8bb93b7af03"
     },
     {
      "name": "Connector_USB.ctrlmodels",
@@ -185,38 +185,38 @@
     {
      "name": "Converter_DCDC.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Converter_DCDC.ctrllib",
-     "size": 5160,
-     "sha256": "e2c50007310d4d82eb28ff0468661d8733ea3fcb297978746ece848770e3eb92"
+     "size": 9433,
+     "sha256": "4d30ca1291f56ab0fc6ca1b6ac75289fba2af11c7b7988eede345261df045802"
     },
     {
      "name": "Converter_DCDC.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Converter_DCDC.ctrlmodels",
-     "size": 92316,
-     "sha256": "43676c7b552d052bb240203bec8da6624491d09803f60aa48c8654cab9cfe789"
+     "size": 93835,
+     "sha256": "4a8b969300b4fa4267bae72c9ae703604167529b1efdf33132d21210bb315a1d"
     },
     {
      "name": "Crystal.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Crystal.ctrllib",
-     "size": 16967,
-     "sha256": "8568a0d7b9e84f98170b4c4606f153afb0a99f7fee08a64c976b1554054e7c86"
+     "size": 16995,
+     "sha256": "d5f9f7b0549e1a04de46fb3120b7fdfe5148f8c531a04e5fdac8244e2a5fa9c2"
     },
     {
      "name": "Crystal.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Crystal.ctrlmodels",
-     "size": 51398,
-     "sha256": "f837f18ca247ca62e37940370b70ee6c049a3fb2a4ab6ff90bce240114bbe057"
+     "size": 51961,
+     "sha256": "f2a59424a0ec4f3fcae45686f66d625180966bbbd9b5a1130ba227035abe4168"
     },
     {
      "name": "Diode.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Diode.ctrllib",
-     "size": 73320,
-     "sha256": "f9b76d7ea0b5029cd46f2b18430ebfc83ffea320053b95dc2cad03a15bb3b265"
+     "size": 76752,
+     "sha256": "3c3977c87161eedefaf9d743adeef39b3ab24affad1004b34e181ce64ee3b774"
     },
     {
      "name": "Diode.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Diode.ctrlmodels",
-     "size": 44580,
-     "sha256": "cc5e89b9e4f711a4742f9959456cc616d71ee559d2c9ca527d4dc94715e27330"
+     "size": 48331,
+     "sha256": "8f1a9c6ccbc5fdb43c549ef30bef032a120623e666991cfa3e9bb6ff9d89779a"
     },
     {
      "name": "Diode_TVS.ctrllib",
@@ -293,14 +293,14 @@
     {
      "name": "Inductor.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Inductor.ctrllib",
-     "size": 89188,
-     "sha256": "e75adce22218bb247c010b93c8ca50060c7d015429fc17ac1d01bd452eae65d1"
+     "size": 96063,
+     "sha256": "fe05ac4c4f2fb92c3d2c43d25d74e560a7381506f618c1923d0922810eb41281"
     },
     {
      "name": "Inductor.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Inductor.ctrlmodels",
-     "size": 1385410,
-     "sha256": "570179679a41c8402ce5818b57767d78d7055776955f1d1a0468ab14cc228c36"
+     "size": 1400747,
+     "sha256": "0ced8913178cfa78abf925cbc1afd546f2cdbbb50860ef59b52bd6cc8c3e8c4d"
     },
     {
      "name": "Interface_CAN.ctrllib",
@@ -341,8 +341,8 @@
     {
      "name": "Interface_UART.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Interface_UART.ctrllib",
-     "size": 9725,
-     "sha256": "4ca10b3f32d12983d4da884a645c48d132ed53c453b75d090132a56b379ec89d"
+     "size": 11760,
+     "sha256": "bbf24a41f000820af526a66e7bd10b7f1ebdd4293e5d462fd8e4129ead138430"
     },
     {
      "name": "Interface_USB.ctrllib",
@@ -395,8 +395,8 @@
     {
      "name": "Mechanical.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Mechanical.ctrllib",
-     "size": 159615,
-     "sha256": "d7e578fc08b79a482d8dcf0867d828246105a60260c94299b6222003e4e1446a"
+     "size": 162079,
+     "sha256": "5e5f8e425bb9b64ab9699295089ab838ca28bad848eceb3db8c257736eb704dc"
     },
     {
      "name": "Mechanical.ctrlmodels",
@@ -449,14 +449,14 @@
     {
      "name": "Package_DFN_QFN.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrllib",
-     "size": 157768,
-     "sha256": "8d126a2abccfe2a2e1288b0d4b660a909c6da2993a4bc3358c8771fdad6a8eff"
+     "size": 157808,
+     "sha256": "590a5e9fad137cd8436ee0e9636f417f88f6925032bb570b831e324c4fdd4b66"
     },
     {
      "name": "Package_DFN_QFN.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrlmodels",
-     "size": 440503,
-     "sha256": "4af34819761bfe9fdd0c2efde80d35ff91b1506fa2822ca54c1037f7154774b8"
+     "size": 456354,
+     "sha256": "8c08300098930861e729c82bbf1c4438b56a3393cd32784cd6a27badf0ffd225"
     },
     {
      "name": "Package_DIP.ctrllib",
@@ -569,8 +569,8 @@
     {
      "name": "Regulator_Switching.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Regulator_Switching.ctrllib",
-     "size": 42824,
-     "sha256": "028d9bf5325db555511f5d695d04c15d322d10d219c8038eff7223439e1dcc0c"
+     "size": 43755,
+     "sha256": "15a98e85d4a9642658e1a1e4647e81c97500afdb5e0f383a60fefb740d65eb7f"
     },
     {
      "name": "Regulator_Switching.ctrlmodels",
