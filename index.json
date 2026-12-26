@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.26.3",
+   "version": "2026.12.27",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -209,20 +209,20 @@
     {
      "name": "Diode.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Diode.ctrllib",
-     "size": 76752,
-     "sha256": "3c3977c87161eedefaf9d743adeef39b3ab24affad1004b34e181ce64ee3b774"
+     "size": 78827,
+     "sha256": "413c2590e3bcbbec527fc8c1f58341fb03519ad479637388665d7059f188dd13"
     },
     {
      "name": "Diode.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Diode.ctrlmodels",
-     "size": 48331,
-     "sha256": "8f1a9c6ccbc5fdb43c549ef30bef032a120623e666991cfa3e9bb6ff9d89779a"
+     "size": 53160,
+     "sha256": "08bfa494f51ec30e896882d3699020d853d955d5cb693d9352815130a5f0b983"
     },
     {
      "name": "Diode_TVS.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Diode_TVS.ctrllib",
-     "size": 33714,
-     "sha256": "4edd93e8ee43010c5d8b66ff028467161243511aaf16b801d9eb73a2af383fcf"
+     "size": 404895,
+     "sha256": "e1940abac72927cda1d8cc77a1637b4fc655dfe513c8593b95346e6fac74bbbe"
     },
     {
      "name": "Diode_TVS.ctrlmodels",
@@ -497,14 +497,14 @@
     {
      "name": "Package_TO_SOT.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_TO_SOT.ctrllib",
-     "size": 54006,
-     "sha256": "b1591c191e0706ca255abb56accdb6069fd666debc1f98940c8b5dae3818e49e"
+     "size": 55963,
+     "sha256": "4b3e486d7ae97831a2ddc416029d2b76db45f24a3e18b2aa086e4bda0397781a"
     },
     {
      "name": "Package_TO_SOT.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_TO_SOT.ctrlmodels",
-     "size": 86108,
-     "sha256": "d4e5e6e41dc3a98893e88699f5d2214552d4dce029cbfd3a963445ea652438a7"
+     "size": 97506,
+     "sha256": "f3a20d775110eb8885a7e895288e6d2fea969c39d3f05d3fed9d9c1d7911bf28"
     },
     {
      "name": "Power_Protection.ctrllib",
