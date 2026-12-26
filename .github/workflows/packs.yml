@@ -71,6 +71,6 @@ jobs:
             "https://github.com/${{ github.repository }}/releases/download/$tag" pack/Wurth_Elektronik
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.json
+          git add index.json parts.json
           git commit -m "Würth Elektronik $version"
           git push

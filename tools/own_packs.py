@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes the packs that lie in the folder packs/ of this repository into index.json.
+"""Writes the packs that lie in the folder packs/ of this repository into index.json, and their parts into parts.json.
 
   tools/own_packs.py <version> <address of the folder packs/>
 
@@ -24,6 +24,7 @@ def main():
     for pack in own:
         subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'make_index.py'), index, pack['id'], pack['title'], version,
                         pack['license'], pack['description'], address + '/' + pack['id'], os.path.join(ROOT, 'packs', pack['id'])], check=True)
+        subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'make_parts.py'), os.path.join(ROOT, 'parts.json'), pack['id'], os.path.join(ROOT, 'packs', pack['id'])], check=True)
     return 0
 
 
