@@ -1,7 +1,7 @@
 name: Packs
 
 # Builds the library packs from the manufacturers' KiCad libraries with the
-# converter of ctrlBOARD, puts their files into a release of this repository
+# converter of ctrlEDA, puts their files into a release of this repository
 # and writes them into index.json, the list the program reads
 # (File > Library Packs).
 on:
@@ -22,8 +22,8 @@ jobs:
 
       - uses: actions/checkout@v4
         with:
-          repository: palo-krnac/ctrlBOARD
-          path: ctrlboard
+          repository: ctrlEDA/ctrlEDA
+          path: ctrleda
 
       # Würth's STEP models take about 9 GB.
       - name: Make room
@@ -39,10 +39,10 @@ jobs:
             libfontconfig1-dev libfreetype-dev
 
       - name: Build the converter
-        working-directory: ctrlboard
+        working-directory: ctrleda
         run: |
-          cmake --preset dev -DCTRLBOARD_WITH_OCCT=ON
-          cmake --build --preset dev --target ctrlboard-cli
+          cmake --preset dev -DCTRLEDA_WITH_OCCT=ON
+          cmake --build --preset dev --target ctrleda-cli
 
       - name: Get the Würth Elektronik KiCad library
         run: |
@@ -53,7 +53,7 @@ jobs:
       - name: Convert
         run: |
           mkdir -p pack/Wurth_Elektronik
-          ctrlboard/tools/import_vendor_libraries.sh ctrlboard/build/dev/cli/ctrlboard-cli wurth wurth pack/Wurth_Elektronik
+          ctrleda/tools/import_vendor_libraries.sh ctrleda/build/dev/cli/ctrleda-cli wurth wurth pack/Wurth_Elektronik
           ls -la pack/Wurth_Elektronik
           # Nothing worth offering when the models did not come along.
           test "$(ls pack/Wurth_Elektronik/*.ctrlmodels | wc -l)" -ge 10
@@ -66,7 +66,7 @@ jobs:
           tag="wurth-$version"
           gh release delete "$tag" --yes --cleanup-tag || true
           gh release create "$tag" pack/Wurth_Elektronik/* --title "Würth Elektronik $version" \
-            --notes "Library pack for ctrlBOARD, converted from https://github.com/WurthElektronik/KiCad-Library. Not the original files of the manufacturer; see License_Terms_WE_KiCad_library.pdf. Install it in ctrlBOARD with File > Library Packs."
+            --notes "Library pack for ctrlEDA, converted from https://github.com/WurthElektronik/KiCad-Library. Not the original files of the manufacturer; see License_Terms_WE_KiCad_library.pdf. Install it in ctrlEDA with File > Library Packs."
           tools/wurth_packs.py index.json "$version" \
             "https://github.com/${{ github.repository }}/releases/download/$tag" pack/Wurth_Elektronik
           git config user.name "github-actions[bot]"

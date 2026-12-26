@@ -1,31 +1,30 @@
-# Balíky knižníc ctrlBOARD
+# ctrlEDA library packs
 
-Knižnice výrobcov s 3D modelmi sú príliš veľké, aby boli pribalené k programu [ctrlBOARD](https://github.com/palo-krnac/ctrlBOARD). Tu sú ako **balíky**: program si ich stiahne sám.
+Libraries of manufacturers with 3D models are too large to come with [ctrlEDA](https://github.com/ctrlEDA/ctrlEDA). Here they are as **packs**, which the program downloads itself.
 
-## Inštalácia
+## Installing
 
-V programe: **Súbor → Balíky knižníc…**, vyber balík a stlač *Nainštalovať alebo aktualizovať*. Balík sa stiahne do priečinka tvojich knižníc (Súbor → Priečinok mojich knižníc) do vlastného podpriečinka a knižnice sa hneď načítajú. Tam istým oknom sa balík odstráni.
+In the program: **File → Library Packs…**, choose a pack and press *Install or Update*. It is downloaded into a subfolder of the folder of your libraries (File → My Libraries Folder), and the libraries are read at once. The same window removes a pack.
 
-Ručne: stiahni súbory balíka z [Releases](../../releases) a ulož ich do podpriečinka v priečinku svojich knižníc.
+By hand: download the files of a pack from [Releases](../../releases) and put them into a subfolder of the folder of your libraries.
 
-## Ako to funguje
+## How it works
 
-- `index.json` je zoznam balíkov, ktorý program číta. Pri každom súbore je adresa, veľkosť a kontrolný súčet SHA-256; program súbor po stiahnutí overí a pri nezhode nenainštaluje nič.
-- Súbory balíkov Würth sú prílohy vydaní (Releases) tohto repozitára; súbory balíka fabrika sú priamo v priečinku `packs/fabrika`.
-- Balík môže obsahovať len knižnice (`.ctrllib`), ich 3D modely (`.ctrlmodels`) a texty licencií (`.pdf`, `.md`, `.txt`). Nič spustiteľné.
-- Balíky vyrába postup **Packs** v GitHub Actions (spúšťa sa ručne): zostaví prevodník z ctrlBOARD, prevedie knižnicu výrobcu pre KiCad, vydá súbory a zapíše ich do `index.json`.
+- `index.json` is the list of packs the program reads. Every file has an address, a size and a SHA-256 checksum; the program checks each file after downloading and installs nothing when one does not match.
+- The files of the Würth packs are attached to the releases of this repository; those of the pack fabrika are in the folder `packs/fabrika`.
+- A pack may hold only libraries (`.ctrllib`), their 3D models (`.ctrlmodels`) and licence texts (`.pdf`, `.md`, `.txt`). Nothing that runs.
+- The workflow **Packs** in GitHub Actions makes the packs (started by hand): it builds the converter from ctrlEDA, converts the manufacturer's KiCad library, releases the files and writes them into `index.json`.
 
-## Balíky
+## Packs
 
-| Balík | Obsah | Licencia | Zdroj |
+| Pack | Content | Licence | Source |
 | --- | --- | --- | --- |
-| Würth Elektronik (šesť balíkov podľa druhu: konektory; cievky a transformátory; kondenzátory a ďalšie pasívne súčiastky; LED a optoelektronika; spínače, tienenie a montážne diely; napájacie moduly, rádio a snímače) | súčiastky s 3D modelmi | licenčné podmienky Würth Elektronik eiSos, súbor `License_Terms_WE_KiCad_library.pdf` v každom balíku | https://github.com/WurthElektronik/KiCad-Library |
+| Würth Elektronik (six packs by kind: connectors; inductors and transformers; capacitors and other passives; LEDs and optoelectronics; switches, shielding and mounting parts; power modules, radio and sensors) | parts with 3D models | licence terms of Würth Elektronik eiSos, the file `License_Terms_WE_KiCad_library.pdf` in every pack | https://github.com/WurthElektronik/KiCad-Library |
+| fabrika | the library of Pavol Krnáč: connectors, ESP modules, passive and power parts, enclosures and more, with 3D models | CC BY 4.0, the file `LICENSE.txt` in the pack | the files are in the folder [`packs/fabrika`](packs/fabrika) of this repository |
 
-| fabrika | knižnica Pavla Krnáča: konektory, moduly ESP, pasívne a výkonové súčiastky, krabičky a ďalšie, s 3D modelmi | CC BY 4.0, súbor `LICENSE.txt` v balíku | súbory sú v priečinku [`packs/fabrika`](packs/fabrika) tohto repozitára |
+The libraries are **not the original files of the manufacturers**: they are converted from their KiCad libraries to the format of ctrlEDA. The original models remain the property of the manufacturers and stay under their licence terms. Verify the data against the datasheet. The libraries come without any warranty.
 
-Knižnice **nie sú pôvodné súbory výrobcov**: sú prevedené z ich knižníc pre KiCad do formátu ctrlBOARD. Pôvodné modely ostávajú vlastníctvom výrobcov a platia pre ne ich licenčné podmienky. Údaje overuj podľa datasheetu. Knižnice sú poskytované bez záruky.
-
-## Formát `index.json`
+## The format of `index.json`
 
 ```json
 {
@@ -45,4 +44,4 @@ Knižnice **nie sú pôvodné súbory výrobcov**: sú prevedené z ich knižní
 }
 ```
 
-`id` je názov podpriečinka balíka. Zápis do zoznamu robí `tools/make_index.py`; balíky Würth delí podľa druhu `tools/wurth_packs.py`.
+`id` is the name of the subfolder of the pack. `tools/make_index.py` writes into the list; `tools/wurth_packs.py` divides the Würth packs by kind.
