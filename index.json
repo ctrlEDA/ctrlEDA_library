@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.26",
+   "version": "2026.12.26.2",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -395,8 +395,8 @@
     {
      "name": "Mechanical.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Mechanical.ctrllib",
-     "size": 172492,
-     "sha256": "212ff631e4154e9b9b6ee18dc4eabfca00c6143fce8da063a4af14ebc8f3323e"
+     "size": 159615,
+     "sha256": "d7e578fc08b79a482d8dcf0867d828246105a60260c94299b6222003e4e1446a"
     },
     {
      "name": "Mechanical.ctrlmodels",
