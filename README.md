@@ -42,7 +42,7 @@ As in KiCad: the kind first, then what narrows it, joined with underscores.
 | `Capacitor`, `Resistor`, `Inductor`, `Diode_TVS`, `Transistor_FET`, `Connector_USB`… | other parts by kind, with the footprints that are theirs alone |
 | `Package_SO`, `Package_TO_SOT`, `Package_QFP`, `Package_DFN_QFN`, `Package_BGA`, `Package_DIP` | footprints of packages many parts use |
 
-The library of Espressif modules comes with the program. Enclosures have a repository of their own, [ctrlEDA_enclosure](https://github.com/ctrlEDA/ctrlEDA_enclosure).
+The library of Espressif modules comes with the program.
 
 ## Making the packs again
 
