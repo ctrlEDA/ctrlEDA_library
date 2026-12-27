@@ -97,6 +97,9 @@ FOOTPRINTS = {
     'Inductor': [('Inductor_SMD/L_Wuerth_MAPI-4030', None)],
     'Mechanical': [('Jumper/SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm', None)],
 }
+# Footprints drawn from the land pattern of a datasheet: name -> (text of a .kicad_mod file, text of the 3D shape for gen3d)
+DRAWN = {}
+SHAPES = {}    # 3D shapes written by a script: name -> text for gen3d
 # 3D models for footprints the library has without one: library -> (footprint, model)
 MODELS = {'Crystal': [('Crystal_SMD_3215-2Pin_3.2x1.5mm', 'Crystal_3215')], 'Package_DFN_QFN': [('USON-10_2.5x1.0mm_P0.5mm', 'USON-10_2.5x1.0mm_P0.5mm')], 'Connector_PinHeader': [('PinSocket_2x19_P2.54mm_Vertical', 'PinSocket_2x19_P2.54mm_Vertical')]}
 # Pin types that were wrong: library -> (symbol, pin, type)
@@ -113,6 +116,10 @@ def main():
     def model(name):
         """The STEP file of a model: drawn from its text file, or as it is in the folder models."""
         drawn = os.path.join(HERE, 'models', name + '.txt')
+        if name in DRAWN or name in SHAPES:
+            drawn = os.path.join(scratch, name + '.txt')
+            with open(drawn, 'w', encoding='utf-8') as file:
+                file.write(SHAPES[name] if name in SHAPES else DRAWN[name][1])
         if not os.path.exists(drawn):
             return os.path.join(HERE, 'models', name + '.step')
         subprocess.run([gen3d, drawn, os.path.join(scratch, name + '.step'), name], check=True, stdout=subprocess.DEVNULL)
@@ -130,6 +137,9 @@ def main():
         os.makedirs(work)
         for address, own in FOOTPRINTS.get(library, []):
             folder, name = address.split('/')
+            if name in DRAWN:
+                wanted[name] = (DRAWN[name][0], own, True)
+                continue
             with open(f'{footprints}/{folder}.pretty/{name}.kicad_mod', encoding='utf-8') as file:
                 wanted[name] = (file.read(), own, True)
         for name, own in MODELS.get(library, []):      # a footprint of one pad, only to have the model read
@@ -155,7 +165,7 @@ def main():
                 if footprint.get('model') in new_models:
                     models[footprint['model']] = new_models[footprint['model']]
                 if whole:
-                    footprint['fields'] = dict(license=KICAD['license'], source=f'ctrlLIBRARY, {library}; footprint of the KiCad libraries')
+                    footprint['fields'] = dict(source=f'ctrlLIBRARY, {library}; land pattern of the datasheet') if name in DRAWN else dict(license=KICAD['license'], source=f'ctrlLIBRARY, {library}; footprint of the KiCad libraries')
                     old['footprints'] = [f for f in old['footprints'] if f['name'] != name] + [footprint]
                 else:
                     kept = next(f for f in old['footprints'] if f['name'] == name)

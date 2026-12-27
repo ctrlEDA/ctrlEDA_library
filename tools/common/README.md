@@ -6,6 +6,7 @@
 tools/common/add_parts.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
 tools/common/add_sensor_parts.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
 tools/common/add_greenpak.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
+tools/common/add_cpld.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
 tools/common/add_protection.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
 tools/common/repair_parts.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
 tools/repair_packs.py
@@ -17,7 +18,9 @@ A new part is one entry in `SYMBOLS`: `box()` draws a rectangle with pins, `like
 
 `add_sensor_parts.py` adds the parts of ctrlSENSE32 and ctrlSENSE320: LM5164, LM66100, CH390H, MAX98357A, LIS3DH, LTR-303ALS-01, HLK-LD2410C and others. `add_wurth_parts.py` adds three parts to the pack Parts_Wurth: a transformer for PoE, a sunk RJ45 jack and an infrared LED.
 
-`add_greenpak.py` adds the library `GreenPAK` of Renesas. Several of its cases are called STQFN-20 and measure 2 x 3 mm with different pads, so a chip is added only with the land pattern of its own case.
+`add_greenpak.py` adds the library `GreenPAK` of Renesas: the whole family from SLG46108 to SLG47528, with the chips for vehicles. Cases of the same name and size have different pads (four of them are an STQFN-20 of 2 x 3 mm), so every chip has the land pattern of its own datasheet. KiCad has two of these cases; `land_patterns.py` draws the other footprints and their 3D shapes from the numbers in `add_greenpak.py`.
+
+`add_cpld.py` adds the library `Microchip_CPLD`: the ATF1504 with 64 macrocells, 5 V (AS, ASL) and 3.3 V (ASV, ASVL), in PLCC-44, PLCC-84, TQFP-44 and TQFP-100.
 
 `add_protection.py` draws the library `Diode_TVS`: every protective diode in one style, the arrays with what is inside them, and the series SMF, SMAJ, SMBJ and SMCJ (stand-off 5 V to 170 V, SMF to 58 V, one and both directions). The voltages and the peak currents are those in the tables of Littelfuse (SMBJ: of Fairchild).
 

@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.27.5",
+   "version": "2026.12.27.6",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -293,8 +293,8 @@
     {
      "name": "GreenPAK.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/GreenPAK.ctrllib",
-     "size": 21943,
-     "sha256": "08cf2da9f17f094823422d9c900f532546c656b087bbfbfedbf90366ee0db9fd"
+     "size": 149003,
+     "sha256": "d691c0728911ce2603c01718a9c7392bfe7ef676817f27aaf72de8f3d1824e1d"
     },
     {
      "name": "Hydraulics.ctrllib",
@@ -435,6 +435,12 @@
      "sha256": "8767b4394195ae8a6dc57bc1fa4036cbea781761ec8f8c600dd212c95171dd1c"
     },
     {
+     "name": "Microchip_CPLD.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Microchip_CPLD.ctrllib",
+     "size": 117732,
+     "sha256": "42db3d6a26a8b09d1a42caf588364b52caf6dcf80bbbf21bc0d32610fa5d183e"
+    },
+    {
      "name": "Microchip_MCU.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Microchip_MCU.ctrllib",
      "size": 3953,
@@ -473,14 +479,14 @@
     {
      "name": "Package_DFN_QFN.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrllib",
-     "size": 228347,
-     "sha256": "b89182fdd8dedc256e4ae94c72a4a5d566b9c920d1fabcf1228022c2800ae761"
+     "size": 319268,
+     "sha256": "89c2ce7f2e8c3a29fbcaaf6661cc8cbcb3aa9a107294271e12a6ec0575a105b5"
     },
     {
      "name": "Package_DFN_QFN.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrlmodels",
-     "size": 596748,
-     "sha256": "99dad40e269fbb268489458ddb3561ddb175af0c91049fb98b401b1b79e2984e"
+     "size": 722950,
+     "sha256": "536245a9921488b64813accc38538931abf80e6509c1e0087ed3e97d0b13b59e"
     },
     {
      "name": "Package_DIP.ctrllib",
@@ -495,16 +501,28 @@
      "sha256": "ef2792432b0600279f19a05d8b6c5773e881822fda4960e9a02eabec4c355e99"
     },
     {
+     "name": "Package_LCC.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_LCC.ctrllib",
+     "size": 22459,
+     "sha256": "ff80aed9742b498f98410c7862760537b12d46e47cb2aacc68567036157ba4e7"
+    },
+    {
+     "name": "Package_LCC.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_LCC.ctrlmodels",
+     "size": 35672,
+     "sha256": "692c0b20ad0840afa7c15e909c1a9d1295442e9a76d4c2e18aaba274633706cb"
+    },
+    {
      "name": "Package_QFP.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_QFP.ctrllib",
-     "size": 46746,
-     "sha256": "5e1374ce08db83aa0ddea1b8ae164ee3d609dbd5567a9d574da69ce43cb2cf3a"
+     "size": 69161,
+     "sha256": "66a4646e3953f2a8afc5cc6dec82c64cd10d41682c8b4a7b74dd47e1f6b43359"
     },
     {
      "name": "Package_QFP.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_QFP.ctrlmodels",
-     "size": 589635,
-     "sha256": "8e3f646010788b1b3bfee77be0fe5231f7ada526e9e49b2a7bbcf70be9c90d50"
+     "size": 958042,
+     "sha256": "8d2b7db8cb27b1953529349b753c6b2cd6eab1a883f4a8a879a907d254a632fc"
     },
     {
      "name": "Package_SO.ctrllib",
