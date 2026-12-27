@@ -48,7 +48,7 @@ The Silan datasheets (with the pin table and the package drawing) are on silan.c
 - The 3D models of these packages are made by `gen3d` (a simple body and pins from the dimensions of the drawing, for SOP pins to the side):
 
 ```
-g++ -O1 -std=c++17 -w -I/usr/include/opencascade tools/ipm/gen3d.cpp -o tools/ipm/gen3d -lTKXDESTEP -lTKSTEP -lTKXCAF -lTKLCAF -lTKCAF -lTKXSBase -lTKPrim -lTKTopAlgo -lTKBRep -lTKG3d -lTKGeomBase -lTKMath -lTKernel -lTKCDF
+g++ -O1 -std=c++17 -w -I/usr/include/opencascade tools/ipm/gen3d.cpp -o tools/ipm/gen3d -lTKXDESTEP -lTKSTEP -lTKXCAF -lTKLCAF -lTKCAF -lTKXSBase -lTKOffset -lTKBO -lTKBool -lTKPrim -lTKTopAlgo -lTKBRep -lTKG3d -lTKGeomBase -lTKGeomAlgo -lTKMath -lTKernel -lTKCDF
 ```
 
 The script runs it itself (or the path in `IPM_GEN3D`) and writes the models into the folder with the models.

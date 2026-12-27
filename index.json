@@ -486,7 +486,7 @@
      "name": "Package_DFN_QFN.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrlmodels",
      "size": 722950,
-     "sha256": "536245a9921488b64813accc38538931abf80e6509c1e0087ed3e97d0b13b59e"
+     "sha256": "1d73b19f05c9565b2e9392115b982202ea64dc42aabf244b66065bc4245ae05d"
     },
     {
      "name": "Package_DIP.ctrllib",
@@ -509,8 +509,8 @@
     {
      "name": "Package_LCC.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_LCC.ctrlmodels",
-     "size": 35672,
-     "sha256": "692c0b20ad0840afa7c15e909c1a9d1295442e9a76d4c2e18aaba274633706cb"
+     "size": 414316,
+     "sha256": "14e67ade0e8159ae28670e91d84648827f1439749cc39c7dc7565e0478bab176"
     },
     {
      "name": "Package_QFP.ctrllib",

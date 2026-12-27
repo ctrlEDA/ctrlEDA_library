@@ -57,19 +57,18 @@ CHIPS += [(f'ATF1504ASVL-20{code}', case, '3.0 V to 3.6 V, 20 ns, low power', V,
 add_parts.SYMBOLS = {'Microchip_CPLD': [cpld(*chip) for chip in CHIPS]}
 
 
-def plcc(count, body, over):
-    """The simple shape of a PLCC: leads that go down at the edge and turn under the body. body, over: width of the body and over the leads."""
-    side, lines = count // 4, [f'body 0 0 {body} {body} 0.6 4.3']
+def plcc(count, body, over, contact):
+    """PLCC from the drawings 44J and 84J of the datasheet (JEDEC MS-018): the middles of the limits. body: D1, over: D across the leads, contact: D2 between the lines
+    where the leads touch the board. The other dimensions are the same in both: A 4.38, A1 2.67, B 0.74, B1 0.43, thickness 0.254, the corner 1.14, the others 0.5."""
+    side, lines = count // 4, ['black', f'mould {body} {body} 0.75 2.54 4.38 5 1.14 0.5 1.14', f'dimple 0 {-body / 2 + 2.3:.3f} 0.6 0.1']
     for i in range(side):
-        at = (i - (side - 1) / 2) * 1.27
-        for s in (1, -1):
-            edge, foot = s * (over / 2 - 0.15), s * (over / 2 - 0.65)
-            lines += [f'pin {edge:.3f} {at:.3f} 0.3 0.7 0.3 2.4', f'pin {foot:.3f} {at:.3f} 1.3 0.45 0 0.3', f'pin {at:.3f} {edge:.3f} 0.7 0.3 0.3 2.4', f'pin {at:.3f} {foot:.3f} 0.45 1.3 0 0.3']
-    lines.append(f'mark 0 {-body / 2 + 1.6:.2f} 0.5 4.3')          # pin 1 is in the middle of the upper side
+        at, far = (i - (side - 1) / 2) * 1.27, contact / 2
+        for x, y, turn in ((far, at, 0), (at, -far, 90), (-far, at, 180), (at, far, 270)):
+            lines.append(f'jlead {x:.3f} {y:.3f} {turn} 0.74 0.43 0.254 {(over - contact) / 2:.3f} 2.67 1.6 0.3')
     return '\n'.join(lines) + '\n'
 
 
-MODEL = {'PLCC-44': plcc(44, 16.58, 17.53), 'PLCC-84': plcc(84, 29.3, 30.23)}
+MODEL = {'PLCC-44': plcc(44, 16.586, 17.526, 15.494), 'PLCC-84': plcc(84, 29.312, 30.226, 28.194)}
 add_parts.SHAPES = {FOOTPRINT[case]: text for case, text in MODEL.items()}
 add_parts.FOOTPRINTS = {'Package_QFP': [(f'Package_QFP/{FOOTPRINT[c]}', None) for c in ('TQFP-44', 'TQFP-100')], 'Package_LCC': [(f'Package_LCC/{FOOTPRINT[c]}', FOOTPRINT[c]) for c in MODEL]}
 add_parts.MODELS, add_parts.PIN_TYPES = {}, {}

@@ -63,7 +63,7 @@ def footprint(name, description, width, height, pads, tall, square=()):
             shape = 'rect' if pad[0] in square else 'roundrect'
             out.append(f'(pad "{pad[0]}" smd {shape} (at {at(pad[1], pad[2])}) (size {n(pad[3])} {n(pad[4])}) {layers}' + (')' if shape == 'rect' else ' (roundrect_rratio 0.25))'))
     # The 3D shape: the body and the part of every pad that lies under it.
-    shape = [f'body 0 0 {n(width)} {n(height)} 0.02 {n(tall)}']
+    shape = ['black', f'body 0 0 {n(width)} {n(height)} 0.02 {n(tall)}']
     for b in boxes:
         x0, y0, x1, y1 = max(b[0], -X - 0.01), max(b[1], -Y - 0.01), min(b[2], X + 0.01), min(b[3], Y + 0.01)
         shape.append(f'pin {at((x0 + x1) / 2, (y0 + y1) / 2)} {n(x1 - x0)} {n(y1 - y0)} 0 {n(min(0.15, tall / 3))}')
