@@ -20,7 +20,7 @@ By hand: download the files of a pack from [Releases](../../releases) and put th
 | Pack | Content | Licence | Source |
 | --- | --- | --- | --- |
 | Würth Elektronik (six packs by kind: connectors; inductors and transformers; capacitors and other passives; LEDs and optoelectronics; switches, shielding and mounting parts; power modules, radio and sensors) | parts with 3D models | licence terms of Würth Elektronik eiSos, the file `License_Terms_WE_KiCad_library.pdf` in every pack | https://github.com/WurthElektronik/KiCad-Library |
-| Common parts | Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models (1047 symbols, 334 footprints) | CC BY 4.0 (LICENSE.txt) | the folder [`packs/Common`](packs/Common) |
+| Common parts | Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models (1045 symbols, 356 footprints) | CC BY 4.0 (LICENSE.txt) | the folder [`packs/Common`](packs/Common) |
 | STM32 microcontrollers | A library for every series (C0 to WL) and one of their packages, with 3D models (2822 symbols, 117 footprints) | CC-BY-SA 4.0 with the design exception (LICENSE.md) | the folder [`packs/STM32_MCU`](packs/STM32_MCU) |
 | NXP MCX microcontrollers | MCX A and MCX N with their packages and 3D models (78 symbols, 7 footprints) | GPL-3.0; KiCad parts CC-BY-SA 4.0 (LICENSE.md) | the folder [`packs/NXP_MCU`](packs/NXP_MCU) |
 | Power modules (IPM) | Three-phase power modules of Fuji Electric, Mitsubishi Electric and Silan, with 3D models (204 symbols, 27 footprints) | GPL-3.0; 3D models of the manufacturers (LICENSE.txt) | the folder [`packs/Power_Module`](packs/Power_Module) |

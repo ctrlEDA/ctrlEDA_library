@@ -5,16 +5,22 @@
 ```
 tools/common/add_parts.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
 tools/common/add_protection.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
+tools/common/repair_parts.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
+tools/repair_packs.py
 tools/own_packs.py <version> https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs
 ```
 
 A new part is one entry in `SYMBOLS`: `box()` draws a rectangle with pins, `like()` takes the drawing of a part that is there. A footprint of KiCad goes to `FOOTPRINTS`, a missing 3D model of a footprint to `MODELS`.
 
-`add_protection.py` draws the library `Diode_TVS`: every protective diode in one style, the arrays with what is inside them, and the series SMF, SMAJ, SMBJ and SMCJ (stand-off 5 V to 170 V, SMF to 58 V, one and both directions). The voltages of the series are those of the SMBJ datasheet; the peak current is given only for SMBJ.
+`add_protection.py` draws the library `Diode_TVS`: every protective diode in one style, the arrays with what is inside them, and the series SMF, SMAJ, SMBJ and SMCJ (stand-off 5 V to 170 V, SMF to 58 V, one and both directions). The voltages and the peak currents are those in the tables of Littelfuse (SMBJ: of Fairchild).
+
+`repair_parts.py` corrects parts that came from other libraries: numbers and names of pins, cases, missing footprints and 3D models, empty texts. The part is one entry in `SYMBOLS`, `FOOTPRINTS`, `MODELS` or `TEXTS`.
+
+`checked.json` says what the pins of a part were compared with, and the part carries it in its field `checked`: the datasheet, the table of the manufacturer or the KiCad libraries. **A part without this field was not compared with anything.** `tools/check_parts.py` looks for parts that are not whole: pins without a pad, pads without a pin, missing footprints and 3D models, empty texts.
 
 | File in `models` | What it is |
 | --- | --- |
-| `*.txt` | simplified shapes made of boxes and pins for `tools/ipm/gen3d.cpp`, for parts without a model of the manufacturer (Silvertel Ag99xxLP, crystal 3215, diode DO-201AE) |
+| `*.txt` | simplified shapes made of boxes and pins for `tools/ipm/gen3d.cpp`, for parts without a model of the manufacturer (Silvertel Ag99xxLP, crystal 3215, diode DO-201AE); the simple shapes in `repair_parts.py` are made the same way |
 | `*.step` | from KiCad, https://github.com/KiCad/kicad-packages3D, CC-BY-SA 4.0 with the design exception |
 
 Verify the pins and the land pattern of a part against the datasheet before a board is made.
