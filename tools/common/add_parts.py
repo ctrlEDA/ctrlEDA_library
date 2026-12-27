@@ -70,7 +70,8 @@ SYMBOLS = {
             manufacturer='Silvertel', mpn='Ag9905LPB', description='Isolated PoE module IEEE 802.3af, 5 V, 1500 V isolation, through-hole. At least 200 mA of load', keywords='poe pd power over ethernet isolated',
             datasheet='https://silvertel.com/ag9900/')],
     'Diode': [
-        like(('Diode', 'DF02S'), 'MB2S', 'Diode_Bridge_Vishay_MBLS', dict(zip('1234', ['+', '-', '~', '~'])), manufacturer='Vishay', mpn='MB2S-E3/80', description='Bridge rectifier 200 V, 0.5 A, TO-269AA (MBLS)',
+        # The numbers of its pins are put where they belong by repair_parts.py.
+        like(('Diode', 'DF02S'), 'MB2S', 'TO-269AA', dict(zip('1234', ['~', '~', '+', '-'])), manufacturer='Vishay', mpn='MB2S-E3/80', description='Bridge rectifier 200 V, 0.5 A, TO-269AA',
              keywords='rectifier acdc bridge', datasheet='https://www.vishay.com/docs/88661/mb2s.pdf')],
     'Connector_USB': [
         box('USB4210-GF-A', 'J', 'GCT_USB4210-GF-A_REVA', [], [('A4', 'VBUS', P), ('A9', 'VBUS', P), ('B4', 'VBUS', P), ('B9', 'VBUS', P), ('A5', 'CC1', IO), ('B5', 'CC2', IO), ('A6', 'D+', IO), ('B6', 'D+', IO), ('A7', 'D-', IO), ('B7', 'D-', IO),
@@ -91,7 +92,7 @@ SYMBOLS = {
 # ---- footprints of KiCad: library -> (folder and name, model of its own instead of that of KiCad) ----------------------------------------------
 FOOTPRINTS = {
     'Converter_DCDC': [('Converter_DCDC/Converter_DCDC_Silvertel_Ag99xxLP_THT', 'Ag99xxLP')],
-    'Diode': [('Diode_SMD/Diode_Bridge_Vishay_MBLS', None)],
+    'Diode': [('Package_TO_SOT_SMD/TO-269AA', None)],
     'Connector_Card': [('Connector_Card/microSD_HC_Hirose_DM3D-SF', None)],
     'Inductor': [('Inductor_SMD/L_Wuerth_MAPI-4030', None)],
     'Mechanical': [('Jumper/SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm', None)],
@@ -119,8 +120,11 @@ def main():
 
     for library in sorted({*SYMBOLS, *FOOTPRINTS, *MODELS, *PIN_TYPES}):
         path = os.path.join(PACK, library + '.ctrllib')
-        with open(path, encoding='utf-8') as file:
-            old = json.load(file)
+        if os.path.exists(path):
+            with open(path, encoding='utf-8') as file:
+                old = json.load(file)
+        else:                                          # a new library
+            old = dict(format='ctrlboard-library', version=1, units='nm', footprints=[], symbols=[])
         new = os.path.join(scratch, library + '.ctrllib')
         wanted, work = {}, os.path.join(scratch, library)
         os.makedirs(work)
@@ -143,7 +147,7 @@ def main():
             with open(new, encoding='utf-8') as file:
                 made = {f['name']: f for f in json.load(file)['footprints']}
             models_file = path[:-len('.ctrllib')] + '.ctrlmodels'
-            magic, models = read_models(models_file)
+            magic, models = read_models(models_file) if os.path.exists(models_file) else (None, {})
             new_magic, new_models = read_models(new[:-len('.ctrllib')] + '.ctrlmodels')
             for name, (_, _, whole) in wanted.items():
                 footprint = made[name]

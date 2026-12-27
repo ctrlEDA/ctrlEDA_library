@@ -131,20 +131,28 @@ VOLTAGES = '''5.0 6.40 9.2 65.2|6.0 6.67 10.3 58.3|6.5 7.22 11.2 53.6|7.0 7.78 1
 22 24.4 35.5 16.9|24 26.7 38.9 15.4|26 28.9 42.1 14.3|28 31.1 45.4 13.2|30 33.3 48.4 12.4|33 36.7 53.3 11.3|36 40.0 58.1 10.3|40 44.4 64.5 9.3|43 47.8 69.4 8.6|45 50.0 72.7 8.3
 48 53.3 77.4 7.8|51 56.7 82.4 7.3|54 60.0 87.1 6.9|58 64.4 93.6 6.4|60 66.7 96.8 6.2|64 71.1 103 5.8|70 77.8 113 5.3|75 83.3 121 5.0|78 86.7 126 4.8|85 94.4 137 4.4
 90 100 146 4.1|100 111 162 3.7|110 122 177 3.4|120 133 193 3.1|130 144 209 2.9|150 167 243 2.5|160 178 259 2.3|170 189 275 2.2'''.replace('\n', '|').split('|')
+# Peak currents of the other series in the order of VOLTAGES, from the tables of Littelfuse; SMCJ has no type of 160 V.
+PEAKS = {
+    'SMF': '21.7 19.4 17.9 16.7 15.5 14.7 13.9 13.0 11.8 11.0 10.1 9.3 8.6 8.2 7.7 7.2 6.8 6.2 5.6 5.1 4.8 4.4 4.1 3.8 3.4 3.1 2.9 2.8 2.6 2.4 2.3 2.1',
+    'SMAJ': '43.5 38.8 35.7 33.3 31.0 29.4 27.8 26.0 23.5 22.0 20.1 18.6 17.2 16.4 15.4 14.5 13.7 12.3 11.3 10.3 9.5 8.8 8.3 7.5 6.9 6.2 5.8 5.5 5.2 4.9 4.6 4.3 4.1 3.9 3.5 3.3 3.2 2.9 2.7 2.5 2.3 2.1 1.9 1.6 1.5 1.5',
+    'SMCJ': '163 145.7 134 125 116.3 110.3 104.2 97.4 88.3 82.5 75.4 69.8 64.7 61.5 57.7 54.4 51.4 46.3 42.3 38.6 35.7 33.1 31.0 28.2 25.9 23.3 21.7 20.6 19.4 18.2 17.3 16.1 15.5 14.6 13.3 12.4 11.9 11.0 10.3 9.3 8.5 7.8 7.2 6.2 - 5.5',
+}
 SERIES = (('SMF', 200, 'SOD-123FL', 'SOD-123FL', 58), ('SMAJ', 400, 'SMA', 'SMA (DO-214AC)', 170), ('SMBJ', 600, 'SMB', 'SMB (DO-214AA)', 170), ('SMCJ', 1500, 'SMC', 'SMC (DO-214AB)', 170))
 
 
 def series():
     for name, power, footprint, case, last in SERIES:
-        for row in VOLTAGES:
+        peaks = PEAKS.get(name, '').split()
+        for i, row in enumerate(VOLTAGES):
             stand, low, clamp, current = row.split()
             if float(stand) > last: continue
+            if peaks: current = peaks[i]
+            if current == '-': continue
             for end, both in (('A', False), ('CA', True)):
-                peak = f', Ipp {current} A' if name == 'SMBJ' else ''
                 yield f'{name}{stand}{end}', one(both), footprint, dict(
                     manufacturer='Littelfuse', mpn=f'{name}{stand}{end}', keywords='tvs surge transient suppressor diode ' + ('bidirectional' if both else 'unidirectional'),
                     datasheet=f'https://www.littelfuse.com/products/tvs-diodes/surface-mount/{name.lower()}',
-                    description=f'TVS diode {power} W (10/1000 us), {"bidirectional" if both else "unidirectional"}, stand-off {stand} V, breakdown from {low} V, clamping {clamp} V{peak}, {case}')
+                    description=f'TVS diode {power} W (10/1000 us), {"bidirectional" if both else "unidirectional"}, stand-off {stand} V, breakdown from {low} V, clamping {clamp} V, Ipp {current} A, {case}')
 
 
 TI, NX = 'Texas Instruments', 'Nexperia'
@@ -207,7 +215,7 @@ def main():
         magic, models = read_models(path + '.ctrlmodels'); _, more = read_models(new[:-len('.ctrllib')] + '.ctrlmodels')
         models[footprint['model']] = more[footprint['model']]
         write_models(path + '.ctrlmodels', magic, models); write_library(lib, path + '.ctrllib')
-    lib = load('Diode_TVS'); there = {s['name']: s for s in lib['symbols']}
+    lib = load('Diode_TVS'); there = {s['name']: s for s in lib['symbols'] if s['name'] not in ('SMCJ160A', 'SMCJ160CA')}
     for name, drawing, footprint, fields in [*PARTS, *series()]:
         old = there.get(name, dict(name=name, value=name, prefix='D', fields=dict(source='ctrlLIBRARY, Diode_TVS')))
         kept = old['fields']
