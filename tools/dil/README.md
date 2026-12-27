@@ -34,7 +34,7 @@ The pads have no solder paste: a bump of solder would not let the clip on. The l
 ## Where the numbers come from
 
 - From the catalogue: pitch 2.54, material 0.25, the wide part of the lead 1.4, the lead 0.5, the finger 0.6 wide and 1.25 long, stand-off 2.00.
-- **Chosen here, not from the catalogue** (it gives no land pattern): the pads of 1.6 x 1.2 mm, 0.3 mm from the edge, the plated holes in them, 3.3 mm of lead under the stand-off, and the size of the board. Its width is the distance of the rows less the thickness of one lead and 0.07 mm; its length is 2.54 mm for a pair of leads less 0.2 mm, so that modules fit one behind another.
+- **Chosen here, not from the catalogue** (it gives no land pattern): the pads of 1.6 x 1.2 mm, 0.3 mm from the edge, the plated hole of 0.3 mm in the middle of each, 3.3 mm of lead under the stand-off, and the size of the board. Its width is the distance of the rows less the thickness of one lead and 0.07 mm; its length is 2.54 mm for a pair of leads less 0.2 mm, so that modules fit one behind another.
 - The shape of the bent fingers and of the ceramic cases is drawn approximately.
 
 Nothing here has been tried on a real board. Order samples and make one module before a series.

@@ -79,10 +79,8 @@ def edges(name, count, row, frame):
         ring = [(-a, -Y - 0.3), (a, -Y - 0.3), (a, Y), (b, Y), (b, -Y - 0.25), (-b, -Y - 0.25), (-b, Y), (-a, Y)]
         out.append(f'(fp_poly (pts {" ".join(f"(xy {n(x)} {n(y)})" for x, y in ring)}) (stroke (width 0.05) (type solid)) (fill none) (layer "{side}.CrtYd"))')
     for number, s, x, y in places(count, X - SILVER_EDGE - PAD_LONG / 2):
-        for side in 'FB':                                      # no paste: a bump of solder would not let the clip on
-            out.append(f'(pad "{number}" smd {"rect" if number == 1 else "roundrect"} (at {n(x)} {n(y)}) (size {PAD_LONG} {PAD_WIDE}) (layers "{side}.Cu" "{side}.Mask")' + (')' if number == 1 else ' (roundrect_rratio 0.2))'))
-        # A plated hole at the inner end, past the finger (1.25 mm): the two pads are one net without the lead too.
-        out.append(f'(pad "{number}" thru_hole circle (at {n(x - s * (PAD_LONG / 2 - 0.35))} {n(y)}) (size 0.6 0.6) (drill 0.3) (layers "*.Cu" "*.Mask"))')
+        # One pad through the board, so that both fingers are one net; the finger touches it beside the hole. No paste: a bump of solder would not let the clip on.
+        out.append(f'(pad "{number}" thru_hole {"rect" if number == 1 else "roundrect"} (at {n(x)} {n(y)}) (size {PAD_LONG} {PAD_WIDE}) (drill 0.3) (layers "*.Cu" "*.Mask")' + (')' if number == 1 else ' (roundrect_rratio 0.2))'))
         if number == 1:
             x, y = -b + 0.25, y
             out.append(f'(fp_poly (pts (xy {n(x - 0.2)} {n(y)}) (xy {n(x + 0.2)} {n(y - 0.28)}) (xy {n(x + 0.2)} {n(y + 0.28)})) (stroke (width 0.1) (type solid)) (fill yes) (layer "F.SilkS"))')

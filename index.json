@@ -807,13 +807,13 @@
    "title": "DIL and DIP cases, hybrid modules",
    "description": "Hybrid modules DIL-6 to DIL-64 on edge clip leads of Batten & Allen, and the cases DIP, CERDIP and SMDIP, with 3D models",
    "license": "CC BY 4.0; KiCad parts CC-BY-SA 4.0 (LICENSE.txt)",
-   "version": "2026.12.27.1",
+   "version": "2026.12.27.2",
    "files": [
     {
      "name": "Hybrid_DIL.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Hybrid_DIL.ctrllib",
-     "size": 1338487,
-     "sha256": "cf38493bfe5aa22ad06ffb65a2d518dc7108572909480bcf3b5fae91d0ce77d9"
+     "size": 728687,
+     "sha256": "1111e4b1dfc6dff29859348f8871adbbb4d81a2654e2e8476da5621df157a239"
     },
     {
      "name": "Hybrid_DIL.ctrlmodels",
