@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.27.6",
+   "version": "2026.12.27.8",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -479,14 +479,14 @@
     {
      "name": "Package_DFN_QFN.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrllib",
-     "size": 319268,
-     "sha256": "89c2ce7f2e8c3a29fbcaaf6661cc8cbcb3aa9a107294271e12a6ec0575a105b5"
+     "size": 327806,
+     "sha256": "82b52d88fe0f49ab0504cad9c7f90b22c9138bc36c32b8544174734ea297e33d"
     },
     {
      "name": "Package_DFN_QFN.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrlmodels",
-     "size": 722950,
-     "sha256": "1d73b19f05c9565b2e9392115b982202ea64dc42aabf244b66065bc4245ae05d"
+     "size": 735674,
+     "sha256": "d2f8ed3494f8535eb01a974c2abab5b5a64dcf90a5ba4f6ce8c80afe873edc26"
     },
     {
      "name": "Package_DIP.ctrllib",
@@ -527,26 +527,26 @@
     {
      "name": "Package_SO.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_SO.ctrllib",
-     "size": 111012,
-     "sha256": "eb1801c130d656036fb888c7b0baa3d627effcb434038f1e014d3efbaa39ee0d"
+     "size": 118103,
+     "sha256": "3867e573cfbcfafc7b452b554d2c688f8444fa190a9e92208b90b65d3e0b55b9"
     },
     {
      "name": "Package_SO.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_SO.ctrlmodels",
-     "size": 604925,
-     "sha256": "431acddef3583b54306acaa3ed2eccd480daeddb50e0bdd22079b04e59d47e2a"
+     "size": 619620,
+     "sha256": "68019910e30091a5305bdc2a913c252d61d3443ba233bd8a727486cdf43ba182"
     },
     {
      "name": "Package_TO_SOT.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_TO_SOT.ctrllib",
-     "size": 69029,
-     "sha256": "b071a8c5c5abd86dde06e36012f629cfd495d4f6ed3d5249259e0d05b22bdbcf"
+     "size": 71481,
+     "sha256": "7169d9a798f73f595d6cce704a74c25409b3c056d57af870d032fbbed2309cc3"
     },
     {
      "name": "Package_TO_SOT.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_TO_SOT.ctrlmodels",
-     "size": 169000,
-     "sha256": "700a99ff1b160ed7eaeb6ed574efdda9d19d8d160c905fb46128c7205edb9bce"
+     "size": 173172,
+     "sha256": "a823ed915f1a51c32d20b6faffe2a4d401c75ee8cecb3d7bddf5b7c15c57dad4"
     },
     {
      "name": "Power_Protection.ctrllib",
@@ -739,6 +739,12 @@
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/TI_MCU.ctrllib",
      "size": 11652,
      "sha256": "319a504736b48f8fcc40b05a23f6aa2983e1a0e9c4fbdb1450de65e84fbfd69b"
+    },
+    {
+     "name": "TI_TPLD.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/TI_TPLD.ctrllib",
+     "size": 18811,
+     "sha256": "25fe4ee377bc62275d8cb26b50d5a64de1802320177de6436619e62b33d9e3fc"
     },
     {
      "name": "Thyristor.ctrllib",
