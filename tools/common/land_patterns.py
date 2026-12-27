@@ -81,3 +81,18 @@ def anchor(points):
         for x0, x1 in zip(cuts[::2], cuts[1::2]):
             best = max(best, (round(x1 - x0, 6) - abs(i - 10) * 1e-3, (x0 + x1) / 2, y))
     return round(best[1], 4), round(best[2], 4)
+
+
+def gull(count, width, length, tall, over, foot, lead, thick, pitch=0.5):
+    """The 3D shape of a body with bent leads on two sides, from the middles of the limits of the drawing. over: across the leads, foot: the length that lies on the board."""
+    n, half = lambda v: f'{v:.4g}', count // 2
+    middle, low = tall / 2 + 0.03, 0.1
+    out = ['black', f'mould {width} {length} {low} {n(middle)} {tall} 10 0.05 0.05 0', f'dimple {n(-width / 2 + 0.45)} {n(-length / 2 + 0.45)} 0.18 0.05']
+    a, heel, t = width / 2 - 0.15, over / 2 - foot, thick
+    rise = min(heel + 0.02, over / 2 - foot * 0.9)
+    knee = (width / 2 + rise) / 2
+    profile = [(a, middle + t / 2), (knee, middle + t / 2), (rise + t, t), (over / 2, t), (over / 2, 0), (rise, 0), (knee - t * 0.8, middle - t / 2), (a, middle - t / 2)]
+    for i in range(half):
+        y = (i - (half - 1) / 2) * pitch
+        for s in (-1, 1): out.append(f'prism y {n(y - lead / 2)} {n(y + lead / 2)} ' + ' '.join(f'{n(s * u)} {n(z)}' for u, z in profile))
+    return '\n'.join(out) + '\n'

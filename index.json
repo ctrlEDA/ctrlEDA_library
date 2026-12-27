@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.27.8",
+   "version": "2026.12.27.9",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -405,10 +405,16 @@
      "sha256": "7687415538c08d95d563cde2219c42eca9026646e505b50dad5aae5246fbd4be"
     },
     {
+     "name": "Lattice_FPGA.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Lattice_FPGA.ctrllib",
+     "size": 36126,
+     "sha256": "6bbc733d9745a5cdf29c720ef837603dec359d19f73900ce0c48a78d23126db6"
+    },
+    {
      "name": "Logic.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Logic.ctrllib",
-     "size": 18204,
-     "sha256": "c7292cf879715bc7a07b2fb984ceda6201b5822e5d0285d5f5b0469372e717cc"
+     "size": 31210,
+     "sha256": "67088efdb815caa570e1aafc278ed78fabccbf22599289b82fbcdcffa2661dfe"
     },
     {
      "name": "Logo.ctrllib",
@@ -479,14 +485,14 @@
     {
      "name": "Package_DFN_QFN.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrllib",
-     "size": 327806,
-     "sha256": "82b52d88fe0f49ab0504cad9c7f90b22c9138bc36c32b8544174734ea297e33d"
+     "size": 345370,
+     "sha256": "bcd5d54d2c775f974b145afb9db603293cd968c39dce24606f7b982059ecd8d6"
     },
     {
      "name": "Package_DFN_QFN.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrlmodels",
-     "size": 735674,
-     "sha256": "d2f8ed3494f8535eb01a974c2abab5b5a64dcf90a5ba4f6ce8c80afe873edc26"
+     "size": 744032,
+     "sha256": "c496f636cb559d0de58291054bbf10d3aa823283852d7076248ebefe3a3a39f0"
     },
     {
      "name": "Package_DIP.ctrllib",
@@ -527,14 +533,14 @@
     {
      "name": "Package_SO.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_SO.ctrllib",
-     "size": 118103,
-     "sha256": "3867e573cfbcfafc7b452b554d2c688f8444fa190a9e92208b90b65d3e0b55b9"
+     "size": 134729,
+     "sha256": "05254039b86e0352b4cc8751b2a4afc65374fba968f74978a68dfa883955aedc"
     },
     {
      "name": "Package_SO.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_SO.ctrlmodels",
-     "size": 619620,
-     "sha256": "68019910e30091a5305bdc2a913c252d61d3443ba233bd8a727486cdf43ba182"
+     "size": 772062,
+     "sha256": "8431f3273ba9a4ebf4a9df94882d9fa6e94514ff3688648e7cc1e4ab329dc6c5"
     },
     {
      "name": "Package_TO_SOT.ctrllib",

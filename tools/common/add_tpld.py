@@ -9,7 +9,7 @@ import sys
 
 import add_parts
 from add_parts import I, IO, PI, box
-from land_patterns import border, footprint, grid
+from land_patterns import border, footprint, grid, gull
 
 RWB, RWS, RJY = 'Texas_RWB0012A_X2QFN-12_1.6x1.6mm_P0.4mm', 'Texas_RWS0012A_X2QFN-12_1.6x1.6mm_P0.4mm', 'Texas_RJY0020A_UQFN-20_2x3mm_P0.4mm'
 DGS20, DYY = 'Texas_DGS0020A_TSSOP-20_3x5.1mm_P0.5mm', 'Texas_DYY0014A_SOT-23-THN-14_2x4.2mm_P0.5mm'
@@ -23,21 +23,6 @@ for number in (1, 2, 6, 7, 11, 12, 16, 17): side[number] = (0.95 if number > 10 
 for name, size, pads, tall in ((RWB, (1.6, 1.6), border(grid(2, 0.4), grid(4, 0.4), LONG, SHORT), 0.4), (RWS, (1.6, 1.6), border(grid(4, 0.4), grid(2, 0.4), SHORT, LONG), 0.4), (RJY, (2, 3), side, 0.55)):
     text = f'{name.split("_")[2]}, {size[0]:g} x {size[1]:g} x {tall:g} mm, drawing {name.split("_")[1]} of Texas Instruments'
     add_parts.DRAWN[name] = footprint(name, text, *size, [(k, *v) for k, v in pads.items()], tall)
-
-
-def gull(count, width, length, tall, over, foot, lead, thick):
-    """A body with bent leads at 0.5 mm, from the middles of the limits of the drawing. over: across the leads, foot: the length that lies on the board."""
-    n, half = lambda v: f'{v:.4g}', count // 2
-    middle, low = tall / 2 + 0.03, 0.1
-    out = ['black', f'mould {width} {length} {low} {n(middle)} {tall} 10 0.05 0.05 0', f'dimple {n(-width / 2 + 0.45)} {n(-length / 2 + 0.45)} 0.18 0.05']
-    a, heel, t = width / 2 - 0.15, over / 2 - foot, thick
-    rise = min(heel + 0.02, over / 2 - foot * 0.9)
-    knee = (width / 2 + rise) / 2
-    profile = [(a, middle + t / 2), (knee, middle + t / 2), (rise + t, t), (over / 2, t), (over / 2, 0), (rise, 0), (knee - t * 0.8, middle - t / 2), (a, middle - t / 2)]
-    for i in range(half):
-        y = (i - (half - 1) / 2) * 0.5
-        for s in (-1, 1): out.append(f'prism y {n(y - lead / 2)} {n(y + lead / 2)} ' + ' '.join(f'{n(s * u)} {n(z)}' for u, z in profile))
-    return '\n'.join(out) + '\n'
 
 
 rows = {k: v for k, v in border(grid(7, 0.5), [], (1.5, 1.05, 0.30), (0, 0, 0)).items()}
