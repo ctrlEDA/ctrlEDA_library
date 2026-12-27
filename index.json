@@ -711,6 +711,18 @@
      "sha256": "c427d090e9fde75c08658b807ab1d04c9e98af112928d6dfe14a1376a2aba5b3"
     },
     {
+     "name": "Socket.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Socket.ctrllib",
+     "size": 464553,
+     "sha256": "57438ff4bc8d9cf2f9d20477818b71bff2e557d5443234f7039d2701fa3f85df"
+    },
+    {
+     "name": "Socket.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Socket.ctrlmodels",
+     "size": 5974161,
+     "sha256": "c7e47c99c0968d813de63fe711d98bdb21ec97cdfc12f2d7e6c3b34ef6ff57fd"
+    },
+    {
      "name": "Switch.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Switch.ctrllib",
      "size": 22817,

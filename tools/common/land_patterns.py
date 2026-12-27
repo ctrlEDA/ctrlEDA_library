@@ -26,8 +26,8 @@ def corners(pad):
     return [(x - w / 2, y - h / 2), (x + w / 2, y - h / 2), (x + w / 2, y + h / 2), (x - w / 2, y + h / 2)]
 
 
-def footprint(name, description, width, height, pads, tall, square=()):
-    """The text of the .kicad_mod file and the text of the 3D shape. square: numbers of pads without rounded corners (exposed pads)."""
+def footprint(name, description, width, height, pads, tall, square=(), one=None):
+    """The text of the .kicad_mod file and the text of the 3D shape. square: numbers of pads without rounded corners (exposed pads). one: the place of the mark of pin 1, if it is not at the upper left corner."""
     n = lambda v: f'{round(v, 4):g}'
     at = lambda x, y: f'{n(x)} {n(-y)}'
     boxes = [(min(x for x, _ in c), min(y for _, y in c), max(x for x, _ in c), max(y for _, y in c)) for c in map(corners, pads)]
@@ -43,11 +43,11 @@ def footprint(name, description, width, height, pads, tall, square=()):
     for s in (1, -1):
         near = [b for b in boxes if (b[3] if s > 0 else -b[1]) > sy - free]
         reach = max([-min(b[0] for b in near), max(b[2] for b in near)]) + free if near else 0
+        if one and s > 0: reach = max(reach, 0.5)              # the mark of pin 1 stands in this edge
         if sx - reach > 0.1:
             line((reach, s * sy), (sx, s * sy), 'F.SilkS', 0.12)
-            if s < 0: line((-sx, s * sy), (-reach, s * sy), 'F.SilkS', 0.12)
-    one = boxes[0]
-    tx, ty = min(-X, one[0]) + 0.1, max(sy, one[3] + 0.21)
+            if s < 0 or one: line((-sx, s * sy), (-reach, s * sy), 'F.SilkS', 0.12)
+    tx, ty = one or (min(-X, boxes[0][0]) + 0.1, max(sy, boxes[0][3] + 0.21))
     poly([(tx, ty), (tx - 0.2, ty + 0.28), (tx + 0.2, ty + 0.28)], 'F.SilkS', 0.12, 'yes')
     for a, b in (((-cx, cy), (cx, cy)), ((cx, cy), (cx, -cy)), ((cx, -cy), (-cx, -cy)), ((-cx, -cy), (-cx, cy))): line(a, b, 'F.CrtYd', 0.05)
     cut = min(1, width / 4)

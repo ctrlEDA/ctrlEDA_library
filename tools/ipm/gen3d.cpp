@@ -6,10 +6,15 @@
 //   mould w h z0 zp z1 draft corner others bevel           a moulded body: widest at the parting line zp, one corner (upper left) cut more than the others, the upper edge of its upper side bevelled
 //   jlead x y turn wide narrow t r zs zn reach             a lead that turns under the body: it touches the board at x y and looks to turn (degrees, 0 = +x); wide above zn, narrow under it,
 //                                                         t thick, r the outer radius of the J, zs the height of the shoulder, reach how far inside the point of contact it starts
+//   colour r g b                                          another colour of the body (linear, 0 to 1)
+//   solid x y w h z0 z1 corner others                     a block with cut corners (upper left: corner), from which these are taken away:
+//   hollow x y w h z0 z1 turn                             a block, turned by degrees
+//   well x y r z0 z1                                      a cylinder
 //   dimple x y r depth                                    a round hollow in the top of the body
 #include <BRepPrimAPI_MakeBox.hxx>
 #include <BRepPrimAPI_MakeCylinder.hxx>
 #include <BRepPrimAPI_MakePrism.hxx>
+#include <TopTools_ListOfShape.hxx>
 #include <BRepAlgoAPI_Cut.hxx>
 #include <BRepBuilderAPI_MakeEdge.hxx>
 #include <BRepBuilderAPI_MakeFace.hxx>
@@ -57,7 +62,8 @@ int main(int argc, char** argv) {
     std::string text;
     bool black = false;
     TopoDS_Shape lower, upper;      // the two halves of a moulded body
-    double roof = 0;
+    double roof = 0, red = -1, green = 0, blue = 0;
+    TopTools_ListOfShape blocks, taken;
     while (std::getline(in, text)) {
         std::istringstream s(text);
         std::string kind; s >> kind;
@@ -76,6 +82,19 @@ int main(int argc, char** argv) {
             b.Add(body, BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(x, y, z0), gp_Dir(0, 0, 1)), r, z1 - z0).Shape());
         } else if (kind == "black") {
             black = true;
+        } else if (kind == "colour") {
+            s >> red >> green >> blue;
+        } else if (kind == "solid") {
+            double x, y, w, h, z0, z1, big, small; s >> x >> y >> w >> h >> z0 >> z1 >> big >> small; y = -y;
+            gp_Trsf place; place.SetTranslation(gp_Vec(x, y, 0));
+            blocks.Append(BRepBuilderAPI_Transform(BRepPrimAPI_MakePrism(BRepBuilderAPI_MakeFace(outline(w, h, z0, big, small)).Face(), gp_Vec(0, 0, z1 - z0)).Shape(), place).Shape());
+        } else if (kind == "hollow") {
+            double x, y, w, h, z0, z1, turn = 0; s >> x >> y >> w >> h >> z0 >> z1 >> turn; y = -y;
+            gp_Trsf out, place; out.SetRotation(gp::OZ(), turn * M_PI / 180); place.SetTranslation(gp_Vec(x, y, 0));
+            taken.Append(BRepBuilderAPI_Transform(BRepPrimAPI_MakeBox(gp_Pnt(-w / 2, -h / 2, z0), gp_Pnt(w / 2, h / 2, z1)).Shape(), place * out).Shape());
+        } else if (kind == "well") {
+            double x, y, r, z0, z1; s >> x >> y >> r >> z0 >> z1; y = -y;
+            taken.Append(BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(x, y, z0), gp_Dir(0, 0, 1)), r, z1 - z0).Shape());
         } else if (kind == "mould") {
             double w, h, z0, zp, z1, draft, big, small, bevel; s >> w >> h >> z0 >> zp >> z1 >> draft >> big >> small >> bevel;
             const double k = 2 * std::tan(draft * M_PI / 180), a = k * (zp - z0), c = k * (z1 - zp);
@@ -113,6 +132,13 @@ int main(int argc, char** argv) {
             b.Add(marks, BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(x, y, z), gp_Dir(0, 0, 1)), r, 0.05).Shape());
         }
     }
+    if (!blocks.IsEmpty()) {
+        BRepAlgoAPI_Cut cut;
+        cut.SetArguments(blocks); cut.SetTools(taken); cut.SetRunParallel(true);
+        if (!taken.IsEmpty()) cut.Build();
+        if (!taken.IsEmpty() && cut.IsDone()) b.Add(body, cut.Shape());
+        else for (const auto& block : blocks) b.Add(body, block);
+    }
     if (!lower.IsNull()) { b.Add(body, lower); b.Add(body, upper); }
     Handle(TDocStd_Document) doc = new TDocStd_Document("XmlXCAF");
     Handle(XCAFDoc_ShapeTool) shapes = XCAFDoc_DocumentTool::ShapeTool(doc->Main());
@@ -127,7 +153,8 @@ int main(int argc, char** argv) {
         shapes->AddComponent(top, l, TopLoc_Location());
     };
     const double dark = black ? 0.018 : 0.12;
-    part(body, "body", dark, dark, black ? dark : 0.13);
+    if (red >= 0) part(body, "body", red, green, blue);
+    else part(body, "body", dark, dark, black ? dark : 0.13);
     part(pins, "pins", 0.80, 0.80, 0.78);
     part(marks, "marks", 0.95, 0.95, 0.95);
     shapes->UpdateAssemblies();

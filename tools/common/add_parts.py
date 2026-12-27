@@ -89,7 +89,7 @@ SYMBOLS = {
              pins=[dict(number='1', name='', type=P, length=G, at=[-3 * G, 0], angle=0), dict(number='2', name='', type=P, length=G, at=[3 * G, 0], angle=180)],
              fields=dict(description='Solder jumper, two pads, open', keywords='solder jumper link'))],
 }
-# ---- footprints of KiCad: library -> (folder and name, model of its own instead of that of KiCad) ----------------------------------------------
+# ---- footprints of KiCad: library -> (folder and name, model of its own instead of that of KiCad, another name if it is not to have that of KiCad) ----------------------------------------------
 FOOTPRINTS = {
     'Converter_DCDC': [('Converter_DCDC/Converter_DCDC_Silvertel_Ag99xxLP_THT', 'Ag99xxLP')],
     'Diode': [('Package_TO_SOT_SMD/TO-269AA', None)],
@@ -135,13 +135,14 @@ def main():
         new = os.path.join(scratch, library + '.ctrllib')
         wanted, work = {}, os.path.join(scratch, library)
         os.makedirs(work)
-        for address, own in FOOTPRINTS.get(library, []):
+        for address, own, *other in FOOTPRINTS.get(library, []):
             folder, name = address.split('/')
+            kicad, name = name, other[0] if other else name
             if name in DRAWN:
                 wanted[name] = (DRAWN[name][0], own, True)
                 continue
-            with open(f'{footprints}/{folder}.pretty/{name}.kicad_mod', encoding='utf-8') as file:
-                wanted[name] = (file.read(), own, True)
+            with open(f'{footprints}/{folder}.pretty/{kicad}.kicad_mod', encoding='utf-8') as file:
+                wanted[name] = (file.read().replace(f'"{kicad}"', f'"{name}"'), own, True)
         for name, own in MODELS.get(library, []):      # a footprint of one pad, only to have the model read
             wanted[name] = (f'(footprint "{name}" (layer "F.Cu") (pad "1" smd rect (at 0 0) (size 1 1) (layers "F.Cu")))', own, False)
         for name, (text, own, _) in wanted.items():
