@@ -107,8 +107,8 @@
     {
      "name": "Connector_Card.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_Card.ctrllib",
-     "size": 34733,
-     "sha256": "4b4b8e9ecbdbb5ed718df1778f736f72b82fbaaaf16332aad735314f5094b4a0"
+     "size": 34778,
+     "sha256": "37bb85e38a058bc4d132afe61386dc806e1bb41433589189dda8a2078d65bfa9"
     },
     {
      "name": "Connector_Card.ctrlmodels",
@@ -167,8 +167,8 @@
     {
      "name": "Connector_USB.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Connector_USB.ctrllib",
-     "size": 54039,
-     "sha256": "8caef0812a1472d6de42948cb1e9b39eb17a3b84e9f57229f770b49eb48d3784"
+     "size": 54084,
+     "sha256": "216382ae34daf5296c8ad6a6d7eb8a0d0ef04970283f9b7074716a58019c6efb"
     },
     {
      "name": "Connector_USB.ctrlmodels",
@@ -215,8 +215,8 @@
     {
      "name": "Diode.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Diode.ctrllib",
-     "size": 90302,
-     "sha256": "31b3960dbf9f483cb091d1d47a6b0cc2b86e416bd15196a92214fa1aa76d08f7"
+     "size": 90347,
+     "sha256": "6e826347f94bf0531e5f6861227b67c8e05d2bdb629d933d3e804de836974e35"
     },
     {
      "name": "Diode.ctrlmodels",
@@ -227,8 +227,8 @@
     {
      "name": "Diode_TVS.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Diode_TVS.ctrllib",
-     "size": 427641,
-     "sha256": "6cf8b17076cb7c2f06ff2bcbf7f42128df704072728ab453555652df9d2983cd"
+     "size": 427731,
+     "sha256": "b9624cecbd435df916c1f262388fa6ea828260490543bcc1793a200464c1a602"
     },
     {
      "name": "Diode_TVS.ctrlmodels",
@@ -311,8 +311,8 @@
     {
      "name": "Interface_CAN.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Interface_CAN.ctrllib",
-     "size": 13356,
-     "sha256": "6de3e3d72169278287f0f0a97e2828339b3732721ad675723a4b597fdf5c94fa"
+     "size": 13401,
+     "sha256": "38b0d1235d99219d49f03bd5587e72b8e803f835c1ca320e39a213b699d72408"
     },
     {
      "name": "Interface_Ethernet.ctrllib",
@@ -347,8 +347,8 @@
     {
      "name": "Interface_UART.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Interface_UART.ctrllib",
-     "size": 11981,
-     "sha256": "37af83ce5893c238825094092285caf145ee5ffa62f4592100ae3a07a0194983"
+     "size": 12032,
+     "sha256": "d3c88c45e9cac2c7574d71b56776d096aa0cace02fecb04336e79ff301d8c607"
     },
     {
      "name": "Interface_USB.ctrllib",
@@ -413,8 +413,8 @@
     {
      "name": "Memory.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Memory.ctrllib",
-     "size": 13902,
-     "sha256": "d13fa65cc6f809889cfeefe250598624bebfcfe83903ce320c5289f5f160cd28"
+     "size": 14004,
+     "sha256": "8767b4394195ae8a6dc57bc1fa4036cbea781761ec8f8c600dd212c95171dd1c"
     },
     {
      "name": "Microchip_MCU.ctrllib",
@@ -677,8 +677,8 @@
     {
      "name": "Timer_RTC.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Timer_RTC.ctrllib",
-     "size": 2574,
-     "sha256": "a5b7e8c505c973d0f854873ccd50d7f3aa7e94e647a10f121facee10e78702da"
+     "size": 2625,
+     "sha256": "af35ad68d5a55b120a08233c6da8f92aa5b050694fa62c98b799778f1a3db7c7"
     },
     {
      "name": "Transistor_BJT.ctrllib",
@@ -1074,7 +1074,7 @@
    "title": "Würth Elektronik - a small selection",
    "description": "Connectors and LAN transformers of Würth Elektronik used in the author's projects, with 3D models",
    "license": "terms of Würth Elektronik eiSos (LICENSE.txt)",
-   "version": "2026.12.26",
+   "version": "2026.12.27.2",
    "files": [
     {
      "name": "Connector_Wurth.ctrllib",
@@ -1097,8 +1097,8 @@
     {
      "name": "Transformer_Wurth.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Parts_Wurth/Transformer_Wurth.ctrllib",
-     "size": 819875,
-     "sha256": "a721b44a2bba0f2a2cb114586042de84c8876b17c59d6ee9234ddb4da49a38ae"
+     "size": 819938,
+     "sha256": "7a2a840f9dd3113227a285a1af5c01df2411d53ef84b110ebf72477974d453b1"
     },
     {
      "name": "Transformer_Wurth.ctrlmodels",

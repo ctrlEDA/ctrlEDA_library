@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Corrects parts of the packs OpenHardware and STM32_MCU: names of footprints that other packs have, exposed pads without a pin.
+"""Corrects parts of the packs OpenHardware, STM32_MCU and Parts_Wurth: names of footprints that other packs have, exposed pads without a pin.
 
   repair_packs.py
 
@@ -19,7 +19,7 @@ FOOTPRINTS = {'R0201': 'R_0201', 'C0201': 'C_0201_0603Metric', 'SO-8': 'SOIC-8_3
 
 
 def main():
-    for path in sorted(glob.glob(os.path.join(HERE, '..', 'packs', 'OpenHardware', '*.ctrllib')) + glob.glob(os.path.join(HERE, '..', 'packs', 'STM32_MCU', 'STM32_MCU_WB.ctrllib'))):
+    for path in sorted(glob.glob(os.path.join(HERE, '..', 'packs', 'OpenHardware', '*.ctrllib')) + [os.path.join(HERE, '..', 'packs', *name) for name in (('STM32_MCU', 'STM32_MCU_WB.ctrllib'), ('Parts_Wurth', 'Transformer_Wurth.ctrllib'))]):
         with open(path, encoding='utf-8') as file: lib = json.load(file)
         own = {f['name'] for f in lib['footprints']}; changed = []
         for s in lib['symbols']:
@@ -27,6 +27,8 @@ def main():
                 s['footprint'] = FOOTPRINTS[s['footprint']]; changed.append(s['name'])
             if s['name'].startswith('LMR51635') and 'checked' not in s['fields']:
                 s['fields']['checked'] = 'pins compared with the datasheet'; changed.append(s['name'])
+            if s['name'] == '7499411122A' and 'checked' not in s['fields']:
+                s['fields']['checked'] = 'pins compared with the library of the manufacturer'; changed.append(s['name'])
             if s['name'].startswith('STM32WB0') and s.get('footprint', '').startswith('QFN-32-1EP') and all(p['number'] != '33' for p in s['pins']):
                 low = min(s['pins'], key=lambda p: p['at'][1] if p['angle'] == 90 else 1e12)          # beside the last pin at the bottom
                 right = max(p['at'][0] for p in s['pins'] if p['angle'] == 90)
