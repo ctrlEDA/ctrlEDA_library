@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.27.3",
+   "version": "2026.12.27.4",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -42,7 +42,7 @@
      "name": "Antenna.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Antenna.ctrlmodels",
      "size": 12835,
-     "sha256": "589be53c116391f25022d9df365471006329f2444e38ba3251e84f3ff1330454"
+     "sha256": "a9be14faa276c0b3bd313093b25b06b5d5c2270d015c1b3b0677e216f0063b3e"
     },
     {
      "name": "Battery.ctrllib",
@@ -306,7 +306,7 @@
      "name": "Inductor.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Inductor.ctrlmodels",
      "size": 1430297,
-     "sha256": "0a4a42ea3778c3f16c774159bef8bc8950de5e0378a4d04583466ef7b8db5ecb"
+     "sha256": "1524fd53e13ba28e3cd9042c2daaea8eefef93327714505bb68a450be3e28e35"
     },
     {
      "name": "Infrared.ctrllib",

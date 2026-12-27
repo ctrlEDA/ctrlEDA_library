@@ -308,6 +308,11 @@ MAKERS = {'Onsemi': 'onsemi', 'ON': 'onsemi', 'DIODES': 'Diodes Incorporated', '
 ONE_PAD = '(footprint "{}" (layer "F.Cu") (pad "1" smd rect (at 0 0) (size 1 1) (layers "F.Cu")){})'
 
 
+def upright(x, y, angle, w, h):
+    """A pad as it stands on the board: one turned by 90 degrees has its sides the other way round."""
+    return (x, y, h, w) if round(angle) % 180 == 90 else (x, y, w, h)
+
+
 def on_grid(s, step=1270000):
     """Moves a symbol whose pins are all off the grid by the same distance; lengthens single pins that end beside it."""
     off = {(p['at'][0] % step, p['at'][1] % step) for p in s['pins']}
@@ -380,14 +385,14 @@ def main():
                     folder, model = other.split('/'); shutil.copy(f'{packages3d}/{folder}.3dshapes/{model}.step', work); text += f' (model "{model}.step"))'
                 elif isinstance(other, list): text += shape(name, other) + ')'
                 else:
-                    pads = [tuple(map(float, m)) for m in re.findall(r'\(pad "[^"]+"[^(]*\(at ([-\d.]+) ([-\d.]+)[^)]*\)\s*\(size ([-\d.]+) ([-\d.]+)\)', text)]
+                    pads = [upright(*(float(v or 0) for v in m)) for m in re.findall(r'\(pad "[^"]+"[^(]*\(at ([-\d.]+) ([-\d.]+)(?: ([-\d.]+))?[^)]*\)\s*\(size ([-\d.]+) ([-\d.]+)\)', text)]
                     text += simple(name, other, pads) + ')'
             texts[name] = (text, True)
         for name, other in MODELS.get(library, {}).items():
             if isinstance(other, str):
                 folder, model = other.split('/'); shutil.copy(f'{packages3d}/{folder}.3dshapes/{model}.step', work); clause = f' (model "{model}.step")'
             elif isinstance(other, list): clause = shape(name, other)
-            else: clause = simple(name, (*other[:4], -other[4], *other[5:]) if len(other) > 4 else other, [(p['at'][0] / 1e6, -p['at'][1] / 1e6, p['size'][0] / 1e6, p['size'][1] / 1e6) for p in have[name]['pads'] if p.get('name')] if len(have[name]['pads']) < 60 else [])
+            else: clause = simple(name, (*other[:4], -other[4], *other[5:]) if len(other) > 4 else other, [upright(p['at'][0] / 1e6, -p['at'][1] / 1e6, p.get('rotation', 0), p['size'][0] / 1e6, p['size'][1] / 1e6) for p in have[name]['pads'] if p.get('name')] if len(have[name]['pads']) < 60 else [])
             texts[name] = (ONE_PAD.format(name, clause), False)
         for name, (text, _) in texts.items():
             with open(os.path.join(work, name.replace('/', '_') + '.kicad_mod'), 'w', encoding='utf-8') as file: file.write(text)
