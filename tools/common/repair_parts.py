@@ -216,8 +216,10 @@ SYMBOLS = {
     'Driver_Motor': {'powerSTEP01': [power_step, boxed(
         ['~{CS}', 'CK', 'SDI', 'SDO', 'VDDIO', '', '~{BUSY}SYNC', '~{FLAG}', 'STCK', 'SW', '~{STBY}\\RESET', '', 'ADCIN', 'OSCIN', 'OSCOUT', '', 'VCC', 'VCCREG', 'VSREG', 'VREG', '', 'VBOOT', 'CP'],
         ['OUT_A+', '', 'OUT_A-', '', 'OUT_B+', '', 'OUT_B-', '', 'SENSEA_S', 'SENSEB_S'], ['VS'], ['GND', '', 'SENSEA_P', '', 'SENSEB_P'], 33.02)]},
+    'Sensor_Audio': {'ICS-43434': [types(p6='tri_state')]},   # two of them share the line
     'Sensor_Environment': {
-        **{n: [lambda s: [p.update(number='4', name='R') for p in s['pins'] if p['number'] == '2' and p.get('hidden')], types(p2='power_in')] for n in ('SGP40', 'SGP41')},
+        'SCD4x': [drop(lambda p: p['name'] == 'NC')],   # the pads that must stay open have no pins, as in the KiCad libraries
+        **{n: [lambda s: [p.update(number='4', name='R') for p in s['pins'] if p['number'] == '2' and p.get('hidden')], types(p2='power_in', p4='passive', p7='passive'), lambda s: [p.pop('hidden', None) for p in s['pins']]] for n in ('SGP40', 'SGP41')},
         'AGS10': [footprint(''), lambda s: s['fields'].pop('supplier_pn', None)]},
     'Amplifier_Audio': {n: [footprint('TO-220-15_P2.54x5.08mm_StaggerOdd_Lead4.58mm_Vertical'), names(p14='OUT')] for n in ('TDA7293', 'TDA7294')},
     'Connector': {'BM04B-SRSS-TB(LF)(SN)': [row('MP', 'MP')]},
@@ -238,9 +240,15 @@ FOOTPRINTS = {
     'Package_SO': [('Package_SO/TSSOP-10_3x3mm_P0.5mm', None), ('Package_SO/TSSOP-16_4.4x5mm_P0.65mm', None), ('Package_SO/SOP-8_6.62x9.15mm_P2.54mm', 'Package_SO/SOP-8_6.605x9.655mm_P2.54mm')],
     'Package_QFP': [('Package_QFP/TQFP-32_7x7mm_P0.8mm', None)],
     'Package_DFN_QFN': [('Package_DFN_QFN/QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm_ThermalVias', None), ('Package_DFN_QFN/QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm', 'Package_DFN_QFN/QFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm'),
+                        ('Package_DFN_QFN/QFN-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm_ThermalVias', 'Package_DFN_QFN/QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm'),
+                        ('Package_DFN_QFN/TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm', 'Package_DFN_QFN/TQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm'),
                         ('Package_DFN_QFN/VQFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm', 'Package_DFN_QFN/QFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm')],
     'Sensor_Environment': [(BOSCH + '2.5x2.5mm_P0.65mm_ClockwisePinNumbering', None), (BOSCH + '2x2.5mm_P0.65mm_ClockwisePinNumbering', None), (BOSCH + '3x3mm_P0.8mm_ClockwisePinNumbering', None),
                            (SENSIRION + '8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm', (2.5, 2.5, 0.9)), (SENSIRION + '4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad', (1.5, 1.5, 0.5)), (SENSIRION + '4-1EP_2x2mm_P1mm_EP0.7x1.6mm', (2, 2, 0.75))],
+    'Inductor': [('Inductor_SMD/L_Bourns_SRN8040TA', (8.0, 8.0, 4.0))],
+    'Fuse': [('Fuse/Fuse_2920_7451Metric', (7.98, 5.44, 1.8))],
+    'Infrared': [('OptoDevice/Everlight_IRM-H6xxT', (4.0, 5.0, 3.0))],
+    'Sensor_Optical': [('OptoDevice/Lite-On_LTR-303ALS-01', (2.0, 2.0, 0.7))],
     'Mechanical': [('Jumper/SolderJumper-3_P2.0mm_Open_TrianglePad1.0x1.5mm', None)],
     'Valve': [('Valve/Valve_Noval_P', ['tube -7.62 -5.08 10.9 2 49']), ('Valve/Valve_Octal', ['tube -7.62 -7.62 16 2 14', 'tube -7.62 -7.62 16.5 14 98'])],
 }
@@ -251,7 +259,7 @@ MODELS = {
     'Battery': {'BatteryHolder_Keystone_3000_1x12mm': 'Battery/BatteryHolder_Keystone_3000_1x12mm'},
     'Connector': {'JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical': 'Connector_JST/JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical'},
     'Connector_FPC': {'FPC_10_0,5_bottom': (10.6, 5.4, 2.0, 0, -0.7), 'TE_4-1734839-0_1x40-1MP_P0.5mm_Horizontal': (25.6, 5.4, 2.0, 0, -1.2)},
-    'Connector_PinHeader': {n: f'Connector_PinHeader_2.54mm/{n}' for n in ('PinHeader_1x06_P2.54mm_Horizontal', 'PinHeader_1x07_P2.54mm_Horizontal')} | {n: f'Connector_PinSocket_2.54mm/{n}' for n in ('PinSocket_2x16_P2.54mm_Vertical', 'PinSocket_2x17_P2.54mm_Vertical', 'PinSocket_2x18_P2.54mm_Vertical')},
+    'Connector_PinHeader': {'PinSocket_2x10_P2.54mm_Vertical_H5.0': (5.08, 25.4, 5.0, -1.27, -11.43)} | {n: f'Connector_PinHeader_2.54mm/{n}' for n in ('PinHeader_1x06_P2.54mm_Horizontal', 'PinHeader_1x07_P2.54mm_Horizontal')} | {n: f'Connector_PinSocket_2.54mm/{n}' for n in ('PinSocket_2x16_P2.54mm_Vertical', 'PinSocket_2x17_P2.54mm_Vertical', 'PinSocket_2x18_P2.54mm_Vertical')},
     'Connector_USB': {'MOLEX_USB_67298-4090': (14.4, 17.2, 7.0, 0, -1.6)},
     'Diode': {'Diode_Bridge_OnSemi_SDIP-4L': 'Diode_SMD/Diode_Bridge_OnSemi_SDIP-4L'},
     'ESP32_Module': {'ESP32-WROOM-32U': 'RF_Module/ESP32-WROOM-32U'},
@@ -270,6 +278,8 @@ MODELS = {
 }
 # ---- what was missing in the texts: name -> (description, manufacturer, order number, datasheet); None leaves what is there -----------------------------------
 TEXTS = {
+    'SHT4x': ('Humidity and temperature sensor, I2C (0x44), 1.8 % RH, 0.2 K, DFN-4', 'Sensirion', 'SHT40-AD1B-R3', None), 'SCD4x': (None, 'Sensirion', 'SCD41-D-R2', None), 'SGP41': (None, 'Sensirion', 'SGP41-D-R4', None),
+    'LPS22DF': (None, 'STMicroelectronics', 'LPS22DFTR', None), 'ICS-43434': (None, 'TDK InvenSense', 'ICS-43434', None),
     'MV253-5,08-V': ('Terminal block, 3 contacts, 5.08 mm, standing', 'Euroclamp', 'MV253-5,08-V', None),
     'PV2-3,5': ('Pluggable terminal, header, 2 contacts, 3.5 mm', None, None, None), 'PV3-3,5': ('Pluggable terminal, header, 3 contacts, 3.5 mm', None, None, None),
     'CEM35-V': ('Contacts of the DIN rail housing CEM35, 4 x 3', 'Euroclamp', 'CEM35-V', None),

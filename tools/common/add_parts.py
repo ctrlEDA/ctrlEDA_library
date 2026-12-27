@@ -120,8 +120,11 @@ def main():
 
     for library in sorted({*SYMBOLS, *FOOTPRINTS, *MODELS, *PIN_TYPES}):
         path = os.path.join(PACK, library + '.ctrllib')
-        with open(path, encoding='utf-8') as file:
-            old = json.load(file)
+        if os.path.exists(path):
+            with open(path, encoding='utf-8') as file:
+                old = json.load(file)
+        else:                                          # a new library
+            old = dict(format='ctrlboard-library', version=1, units='nm', footprints=[], symbols=[])
         new = os.path.join(scratch, library + '.ctrllib')
         wanted, work = {}, os.path.join(scratch, library)
         os.makedirs(work)
@@ -144,7 +147,7 @@ def main():
             with open(new, encoding='utf-8') as file:
                 made = {f['name']: f for f in json.load(file)['footprints']}
             models_file = path[:-len('.ctrllib')] + '.ctrlmodels'
-            magic, models = read_models(models_file)
+            magic, models = read_models(models_file) if os.path.exists(models_file) else (None, {})
             new_magic, new_models = read_models(new[:-len('.ctrllib')] + '.ctrlmodels')
             for name, (_, _, whole) in wanted.items():
                 footprint = made[name]
