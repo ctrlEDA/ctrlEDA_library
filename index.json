@@ -797,6 +797,69 @@
    ]
   },
   {
+   "id": "DIL",
+   "title": "DIL and DIP cases, hybrid modules",
+   "description": "Hybrid modules DIL-6 to DIL-64 on edge clip leads of Batten & Allen, and the cases DIP, CERDIP and SMDIP, with 3D models",
+   "license": "CC BY 4.0; KiCad parts CC-BY-SA 4.0 (LICENSE.txt)",
+   "version": "2026.12.27.1",
+   "files": [
+    {
+     "name": "Hybrid_DIL.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Hybrid_DIL.ctrllib",
+     "size": 1338487,
+     "sha256": "cf38493bfe5aa22ad06ffb65a2d518dc7108572909480bcf3b5fae91d0ce77d9"
+    },
+    {
+     "name": "Hybrid_DIL.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Hybrid_DIL.ctrlmodels",
+     "size": 1915060,
+     "sha256": "ee3b17488876b42a9a01f58b48ae2d936822f490a71cb649bf77bee3a839d759"
+    },
+    {
+     "name": "Hybrid_DIL_Case.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Hybrid_DIL_Case.ctrllib",
+     "size": 177999,
+     "sha256": "8a0957af00f5620263615fd66e3a38e03d750eeca4e2c448400c7b082259adeb"
+    },
+    {
+     "name": "Hybrid_DIL_Case.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Hybrid_DIL_Case.ctrlmodels",
+     "size": 675493,
+     "sha256": "f7a13a33f1ffdb816ddd6bfc6f342e7972f36e332e3ec0c63c40af02fa24113b"
+    },
+    {
+     "name": "LICENSE.txt",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/LICENSE.txt",
+     "size": 638,
+     "sha256": "8ed9e0f15aebcd8c2d0dda6e77f184bc878069bcefd5550708af30f4aabac307"
+    },
+    {
+     "name": "Package_DIP_SMD.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Package_DIP_SMD.ctrllib",
+     "size": 329141,
+     "sha256": "30e6bca9b8bf94a5c2f617c0f904abbea2da998fcaa27ed2b76be93899a674cc"
+    },
+    {
+     "name": "Package_DIP_SMD.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Package_DIP_SMD.ctrlmodels",
+     "size": 2627742,
+     "sha256": "d948bff61efc4a9994921ee541b438aa70d7da0fc3588c2046f3920d6c7af373"
+    },
+    {
+     "name": "Package_DIP_THT.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Package_DIP_THT.ctrllib",
+     "size": 439920,
+     "sha256": "53bbee250d82271998e244796b7666ea256e3ec95ca755579c8b553b81ac27ea"
+    },
+    {
+     "name": "Package_DIP_THT.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Package_DIP_THT.ctrlmodels",
+     "size": 1285282,
+     "sha256": "e13c90d9916fb573556179f46d81c5b3e410f54aa664bd87dd0387484e56e8bd"
+    }
+   ]
+  },
+  {
    "id": "GaN",
    "title": "GaN transistors and drivers",
    "description": "eGaN transistors and power stages of EPC and GaN gate drivers, with 3D and SPICE models",

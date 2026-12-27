@@ -127,6 +127,15 @@ int main(int argc, char** argv) {
                                arc(P(ri, r), P(ri * std::sin(0.4), r - ri * std::cos(0.4)), P(-ri * half, r - ri * half)), line(P(-ri * half, r - ri * half), P(-r * half, r - r * half))}, narrow));
             b.Add(pins, solid({line(P(r, zn), P(r, zs - bo)), arc(P(r, zs - bo), P(r - bo + bo * half, zs - bo + bo * half), P(r - bo, zs)), line(P(r - bo, zs), P(-reach, zs)), line(P(-reach, zs), P(-reach, zs - t)),
                                line(P(-reach, zs - t), P(r - bo, zs - t)), arc(P(r - bo, zs - t), P(r - bo + bi * half, zs - bo + bi * half), P(ri, zs - bo)), line(P(ri, zs - bo), P(ri, zn)), line(P(ri, zn), P(r, zn))}, wide));
+        } else if (kind == "prism") {
+            // prism x|y from to a z a z ...: a flat shape in the plane across x (or y), drawn out along that axis; a is y (or x). It is a lead.
+            std::string axis; double from, to, a, z; s >> axis >> from >> to;
+            const bool x = axis == "x";
+            if (!x) { std::swap(from, to); from = -from; to = -to; }
+            BRepBuilderAPI_MakePolygon p;
+            while (s >> a >> z) p.Add(x ? gp_Pnt(from, -a, z) : gp_Pnt(a, from, z));
+            p.Close();
+            b.Add(pins, BRepPrimAPI_MakePrism(BRepBuilderAPI_MakeFace(p.Wire()).Face(), x ? gp_Vec(to - from, 0, 0) : gp_Vec(0, to - from, 0)).Shape());
         } else if (kind == "mark") {
             double x, y, r, z; s >> x >> y >> r >> z; y = -y;
             b.Add(marks, BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(x, y, z), gp_Dir(0, 0, 1)), r, 0.05).Shape());
