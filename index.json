@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.27.9",
+   "version": "2026.12.27.10",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -289,6 +289,12 @@
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Fuse.ctrlmodels",
      "size": 123963,
      "sha256": "0dfe32a81aa7526510bf15f432b74f08171c33267f717e32bac0398b9890f70a"
+    },
+    {
+     "name": "Gowin_FPGA.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Gowin_FPGA.ctrllib",
+     "size": 12199,
+     "sha256": "590be84e85305b273745c5c097f74b5bc0f7044e9125a605b052d4ed14b50d83"
     },
     {
      "name": "GreenPAK.ctrllib",

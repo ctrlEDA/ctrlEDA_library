@@ -331,6 +331,8 @@
 ["GBH-254-SMT-10","",""],
 ["GBI40K","",""],
 ["GT-USB-7052B","WE_632722110112","USB_C_Receptacle_USB2.0, USB 2.0-only Type-C Receptacle connector"],
+["GW1N-UV1P5QN48XC6-I5","QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm","GW1N-UV1P5QN48XC6/I5, Gowin Semiconductor, FPGA with flash inside, 1584 LUT, 40 I/O, 72 kbit RAM, one supply 1.8 V, 2.5 V or 3.3 V, speed C6/I5, QFN-48 7 x 7 mm"],
+["GW1N-UV1P5QN48XC7-I6","QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm","GW1N-UV1P5QN48XC7/I6, Gowin Semiconductor, FPGA with flash inside, 1584 LUT, 40 I/O, 72 kbit RAM, one supply 1.8 V, 2.5 V or 3.3 V, speed C7/I6, QFN-48 7 x 7 mm"],
 ["GaugeFlow","",""],
 ["GaugePressure","",""],
 ["HD04-T","MiniDIP","Diodes Incorporated, BRIDGE RECT 400V 0.8A MiniDIP"],

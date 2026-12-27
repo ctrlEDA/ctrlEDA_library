@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Adds the FPGA with flash inside and the bus switch that puts it on a 5 V bus: the library Lattice_FPGA and SN74CB3T16211 in the library Logic.
+"""Adds the FPGA with flash inside and the bus switch that puts it on a 5 V bus: the libraries Lattice_FPGA and Gowin_FPGA and SN74CB3T16211 in the library Logic.
 
   tools/common/add_fpga.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
 
 LCMXO2-640HC in QFN-48: the places, banks and second functions of the 40 I/O are those of the database of Project Trellis (MachXO2, LCMXO2-640, QFN48), the supply pins those of a published KiCad symbol of the same chip. Both name the same I/O.
 Its case is that of the iCE40 UltraPlus (one drawing for both in FPGA-DS-02053), so it has the KiCad footprint of that chip.
+GW1N-1P5 in QN48X: the lists UG174 and UG103 of Gowin; it has the case, the supply and the pins for configuration at the same places as the LCMXO2, but JTAGSEL_N is active low where JTAGENB is active high.
 SN74CB3T16211: the drawing "DGG, DGV or DL package" of the datasheet SCDS147.
 """
 import sys
@@ -31,6 +32,22 @@ def machxo2(mpn, about):
                datasheet='https://www.latticesemi.com/view_document?document_id=38834')
 
 
+GOWIN = {
+    0: {37: 'IOT18B/DONE', 38: 'IOT18A/READY', 40: 'IOT16B/RECONFIG_N', 41: 'IOT16A/JTAGSEL_N', 42: 'IOT14B/SDA/GCLKC_1', 43: 'IOT14A/SCL/GCLKT_1', 44: 'IOT9B/TMS', 45: 'IOT9A/TCK', 47: 'IOT7B/TDI', 48: 'IOT7A/TDO'},
+    1: {36: 'IOR1A', 35: 'IOR1B', 34: 'IOR11A/GCLKT_2', 33: 'IOR11B/GCLKC_2', 32: 'IOR13A', 31: 'IOR13B', 29: 'IOR15A', 28: 'IOR15B', 27: 'IOR17A', 26: 'IOR17B'},
+    2: {14: 'IOB2A', 15: 'IOB2B', 16: 'IOB5A/SCLK', 17: 'IOB5B/SO', 18: 'IOB7A/GCLKT_4', 19: 'IOB7B/GCLKC_4', 20: 'IOB9A/GCLKT_3', 21: 'IOB9B/GCLKC_3', 23: 'IOB18A/SSPI_CS_N', 24: 'IOB18B/SI'},
+    3: {2: 'IOL4A', 3: 'IOL4B', 4: 'IOL6A/GCLKT_7', 5: 'IOL6B/GCLKC_7', 7: 'IOL11A', 8: 'IOL11B', 9: 'IOL12A/GCLKT_6', 10: 'IOL12B/GCLKC_6', 11: 'IOL17A', 12: 'IOL17B'},   # banks 5, 4 and 3
+}
+GOWIN_SUPPLY = [(1, 'VCC/VCCX'), (25, 'VCC/VCCX'), (39, 'VCCIO0'), (46, 'VCCIO0'), (30, 'VCCIO1'), (13, 'VCCIO2'), (22, 'VCCIO2'), (6, 'VCCIO3/4/5')]
+assert all(sorted(GOWIN[b]) == sorted(BANKS[b]) for b in BANKS) and [n for n, _ in GOWIN_SUPPLY] == [n for n, _ in SUPPLY]
+
+
+def gw1n(speed):
+    bank = lambda b: [(n, t, IO) for n, t in GOWIN[b].items()]
+    return box(f'GW1N-UV1P5QN48X{speed.replace("/", "-")}', 'U', QFN, [*bank(3), None, *bank(2)], [*bank(0), None, *bank(1)], [(n, t, PI) for n, t in GOWIN_SUPPLY], [(49, 'GND', PI)], half=17, manufacturer='Gowin Semiconductor', mpn=f'GW1N-UV1P5QN48X{speed}',
+               description=f'FPGA with flash inside, 1584 LUT, 40 I/O, 72 kbit RAM, one supply 1.8 V, 2.5 V or 3.3 V, speed {speed}, QFN-48 7 x 7 mm', keywords='fpga gowin littlebee non-volatile instant-on jtag', datasheet='https://cdn.gowinsemi.com.cn/UG174E.pdf')
+
+
 def cb3t16211(mpn, footprint, case):
     a = {**{i + 1: n for i, n in enumerate([2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14])}}, {**{i + 1: n for i, n in enumerate([15, 16, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28])}}
     b = {**{i + 1: n for i, n in enumerate([54, 53, 52, 51, 50, 48, 47, 46, 45, 44, 43, 42])}}, {**{i + 1: n for i, n in enumerate([41, 40, 39, 37, 36, 35, 34, 33, 32, 31, 30, 29])}}
@@ -44,6 +61,7 @@ def cb3t16211(mpn, footprint, case):
 
 add_parts.SYMBOLS = {
     'Lattice_FPGA': [machxo2(f'LCMXO2-640HC-{speed}SG48{grade}', f'speed {speed}, {"0 to 85" if grade == "C" else "-40 to 100"} °C at the junction') for speed in (4, 5, 6) for grade in 'CI'],
+    'Gowin_FPGA': [gw1n('C7/I6'), gw1n('C6/I5')],
     'Logic': [cb3t16211('SN74CB3T16211DGVR', TVSOP, 'TVSOP-56 4.4 x 11.3 mm'), cb3t16211('SN74CB3T16211DGGR', 'TSSOP-56_6.1x14mm_P0.5mm', 'TSSOP-56 6.1 x 14 mm')]}
 side = border(grid(12, 0.5), grid(12, 0.5), (3.3, 0.4, 0.25), (3.3, 0.4, 0.25))
 add_parts.SHAPES = {QFN: footprint(QFN, '', 7, 7, [(k, *v) for k, v in side.items()] + [(49, 0, 0, 5.6, 5.6)], 0.9)[1],
