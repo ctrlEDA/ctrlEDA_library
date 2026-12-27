@@ -1,5 +1,5 @@
 // Writes a simple STEP model of a module: a body box and pins as boxes, coloured.
-// Input lines:  body cx cy w h z0 z1  |  pin x y wx wy z0 z1  |  mark x y r z  (all mm, KiCad top view: y down;
+// Input lines:  body cx cy w h z0 z1  |  pin x y wx wy z0 z1  |  mark x y r z  |  rod/wire x y z r length (lying along x; all mm, KiCad top view: y down;
 // the model is written with y up, so it needs no turning in the footprint)
 #include <BRepPrimAPI_MakeBox.hxx>
 #include <BRepPrimAPI_MakeCylinder.hxx>
@@ -30,6 +30,10 @@ int main(int argc, char** argv) {
             y = -y;
             TopoDS_Shape box = BRepPrimAPI_MakeBox(gp_Pnt(x - w / 2, y - h / 2, z0), gp_Pnt(x + w / 2, y + h / 2, z1)).Shape();
             b.Add(kind == "body" ? body : pins, box);
+        } else if (kind == "rod" || kind == "wire") {
+            // A round body or a round lead, lying: its middle, its radius, its length along x.
+            double x, y, z, r, length; s >> x >> y >> z >> r >> length; y = -y;
+            b.Add(kind == "rod" ? body : pins, BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(x - length / 2, y, z), gp_Dir(1, 0, 0)), r, length).Shape());
         } else if (kind == "mark") {
             double x, y, r, z; s >> x >> y >> r >> z; y = -y;
             b.Add(marks, BRepPrimAPI_MakeCylinder(gp_Ax2(gp_Pnt(x, y, z), gp_Dir(0, 0, 1)), r, 0.05).Shape());
