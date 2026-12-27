@@ -5,6 +5,7 @@
 ```
 tools/common/add_parts.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
 tools/common/add_sensor_parts.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
+tools/common/add_greenpak.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
 tools/common/add_protection.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
 tools/common/repair_parts.py <ctrleda-cli> <gen3d> <kicad-footprints> <kicad-packages3D>
 tools/repair_packs.py
@@ -15,6 +16,8 @@ tools/own_packs.py <version> https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_l
 A new part is one entry in `SYMBOLS`: `box()` draws a rectangle with pins, `like()` takes the drawing of a part that is there. A footprint of KiCad goes to `FOOTPRINTS`, a missing 3D model of a footprint to `MODELS`.
 
 `add_sensor_parts.py` adds the parts of ctrlSENSE32 and ctrlSENSE320: LM5164, LM66100, CH390H, MAX98357A, LIS3DH, LTR-303ALS-01, HLK-LD2410C and others. `add_wurth_parts.py` adds three parts to the pack Parts_Wurth: a transformer for PoE, a sunk RJ45 jack and an infrared LED.
+
+`add_greenpak.py` adds the library `GreenPAK` of Renesas. Several of its cases are called STQFN-20 and measure 2 x 3 mm with different pads, so a chip is added only with the land pattern of its own case.
 
 `add_protection.py` draws the library `Diode_TVS`: every protective diode in one style, the arrays with what is inside them, and the series SMF, SMAJ, SMBJ and SMCJ (stand-off 5 V to 170 V, SMF to 58 V, one and both directions). The voltages and the peak currents are those in the tables of Littelfuse (SMBJ: of Fairchild).
 

@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.27.4",
+   "version": "2026.12.27.5",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -291,6 +291,12 @@
      "sha256": "0dfe32a81aa7526510bf15f432b74f08171c33267f717e32bac0398b9890f70a"
     },
     {
+     "name": "GreenPAK.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/GreenPAK.ctrllib",
+     "size": 21943,
+     "sha256": "08cf2da9f17f094823422d9c900f532546c656b087bbfbfedbf90366ee0db9fd"
+    },
+    {
      "name": "Hydraulics.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Hydraulics.ctrllib",
      "size": 78430,
@@ -467,14 +473,14 @@
     {
      "name": "Package_DFN_QFN.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrllib",
-     "size": 218903,
-     "sha256": "9ec1ed49a695eb27fb3631b5d2790d54d9c0a29be7553a40e5bd3c40424967ed"
+     "size": 228347,
+     "sha256": "b89182fdd8dedc256e4ae94c72a4a5d566b9c920d1fabcf1228022c2800ae761"
     },
     {
      "name": "Package_DFN_QFN.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrlmodels",
-     "size": 587469,
-     "sha256": "da82d68f2d0e3e0b9e209168ed663a86375921533b7ae13c1b6a021cbc6edf32"
+     "size": 596748,
+     "sha256": "99dad40e269fbb268489458ddb3561ddb175af0c91049fb98b401b1b79e2984e"
     },
     {
      "name": "Package_DIP.ctrllib",
