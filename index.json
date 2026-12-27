@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.27.10",
+   "version": "2026.12.27.11",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -413,14 +413,14 @@
     {
      "name": "Lattice_FPGA.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Lattice_FPGA.ctrllib",
-     "size": 36126,
-     "sha256": "6bbc733d9745a5cdf29c720ef837603dec359d19f73900ce0c48a78d23126db6"
+     "size": 48108,
+     "sha256": "a9ae455533b65634c73440190e59139db74d18b497fc5b3e169ffd3086fba8cf"
     },
     {
      "name": "Logic.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Logic.ctrllib",
-     "size": 31210,
-     "sha256": "67088efdb815caa570e1aafc278ed78fabccbf22599289b82fbcdcffa2661dfe"
+     "size": 31327,
+     "sha256": "53042d51448bc9d0cd9667594f471862dd4c8a1cb98bfbe8ae1d332b7b05f245"
     },
     {
      "name": "Logo.ctrllib",
@@ -617,8 +617,8 @@
     {
      "name": "Regulator_Linear.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Regulator_Linear.ctrllib",
-     "size": 10197,
-     "sha256": "8b32557a226d35b0b3c18c92c672443e01ffd9528c785780915389e114861e26"
+     "size": 11218,
+     "sha256": "3a495958a47cde05b91d6daf4eced1874af1b230baa7c4c0e1a26020465f5967"
     },
     {
      "name": "Regulator_Switching.ctrllib",
