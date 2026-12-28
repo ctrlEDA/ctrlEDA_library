@@ -30,7 +30,7 @@ A new part is one entry in `SYMBOLS`: `box()` draws a rectangle with pins, `like
 
 `add_fpga.py` adds the library `Lattice_FPGA` with the iCE40UP5K in QFN-48 (5280 LUT, once programmable) and the LCMXO2-640HC in QFN-48 (flash inside, one 3.3 V supply, 40 I/O), the library `Gowin_FPGA` with the GW1N-1P5, which has its pins at the same places, and the GW1N-1 in the small case CS30, and the bus switch SN74CB3T16211, which puts such a chip on a 5 V bus, to the library `Logic`. The pins of the FPGA of Lattice were compared between the database of Project Trellis and a published KiCad symbol, not with the pin table of Lattice. The GW1N-2 in QN48 (6 x 6 mm, 2304 LUT, 41 I/O) has only one supply too, but its pins are elsewhere.
 
-`add_memory.py` adds the library `Memory_SRAM` with the AS6C62256, `Memory_Flash` with the SST39SF010A, 020A and 040, and small parts: the buffers 74LVC2G34 and 74LVC1G125 and the regulators LP5907 of 1 x 1 mm.
+`add_memory.py` adds the library `Memory_SRAM` with the AS6C62256, `Memory_Flash` with the SST39SF010A, 020A and 040, `Oscillator` with one of 14 MHz, and small parts: the buffers 74LVC2G34 and 74LVC1G125 and the regulators LP5907 of 1 x 1 mm.
 
 `add_sockets.py` adds the library `Socket`: sockets of Assmann WSW for DIP (stamped and turned contacts) and PLCC (through-hole and SMD) and the ZIF sockets Textool of 3M. The sockets with turned contacts have the 3D models of KiCad. KiCad has none for the others (what it calls `SMDSocket` is a chip), so they are drawn from the drawings of the manufacturers. The models on TraceParts are not used: its terms do not allow them to be passed on.
 

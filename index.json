@@ -419,8 +419,8 @@
     {
      "name": "Logic.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Logic.ctrllib",
-     "size": 33427,
-     "sha256": "64b8b7731b8817d1fd089f47d84a256014a1e30925c71e0deafbbcb8f4c7697a"
+     "size": 36532,
+     "sha256": "89cb2ca6a728cf1944a8f4c0d7767ed598991058a128be5e91dc3ebe683d085d"
     },
     {
      "name": "Logo.ctrllib",
@@ -487,6 +487,18 @@
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Motor.ctrllib",
      "size": 815,
      "sha256": "c8482daef4139fd143836325979bd563f52f03214df33df204e5bcd7157f2807"
+    },
+    {
+     "name": "Oscillator.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Oscillator.ctrllib",
+     "size": 2573,
+     "sha256": "e7d8cd62283840914bd96fb0f6f69e9270a8a9057cf3392f31db8551c494d3a7"
+    },
+    {
+     "name": "Oscillator.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Oscillator.ctrlmodels",
+     "size": 2973,
+     "sha256": "c0c5cf0c823f4f77ebb5d08a0aa7a8a85a67c2f76ef1f56f0c3629a44dcf0be4"
     },
     {
      "name": "Package_BGA.ctrllib",
