@@ -7,6 +7,7 @@ LCMXO2-640HC in QFN-48: the places, banks and second functions of the 40 I/O are
 Its case is that of the iCE40 UltraPlus (one drawing for both in FPGA-DS-02053), so it has the KiCad footprint of that chip.
 GW1N-1 in CS30: the list UG107 of Gowin, the size of the case and the pads from UG103. That the letters of the balls are the five rows and the numbers the six columns follows from the size of the case.
 GW1N-1P5 in QN48X: the lists UG174 and UG103 of Gowin; it has the case, the supply and the pins for configuration at the same places as the LCMXO2, but JTAGSEL_N is active low where JTAGENB is active high.
+GW1N-UV2 in QN48 (6 x 6 mm, pins at 0.4 mm): the supply pins and the land pattern from UG103 of Gowin; the I/O from a map that others made of the list UG171, compared at 17 pins with the published schematic of a board that carries the chip.
 iCE40UP5K in QFN-48 (SG48): the symbol and the footprint of KiCad; the numbers of the I/O were compared with the database of Project IceStorm.
 SN74CB3T16211: the drawing "DGG, DGV or DL package" of the datasheet SCDS147.
 """
@@ -16,7 +17,7 @@ import add_parts
 from add_parts import I, IO, PI, box, like
 from land_patterns import border, footprint, grid, gull
 
-QFN, TVSOP = 'QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm', 'TSSOP-56_4.4x11.3mm_P0.4mm'
+QFN, QFN6, TVSOP = 'QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm', 'QFN-48-1EP_6x6mm_P0.4mm_EP4.3x4.3mm', 'TSSOP-56_4.4x11.3mm_P0.4mm'
 BANKS = {
     0: {37: 'PT11D/DONE', 38: 'PT11C/INITN', 40: 'PT10D/PROGRAMN', 41: 'PT10C/JTAGENB', 42: 'PT9D/SDA/PCLKC0_0', 43: 'PT9C/SCL/PCLKT0_0', 44: 'PT7D/TMS', 45: 'PT7C/TCK', 47: 'PT7B/TDI', 48: 'PT7A/TDO'},
     1: {36: 'PR3C', 35: 'PR3D', 34: 'PR5C/PCLKT1_0', 33: 'PR5D/PCLKC1_0', 32: 'PR6C', 31: 'PR6D', 29: 'PR7A', 28: 'PR7B', 27: 'PR7C', 26: 'PR7D'},
@@ -48,6 +49,22 @@ def gw1n(speed):
     bank = lambda b: [(n, t, IO) for n, t in GOWIN[b].items()]
     return box(f'GW1N-UV1P5QN48X{speed.replace("/", "-")}', 'U', QFN, [*bank(3), None, *bank(2)], [*bank(0), None, *bank(1)], [(n, t, PI) for n, t in GOWIN_SUPPLY], [(49, 'GND', PI)], half=17, manufacturer='Gowin Semiconductor', mpn=f'GW1N-UV1P5QN48X{speed}',
                description=f'FPGA with flash inside, 1584 LUT, 40 I/O, 72 kbit RAM, one supply 1.8 V, 2.5 V or 3.3 V, speed {speed}, QFN-48 7 x 7 mm', keywords='fpga gowin littlebee non-volatile instant-on jtag', datasheet='https://cdn.gowinsemi.com.cn/UG174E.pdf')
+
+
+GW2 = {
+    0: {3: 'IOT16A/JTAGSEL_N', 4: 'IOT14B/GCLKC_1', 5: 'IOT14A/GCLKT_1', 6: 'IOT11A/GCLKT_0', 7: 'IOT11B/GCLKC_0', 8: 'IOT9B/TMS', 9: 'IOT9A/TCK', 10: 'IOT7B/TDI', 11: 'IOT7A/TDO', 13: 'IOT2A/MODE0', 48: 'IOT16B/RECONFIG_N'},
+    1: {47: 'IOR1A', 46: 'IOR1B', 45: 'IOR3A', 44: 'IOR3B', 43: 'IOR5A', 42: 'IOR5B', 41: 'IOR11A/GCLKT_2', 40: 'IOR11B/GCLKC_2', 39: 'IOR13B', 38: 'IOR13A'},
+    2: {28: 'IOB5B', 29: 'IOB5A', 30: 'IOB7B/GCLKC_4', 31: 'IOB7A/GCLKT_4', 32: 'IOB13B', 33: 'IOB13A', 34: 'IOB18A', 35: 'IOB18B'},
+    3: {15: 'IOL4A', 14: 'IOL4B', 16: 'IOL5A', 17: 'IOL5B', 18: 'IOL6A/GCLKT_7', 19: 'IOL6B/GCLKC_7', 20: 'IOL11A', 21: 'IOL11B', 23: 'IOL15A', 22: 'IOL15B', 27: 'IOL17A', 24: 'IOL17B'},   # banks 5, 4 and 3
+}
+GW2_SUPPLY = [(12, 'VCC'), (37, 'VCC/VCCIO1'), (1, 'VCCIO0'), (36, 'VCCIO2/VCCX'), (25, 'VCCIO3/4/5')]
+assert sorted([n for b in GW2.values() for n in b] + [n for n, _ in GW2_SUPPLY] + [2, 26]) == list(range(1, 49))
+
+
+def gw1n2():
+    bank = lambda b: [(n, t, IO) for n, t in GW2[b].items()]
+    return box('GW1N-UV2QN48C6-I5', 'U', QFN6, [*bank(3), None, *bank(2)], [*bank(0), None, *bank(1)], [(n, t, PI) for n, t in GW2_SUPPLY], [(2, 'VSS', PI), (26, 'VSS', PI), (49, 'EPAD', PI)], half=17, manufacturer='Gowin Semiconductor', mpn='GW1N-UV2QN48C6/I5',
+               description='FPGA with flash inside, 2304 LUT, 41 I/O, 72 kbit RAM, one supply 1.8 V, 2.5 V or 3.3 V, speed C6/I5, QFN-48 6 x 6 mm', keywords='fpga gowin littlebee non-volatile instant-on jtag', datasheet='https://cdn.gowinsemi.com.cn/UG171E.pdf')
 
 
 ICE = {
@@ -98,16 +115,18 @@ def cb3t16211(mpn, footprint, case):
 
 add_parts.SYMBOLS = {
     'Lattice_FPGA': [machxo2(f'LCMXO2-640HC-{speed}SG48{grade}', f'speed {speed}, {"0 to 85" if grade == "C" else "-40 to 100"} °C at the junction') for speed in (4, 5, 6) for grade in 'CI'] + [ice40('ICE40UP5K-SG48I', 'tray'), ice40('ICE40UP5K-SG48ITR', 'reel')],
-    'Gowin_FPGA': [gw1n1(), gw1n('C7/I6'), gw1n('C6/I5')],
+    'Gowin_FPGA': [gw1n1(), gw1n('C7/I6'), gw1n('C6/I5'), gw1n2()],
     'Regulator_Linear': [like(('Regulator_Linear', 'AP2112K-3.3TRG1'), 'AP2112K-1.2TRG1', 'SOT-25-5', manufacturer='Diodes Incorporated', mpn='AP2112K-1.2TRG1', description='Linear regulator 1.2 V, 600 mA, input 2.5 V to 6 V, enable, SOT-25-5',
                               keywords='ldo linear regulator fixed positive', datasheet='https://www.diodes.com/assets/Datasheets/AP2112.pdf')],
     'Logic': [cb3t16211('SN74CB3T16211DGVR', TVSOP, 'TVSOP-56 4.4 x 11.3 mm'), cb3t16211('SN74CB3T16211DGGR', 'TSSOP-56_6.1x14mm_P0.5mm', 'TSSOP-56 6.1 x 14 mm')]}
 side = border(grid(12, 0.5), grid(12, 0.5), (3.3, 0.4, 0.25), (3.3, 0.4, 0.25))
+side6 = border(grid(12, 0.4), grid(12, 0.4), (2.8, 0.4, 0.2), (2.8, 0.4, 0.2))
 add_parts.SHAPES = {QFN: footprint(QFN, '', 7, 7, [(k, *v) for k, v in side.items()] + [(49, 0, 0, 5.6, 5.6)], 0.9)[1],
+                    QFN6: footprint(QFN6, '', 6, 6, [(k, *v) for k, v in side6.items()] + [(49, 0, 0, 4.3, 4.3)], 0.85)[1],
                     TVSOP: gull(56, 4.4, 11.3, 1.05, 6.4, 0.6, 0.18, 0.13, 0.4)}
 balls = footprint(CS30, 'WLCSP-30, 2.37 x 2.21 x 0.6 mm, 6 x 5 balls at 0.4 mm, UG103 of Gowin', 2.37, 2.21, [(n, x, y, 0.2, 0.2) for n, (x, y) in BALL_AT.items()], 0.615)
 add_parts.DRAWN[CS30] = (balls[0].replace('(roundrect_rratio 0.25)', '(roundrect_rratio 0.5)'), balls[1])
-add_parts.FOOTPRINTS = {'Package_BGA': [(f'Package_BGA/{CS30}', CS30)], 'Package_DFN_QFN': [(f'Package_DFN_QFN/{QFN}', QFN)], 'Package_SO': [(f'Package_SO/{TVSOP}', TVSOP), ('Package_SO/TSSOP-56_6.1x14mm_P0.5mm', None)]}
+add_parts.FOOTPRINTS = {'Package_BGA': [(f'Package_BGA/{CS30}', CS30)], 'Package_DFN_QFN': [(f'Package_DFN_QFN/{QFN}', QFN), (f'Package_DFN_QFN/{QFN6}', QFN6)], 'Package_SO': [(f'Package_SO/{TVSOP}', TVSOP), ('Package_SO/TSSOP-56_6.1x14mm_P0.5mm', None)]}
 add_parts.MODELS = {}
 # Types of pins that were wrong in the library: everything was an input.
 add_parts.PIN_TYPES = {'Logic': [('SN74LVC1G04DCKR', '1', 'no_connect'), ('SN74LVC1G04DCKR', '3', PI), ('SN74LVC1G04DCKR', '4', 'output'), ('SN74LVC1G04DCKR', '5', PI),
