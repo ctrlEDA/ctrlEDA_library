@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.27.12",
+   "version": "2026.12.28.1",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -293,8 +293,8 @@
     {
      "name": "Gowin_FPGA.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Gowin_FPGA.ctrllib",
-     "size": 16146,
-     "sha256": "4fb179e77d327cdacdf7313aef4790f1d5a38b4ab0900a1058e748e0c139256d"
+     "size": 22079,
+     "sha256": "d3e96bb526ea9df09d221380905f5debeef6c11924536b04c6fb329f23de224a"
     },
     {
      "name": "GreenPAK.ctrllib",
@@ -497,14 +497,14 @@
     {
      "name": "Package_DFN_QFN.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrllib",
-     "size": 348915,
-     "sha256": "5cf618f471ab8ea41bf9692a9e2b8018c13dae806ea02aa858e0e3249b37ce52"
+     "size": 362369,
+     "sha256": "f032639ac76e7e99063c9abc822e38b1b1f934103fe6265f4a7bc6c16903a0c2"
     },
     {
      "name": "Package_DFN_QFN.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrlmodels",
-     "size": 746982,
-     "sha256": "39593c0b6b976028525f497567a731dd37585625c79005721425ce138f80434c"
+     "size": 755340,
+     "sha256": "2d9d80e4fbf11ee03f54f1bd4842e08fbd7d516dd40ee5cbc7f8953c799773ed"
     },
     {
      "name": "Package_DIP.ctrllib",
