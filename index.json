@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.28.1",
+   "version": "2026.12.28.2",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -419,8 +419,8 @@
     {
      "name": "Logic.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Logic.ctrllib",
-     "size": 33427,
-     "sha256": "64b8b7731b8817d1fd089f47d84a256014a1e30925c71e0deafbbcb8f4c7697a"
+     "size": 36532,
+     "sha256": "89cb2ca6a728cf1944a8f4c0d7767ed598991058a128be5e91dc3ebe683d085d"
     },
     {
      "name": "Logo.ctrllib",
@@ -445,6 +445,12 @@
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Memory.ctrllib",
      "size": 14004,
      "sha256": "8767b4394195ae8a6dc57bc1fa4036cbea781761ec8f8c600dd212c95171dd1c"
+    },
+    {
+     "name": "Memory_Flash.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Memory_Flash.ctrllib",
+     "size": 11514,
+     "sha256": "f43cc37cf7b0bb329b726c938d3eaaa51385f386add3d472b26dbea6b3c539cd"
     },
     {
      "name": "Memory_SRAM.ctrllib",
@@ -481,6 +487,18 @@
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Motor.ctrllib",
      "size": 815,
      "sha256": "c8482daef4139fd143836325979bd563f52f03214df33df204e5bcd7157f2807"
+    },
+    {
+     "name": "Oscillator.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Oscillator.ctrllib",
+     "size": 2573,
+     "sha256": "e7d8cd62283840914bd96fb0f6f69e9270a8a9057cf3392f31db8551c494d3a7"
+    },
+    {
+     "name": "Oscillator.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Oscillator.ctrlmodels",
+     "size": 2973,
+     "sha256": "c0c5cf0c823f4f77ebb5d08a0aa7a8a85a67c2f76ef1f56f0c3629a44dcf0be4"
     },
     {
      "name": "Package_BGA.ctrllib",
@@ -545,14 +563,14 @@
     {
      "name": "Package_SO.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_SO.ctrllib",
-     "size": 138777,
-     "sha256": "aa21a2c6a1c8f0e8e17e061a57eb6b1848d3a904ffec9f11fe7f319b5c9309be"
+     "size": 144330,
+     "sha256": "a69afe229a15c75321cf6e9640958ccbebb1c748d40b3448f173f0dc994ddf95"
     },
     {
      "name": "Package_SO.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_SO.ctrlmodels",
-     "size": 840461,
-     "sha256": "73be59ef5c54bacf5961ee52c2225f013aad1d2b7af765ddae80b78d2ee15df2"
+     "size": 928729,
+     "sha256": "09b839d9ae8ff6243e19845fe83da3ee77df72cddf7ef5654ee35d3dc144206c"
     },
     {
      "name": "Package_TO_SOT.ctrllib",
