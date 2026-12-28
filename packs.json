@@ -5,5 +5,6 @@
  {"id": "Power_Module", "title": "Power modules (IPM)", "license": "GPL-3.0; 3D models of the manufacturers (LICENSE.txt)", "description": "Three-phase power modules of Fuji Electric, Mitsubishi Electric and Silan, with 3D models"},
  {"id": "GaN", "title": "GaN transistors and drivers", "license": "see LICENSE.txt", "description": "eGaN transistors and power stages of EPC and GaN gate drivers, with 3D and SPICE models"},
  {"id": "OpenHardware", "title": "Open hardware projects", "license": "that of each project (LICENSE.txt)", "description": "Parts of STMBL, OpenDrone, VESC and HADES, with 3D models"},
- {"id": "Parts_Wurth", "title": "Würth Elektronik - a small selection", "license": "terms of Würth Elektronik eiSos (LICENSE.txt)", "description": "Connectors and LAN transformers of Würth Elektronik used in the author's projects, with 3D models"}
+ {"id": "Parts_Wurth", "title": "Würth Elektronik - a small selection", "license": "terms of Würth Elektronik eiSos (LICENSE.txt)", "description": "Connectors and LAN transformers of Würth Elektronik used in the author's projects, with 3D models"},
+ {"id": "DIL", "title": "DIL and DIP cases, hybrid modules", "license": "CC BY 4.0; KiCad parts CC-BY-SA 4.0 (LICENSE.txt)", "description": "Hybrid modules DIL-6 to DIL-64 on edge clip leads of Batten & Allen, and the cases DIP, CERDIP and SMDIP, with 3D models"}
 ]

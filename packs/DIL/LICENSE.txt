@@ -1,0 +1,11 @@
+ctrlLIBRARY, DIL - symbols, footprints and 3D models for ctrlEDA
+Copyright (c) Pavol Krnáč
+
+The libraries Hybrid_DIL and Hybrid_DIL_Case are licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+The footprints and 3D models of Package_DIP_THT and Package_DIP_SMD come from the KiCad libraries,
+CC-BY-SA 4.0 with the design exception: https://www.kicad.org/libraries/license/
+The 3D models of the ceramic cases (CERDIP) are drawn for this library, CC BY 4.0.
+
+Names of parts and of their makers are used only to say which part a footprint or a model is for.

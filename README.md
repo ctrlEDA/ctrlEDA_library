@@ -20,12 +20,13 @@ By hand: download the files of a pack from [Releases](../../releases) and put th
 | Pack | Content | Licence | Source |
 | --- | --- | --- | --- |
 | Würth Elektronik (six packs by kind: connectors; inductors and transformers; capacitors and other passives; LEDs and optoelectronics; switches, shielding and mounting parts; power modules, radio and sensors) | parts with 3D models | licence terms of Würth Elektronik eiSos, the file `License_Terms_WE_KiCad_library.pdf` in every pack | https://github.com/WurthElektronik/KiCad-Library |
-| Common parts | Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models (1045 symbols, 356 footprints) | CC BY 4.0 (LICENSE.txt) | the folder [`packs/Common`](packs/Common) |
+| Common parts | Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models (1213 symbols, 466 footprints) | CC BY 4.0 (LICENSE.txt) | the folder [`packs/Common`](packs/Common) |
 | STM32 microcontrollers | A library for every series (C0 to WL) and one of their packages, with 3D models (2822 symbols, 117 footprints) | CC-BY-SA 4.0 with the design exception (LICENSE.md) | the folder [`packs/STM32_MCU`](packs/STM32_MCU) |
 | NXP MCX microcontrollers | MCX A and MCX N with their packages and 3D models (78 symbols, 7 footprints) | GPL-3.0; KiCad parts CC-BY-SA 4.0 (LICENSE.md) | the folder [`packs/NXP_MCU`](packs/NXP_MCU) |
 | Power modules (IPM) | Three-phase power modules of Fuji Electric, Mitsubishi Electric and Silan, with 3D models (204 symbols, 27 footprints) | GPL-3.0; 3D models of the manufacturers (LICENSE.txt) | the folder [`packs/Power_Module`](packs/Power_Module) |
 | GaN transistors and drivers | eGaN transistors and power stages of EPC and GaN gate drivers, with 3D and SPICE models (126 symbols, 62 footprints) | see LICENSE.txt | the folder [`packs/GaN`](packs/GaN) |
 | Open hardware projects | Parts of STMBL, OpenDrone, VESC and HADES, with 3D models (116 symbols, 141 footprints) | that of each project (LICENSE.txt) | the folder [`packs/OpenHardware`](packs/OpenHardware) |
+| DIL and DIP cases, hybrid modules | Hybrid modules DIL-6 to DIL-64 on edge clip leads of Batten & Allen, and the cases DIP, CERDIP and SMDIP, with 3D models (204 symbols, 243 footprints) | CC BY 4.0; KiCad parts CC-BY-SA 4.0 (LICENSE.txt) | the folder [`packs/DIL`](packs/DIL) |
 | Würth Elektronik - a small selection | Connectors and LAN transformers of Würth Elektronik used in the author's projects, with 3D models (373 symbols, 372 footprints) | terms of Würth Elektronik eiSos (LICENSE.txt) | the folder [`packs/Parts_Wurth`](packs/Parts_Wurth) |
 
 The libraries are **not the original files of the manufacturers**: they are converted from their KiCad libraries to the format of ctrlEDA. The original models remain the property of the manufacturers and stay under their licence terms. Verify the data against the datasheet. The libraries come without any warranty.
@@ -41,12 +42,14 @@ As in KiCad: the kind first, then what narrows it, joined with underscores.
 | `Regulator_Linear`, `Regulator_Switching`, `Interface_CAN`, `Driver_Motor`, `Sensor_Current`… | integrated circuits by what they do |
 | `Capacitor`, `Resistor`, `Inductor`, `Diode_TVS`, `Transistor_FET`, `Connector_USB`… | other parts by kind, with the footprints that are theirs alone |
 | `Package_SO`, `Package_TO_SOT`, `Package_QFP`, `Package_DFN_QFN`, `Package_BGA`, `Package_DIP` | footprints of packages many parts use |
+| `Package_DIP_THT`, `Package_DIP_SMD` | the cases DIP, CERDIP and SMDIP as parts, in the pack DIL |
+| `Hybrid_DIL`, `Hybrid_DIL_Case` | hybrid modules in the size of a DIL chip: the edges of their board, and the finished module |
 
 The library of Espressif modules comes with the program.
 
 ## Making the packs again
 
-The scripts are in `tools`, each with a README: `common` (parts added to Common), `stm32`, `nxp`, `ipm` (power modules), `epc` and `gandrv` (GaN), `realtek` (Ethernet switches), `oh` (open hardware projects). They need `ctrleda-cli` built with Open CASCADE. After any change in `packs` run
+The scripts are in `tools`, each with a README: `common` (parts added to Common), `dil` (cases DIL and hybrid modules), `stm32`, `nxp`, `ipm` (power modules), `epc` and `gandrv` (GaN), `realtek` (Ethernet switches), `oh` (open hardware projects). They need `ctrleda-cli` built with Open CASCADE. After any change in `packs` run
 
 ```
 python3 tools/own_packs.py <version> https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs

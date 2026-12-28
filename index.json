@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.27.5",
+   "version": "2026.12.27.12",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -291,10 +291,16 @@
      "sha256": "0dfe32a81aa7526510bf15f432b74f08171c33267f717e32bac0398b9890f70a"
     },
     {
+     "name": "Gowin_FPGA.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Gowin_FPGA.ctrllib",
+     "size": 16146,
+     "sha256": "4fb179e77d327cdacdf7313aef4790f1d5a38b4ab0900a1058e748e0c139256d"
+    },
+    {
      "name": "GreenPAK.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/GreenPAK.ctrllib",
-     "size": 21943,
-     "sha256": "08cf2da9f17f094823422d9c900f532546c656b087bbfbfedbf90366ee0db9fd"
+     "size": 149003,
+     "sha256": "d691c0728911ce2603c01718a9c7392bfe7ef676817f27aaf72de8f3d1824e1d"
     },
     {
      "name": "Hydraulics.ctrllib",
@@ -405,10 +411,16 @@
      "sha256": "7687415538c08d95d563cde2219c42eca9026646e505b50dad5aae5246fbd4be"
     },
     {
+     "name": "Lattice_FPGA.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Lattice_FPGA.ctrllib",
+     "size": 48108,
+     "sha256": "a9ae455533b65634c73440190e59139db74d18b497fc5b3e169ffd3086fba8cf"
+    },
+    {
      "name": "Logic.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Logic.ctrllib",
-     "size": 18204,
-     "sha256": "c7292cf879715bc7a07b2fb984ceda6201b5822e5d0285d5f5b0469372e717cc"
+     "size": 33427,
+     "sha256": "64b8b7731b8817d1fd089f47d84a256014a1e30925c71e0deafbbcb8f4c7697a"
     },
     {
      "name": "Logo.ctrllib",
@@ -433,6 +445,18 @@
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Memory.ctrllib",
      "size": 14004,
      "sha256": "8767b4394195ae8a6dc57bc1fa4036cbea781761ec8f8c600dd212c95171dd1c"
+    },
+    {
+     "name": "Memory_SRAM.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Memory_SRAM.ctrllib",
+     "size": 6733,
+     "sha256": "60995ae0b44b97f1a6de203e1b81c1a4962604935dbc73a99db6cd831284d8c1"
+    },
+    {
+     "name": "Microchip_CPLD.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Microchip_CPLD.ctrllib",
+     "size": 117732,
+     "sha256": "42db3d6a26a8b09d1a42caf588364b52caf6dcf80bbbf21bc0d32610fa5d183e"
     },
     {
      "name": "Microchip_MCU.ctrllib",
@@ -461,26 +485,26 @@
     {
      "name": "Package_BGA.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_BGA.ctrllib",
-     "size": 21584,
-     "sha256": "7005366925e2e6ece158e801eca35bb941585750263b7f9b3630a3f3afcd5104"
+     "size": 26193,
+     "sha256": "8f6b9493f4ce8d3817427ae31f9dcb51b627c24e22d2cdf887d7136942690720"
     },
     {
      "name": "Package_BGA.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_BGA.ctrlmodels",
-     "size": 440341,
-     "sha256": "e371249bc3d20a920fcee029087117c2aa43b8677f567576028fec09070ef715"
+     "size": 446432,
+     "sha256": "17434ad3172fde5c3f7ffdcc1eeb19748b27e1b8c1a9f4ea33cd47edb86c00bd"
     },
     {
      "name": "Package_DFN_QFN.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrllib",
-     "size": 228347,
-     "sha256": "b89182fdd8dedc256e4ae94c72a4a5d566b9c920d1fabcf1228022c2800ae761"
+     "size": 348915,
+     "sha256": "5cf618f471ab8ea41bf9692a9e2b8018c13dae806ea02aa858e0e3249b37ce52"
     },
     {
      "name": "Package_DFN_QFN.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_DFN_QFN.ctrlmodels",
-     "size": 596748,
-     "sha256": "99dad40e269fbb268489458ddb3561ddb175af0c91049fb98b401b1b79e2984e"
+     "size": 746982,
+     "sha256": "39593c0b6b976028525f497567a731dd37585625c79005721425ce138f80434c"
     },
     {
      "name": "Package_DIP.ctrllib",
@@ -495,40 +519,52 @@
      "sha256": "ef2792432b0600279f19a05d8b6c5773e881822fda4960e9a02eabec4c355e99"
     },
     {
+     "name": "Package_LCC.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_LCC.ctrllib",
+     "size": 22459,
+     "sha256": "ff80aed9742b498f98410c7862760537b12d46e47cb2aacc68567036157ba4e7"
+    },
+    {
+     "name": "Package_LCC.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_LCC.ctrlmodels",
+     "size": 414316,
+     "sha256": "14e67ade0e8159ae28670e91d84648827f1439749cc39c7dc7565e0478bab176"
+    },
+    {
      "name": "Package_QFP.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_QFP.ctrllib",
-     "size": 46746,
-     "sha256": "5e1374ce08db83aa0ddea1b8ae164ee3d609dbd5567a9d574da69ce43cb2cf3a"
+     "size": 69161,
+     "sha256": "66a4646e3953f2a8afc5cc6dec82c64cd10d41682c8b4a7b74dd47e1f6b43359"
     },
     {
      "name": "Package_QFP.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_QFP.ctrlmodels",
-     "size": 589635,
-     "sha256": "8e3f646010788b1b3bfee77be0fe5231f7ada526e9e49b2a7bbcf70be9c90d50"
+     "size": 958042,
+     "sha256": "8d2b7db8cb27b1953529349b753c6b2cd6eab1a883f4a8a879a907d254a632fc"
     },
     {
      "name": "Package_SO.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_SO.ctrllib",
-     "size": 111012,
-     "sha256": "eb1801c130d656036fb888c7b0baa3d627effcb434038f1e014d3efbaa39ee0d"
+     "size": 138777,
+     "sha256": "aa21a2c6a1c8f0e8e17e061a57eb6b1848d3a904ffec9f11fe7f319b5c9309be"
     },
     {
      "name": "Package_SO.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_SO.ctrlmodels",
-     "size": 604925,
-     "sha256": "431acddef3583b54306acaa3ed2eccd480daeddb50e0bdd22079b04e59d47e2a"
+     "size": 840461,
+     "sha256": "73be59ef5c54bacf5961ee52c2225f013aad1d2b7af765ddae80b78d2ee15df2"
     },
     {
      "name": "Package_TO_SOT.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_TO_SOT.ctrllib",
-     "size": 69029,
-     "sha256": "b071a8c5c5abd86dde06e36012f629cfd495d4f6ed3d5249259e0d05b22bdbcf"
+     "size": 73790,
+     "sha256": "eb88016ec4029de4ad7a30de878920a1be67398382462ec8c4befaea4bc81153"
     },
     {
      "name": "Package_TO_SOT.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Package_TO_SOT.ctrlmodels",
-     "size": 169000,
-     "sha256": "700a99ff1b160ed7eaeb6ed574efdda9d19d8d160c905fb46128c7205edb9bce"
+     "size": 176534,
+     "sha256": "435aec7e2d196e1126a22d0feed0a57c075f18b1558c2de07d812029821f3b19"
     },
     {
      "name": "Power_Protection.ctrllib",
@@ -587,8 +623,8 @@
     {
      "name": "Regulator_Linear.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Regulator_Linear.ctrllib",
-     "size": 10197,
-     "sha256": "8b32557a226d35b0b3c18c92c672443e01ffd9528c785780915389e114861e26"
+     "size": 13304,
+     "sha256": "8d8fe497b0c8914a94346f946f49b0368f8b9b25a8e3e84fde37864cc75ab4ad"
     },
     {
      "name": "Regulator_Switching.ctrllib",
@@ -693,6 +729,18 @@
      "sha256": "c427d090e9fde75c08658b807ab1d04c9e98af112928d6dfe14a1376a2aba5b3"
     },
     {
+     "name": "Socket.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Socket.ctrllib",
+     "size": 464553,
+     "sha256": "57438ff4bc8d9cf2f9d20477818b71bff2e557d5443234f7039d2701fa3f85df"
+    },
+    {
+     "name": "Socket.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Socket.ctrlmodels",
+     "size": 5974161,
+     "sha256": "c7e47c99c0968d813de63fe711d98bdb21ec97cdfc12f2d7e6c3b34ef6ff57fd"
+    },
+    {
      "name": "Switch.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Switch.ctrllib",
      "size": 22817,
@@ -709,6 +757,12 @@
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/TI_MCU.ctrllib",
      "size": 11652,
      "sha256": "319a504736b48f8fcc40b05a23f6aa2983e1a0e9c4fbdb1450de65e84fbfd69b"
+    },
+    {
+     "name": "TI_TPLD.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/TI_TPLD.ctrllib",
+     "size": 18811,
+     "sha256": "25fe4ee377bc62275d8cb26b50d5a64de1802320177de6436619e62b33d9e3fc"
     },
     {
      "name": "Thyristor.ctrllib",
@@ -763,6 +817,69 @@
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/Varistor.ctrllib",
      "size": 795,
      "sha256": "3101d4854936cc271726e25a72a50b9059b81d7dd4de1abbb04f25d08a364379"
+    }
+   ]
+  },
+  {
+   "id": "DIL",
+   "title": "DIL and DIP cases, hybrid modules",
+   "description": "Hybrid modules DIL-6 to DIL-64 on edge clip leads of Batten & Allen, and the cases DIP, CERDIP and SMDIP, with 3D models",
+   "license": "CC BY 4.0; KiCad parts CC-BY-SA 4.0 (LICENSE.txt)",
+   "version": "2026.12.27.2",
+   "files": [
+    {
+     "name": "Hybrid_DIL.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Hybrid_DIL.ctrllib",
+     "size": 728687,
+     "sha256": "1111e4b1dfc6dff29859348f8871adbbb4d81a2654e2e8476da5621df157a239"
+    },
+    {
+     "name": "Hybrid_DIL.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Hybrid_DIL.ctrlmodels",
+     "size": 1915060,
+     "sha256": "ee3b17488876b42a9a01f58b48ae2d936822f490a71cb649bf77bee3a839d759"
+    },
+    {
+     "name": "Hybrid_DIL_Case.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Hybrid_DIL_Case.ctrllib",
+     "size": 177999,
+     "sha256": "8a0957af00f5620263615fd66e3a38e03d750eeca4e2c448400c7b082259adeb"
+    },
+    {
+     "name": "Hybrid_DIL_Case.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Hybrid_DIL_Case.ctrlmodels",
+     "size": 675493,
+     "sha256": "f7a13a33f1ffdb816ddd6bfc6f342e7972f36e332e3ec0c63c40af02fa24113b"
+    },
+    {
+     "name": "LICENSE.txt",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/LICENSE.txt",
+     "size": 638,
+     "sha256": "8ed9e0f15aebcd8c2d0dda6e77f184bc878069bcefd5550708af30f4aabac307"
+    },
+    {
+     "name": "Package_DIP_SMD.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Package_DIP_SMD.ctrllib",
+     "size": 329141,
+     "sha256": "30e6bca9b8bf94a5c2f617c0f904abbea2da998fcaa27ed2b76be93899a674cc"
+    },
+    {
+     "name": "Package_DIP_SMD.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Package_DIP_SMD.ctrlmodels",
+     "size": 2627742,
+     "sha256": "d948bff61efc4a9994921ee541b438aa70d7da0fc3588c2046f3920d6c7af373"
+    },
+    {
+     "name": "Package_DIP_THT.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Package_DIP_THT.ctrllib",
+     "size": 439920,
+     "sha256": "53bbee250d82271998e244796b7666ea256e3ec95ca755579c8b553b81ac27ea"
+    },
+    {
+     "name": "Package_DIP_THT.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Package_DIP_THT.ctrlmodels",
+     "size": 1285282,
+     "sha256": "e13c90d9916fb573556179f46d81c5b3e410f54aa664bd87dd0387484e56e8bd"
     }
    ]
   },
