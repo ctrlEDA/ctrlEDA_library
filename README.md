@@ -20,8 +20,9 @@ By hand: download the files of a pack from [Releases](../../releases) and put th
 | Pack | Content | Licence | Source |
 | --- | --- | --- | --- |
 | Würth Elektronik (six packs by kind: connectors; inductors and transformers; capacitors and other passives; LEDs and optoelectronics; switches, shielding and mounting parts; power modules, radio and sensors) | parts with 3D models | licence terms of Würth Elektronik eiSos, the file `License_Terms_WE_KiCad_library.pdf` in every pack | https://github.com/WurthElektronik/KiCad-Library |
-| Common parts | Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models (1220 symbols, 469 footprints) | CC BY 4.0 (LICENSE.txt) | the folder [`packs/Common`](packs/Common) |
+| Common parts | Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models (1220 symbols, 470 footprints) | CC BY 4.0 (LICENSE.txt) | the folder [`packs/Common`](packs/Common) |
 | STM32 microcontrollers | A library for every series (C0 to WL) and one of their packages, with 3D models (2822 symbols, 117 footprints) | CC-BY-SA 4.0 with the design exception (LICENSE.md) | the folder [`packs/STM32_MCU`](packs/STM32_MCU) |
+| Espressif modules and chips | Modules, chips and development boards (ESP32, S2, S3, S31, C3, C5, C6, C61, H2, P4), most with 3D models (65 symbols, 69 footprints) | CC-BY-SA 4.0 with the design exception (LICENSE.md) | the folder [`packs/Espressif`](packs/Espressif), from https://github.com/espressif/kicad-libraries |
 | NXP MCX microcontrollers | MCX A and MCX N with their packages and 3D models (78 symbols, 7 footprints) | GPL-3.0; KiCad parts CC-BY-SA 4.0 (LICENSE.md) | the folder [`packs/NXP_MCU`](packs/NXP_MCU) |
 | Power modules (IPM) | Three-phase power modules of Fuji Electric, Mitsubishi Electric and Silan, with 3D models (204 symbols, 27 footprints) | GPL-3.0; 3D models of the manufacturers (LICENSE.txt) | the folder [`packs/Power_Module`](packs/Power_Module) |
 | GaN transistors and drivers | eGaN transistors and power stages of EPC and GaN gate drivers, with 3D and SPICE models (126 symbols, 62 footprints) | see LICENSE.txt | the folder [`packs/GaN`](packs/GaN) |
@@ -45,11 +46,11 @@ As in KiCad: the kind first, then what narrows it, joined with underscores.
 | `Package_DIP_THT`, `Package_DIP_SMD` | the cases DIP, CERDIP and SMDIP as parts, in the pack DIL |
 | `Hybrid_DIL`, `Hybrid_DIL_Case` | hybrid modules in the size of a DIL chip: the edges of their board, and the finished module |
 
-The library of Espressif modules comes with the program.
+Of all these only Common comes with the program, beside its library Basic. The others everybody downloads as needed.
 
 ## Making the packs again
 
-The scripts are in `tools`, each with a README: `common` (parts added to Common), `dil` (cases DIL and hybrid modules), `stm32`, `nxp`, `ipm` (power modules), `epc` and `gandrv` (GaN), `realtek` (Ethernet switches), `oh` (open hardware projects). They need `ctrleda-cli` built with Open CASCADE. After any change in `packs` run
+The scripts are in `tools`, each with a README: `common` (parts added to Common), `dil` (cases DIL and hybrid modules), `stm32`, `nxp`, `ipm` (power modules), `epc` and `gandrv` (GaN), `realtek` (Ethernet switches), `oh` (open hardware projects), `espressif` (Espressif). They need `ctrleda-cli` built with Open CASCADE. After any change in `packs` run
 
 ```
 python3 tools/own_packs.py <version> https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs

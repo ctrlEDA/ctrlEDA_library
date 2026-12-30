@@ -1,6 +1,7 @@
 [
  {"id": "Common", "title": "Common parts", "license": "CC BY 4.0 (LICENSE.txt)", "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models"},
  {"id": "STM32_MCU", "title": "STM32 microcontrollers", "license": "CC-BY-SA 4.0 with the design exception (LICENSE.md)", "description": "A library for every series (C0 to WL) and one of their packages, with 3D models"},
+ {"id": "Espressif", "title": "Espressif modules and chips", "license": "CC-BY-SA 4.0 with the design exception (LICENSE.md)", "description": "Modules, chips and development boards of Espressif (ESP32, S2, S3, C3, C6, H2, P4 and others), with 3D models"},
  {"id": "NXP_MCU", "title": "NXP MCX microcontrollers", "license": "GPL-3.0; KiCad parts CC-BY-SA 4.0 (LICENSE.md)", "description": "MCX A and MCX N with their packages and 3D models"},
  {"id": "Power_Module", "title": "Power modules (IPM)", "license": "GPL-3.0; 3D models of the manufacturers (LICENSE.txt)", "description": "Three-phase power modules of Fuji Electric, Mitsubishi Electric and Silan, with 3D models"},
  {"id": "GaN", "title": "GaN transistors and drivers", "license": "see LICENSE.txt", "description": "eGaN transistors and power stages of EPC and GaN gate drivers, with 3D and SPICE models"},

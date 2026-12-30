@@ -6,7 +6,7 @@
    "title": "Common parts",
    "description": "Passives, diodes, transistors, regulators, interfaces, sensors, connectors, modules and packages, with 3D models",
    "license": "CC BY 4.0 (LICENSE.txt)",
-   "version": "2026.12.28.2",
+   "version": "2026.12.30",
    "files": [
     {
      "name": "Amplifier_Audio.ctrllib",
@@ -269,14 +269,14 @@
     {
      "name": "ESP32_Module.ctrllib",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/ESP32_Module.ctrllib",
-     "size": 316854,
-     "sha256": "8c6d93f7156ea9e35eb0db44f639c1eab4c0cf2922d27482be12120b6458b6a7"
+     "size": 324168,
+     "sha256": "10f59a1501368eb33c4bb8ac8a1d6a05329601fc7f25479f199d401a5f3ed8f1"
     },
     {
      "name": "ESP32_Module.ctrlmodels",
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Common/ESP32_Module.ctrlmodels",
-     "size": 334667,
-     "sha256": "aed2fc3867a6e659ff2f0a8c800d69fbe8c37d7d08ec2a26862b489060d0d881"
+     "size": 639161,
+     "sha256": "25aed3bc65c663fd75be2fbd8061474755af853fc418da9e90a6251a8d837f0a"
     },
     {
      "name": "Fuse.ctrllib",
@@ -898,6 +898,33 @@
      "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/DIL/Package_DIP_THT.ctrlmodels",
      "size": 1285282,
      "sha256": "e13c90d9916fb573556179f46d81c5b3e410f54aa664bd87dd0387484e56e8bd"
+    }
+   ]
+  },
+  {
+   "id": "Espressif",
+   "title": "Espressif modules and chips",
+   "description": "Modules, chips and development boards of Espressif (ESP32, S2, S3, C3, C6, H2, P4 and others), with 3D models",
+   "license": "CC-BY-SA 4.0 with the design exception (LICENSE.md)",
+   "version": "2026.12.30",
+   "files": [
+    {
+     "name": "Espressif.ctrllib",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Espressif/Espressif.ctrllib",
+     "size": 1028057,
+     "sha256": "dc3deac66701ddefa5acaca3426e6e464b4ceaa4cbbd010b4c8fd4f7252cacd1"
+    },
+    {
+     "name": "Espressif.ctrlmodels",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Espressif/Espressif.ctrlmodels",
+     "size": 15233690,
+     "sha256": "a6f6db34c6d3db42d803f6869c01bd874b85edc16cd449fc6a326dd0d3f593c2"
+    },
+    {
+     "name": "LICENSE.md",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Espressif/LICENSE.md",
+     "size": 982,
+     "sha256": "6eb43c2548ac6714db47ccbd62354bd194e918f606b071a5e9893680b941d75a"
     }
    ]
   },
