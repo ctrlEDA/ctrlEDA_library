@@ -3,6 +3,9 @@
 has to fetch 800 MB of connectors and coils for a handful of capacitors.
 
   tools/wurth_packs.py index.json <version> <address of the release> <folder with the files>
+  tools/wurth_packs.py index.json <version> --libraries packs/Wurth
+                                                 (the libraries from this repository, the models as listed already,
+                                                 but for those the folder has)
   tools/wurth_packs.py index.json --regroup      (splits the pack already listed, files as they are)
 
 Every pack carries the licence terms. A kind no group names goes into "Würth Elektronik - other".
@@ -29,6 +32,7 @@ GROUPS = [
     ("Wurth_Modules", "Würth Elektronik - power modules, radio and sensors", "MagI³C power modules, radio modules, antennas, sensors and diodes with 3D models",
      ["Magic", "Radio", "Antenna", "Sensor", "Diode"]),
 ]
+ADDRESS = "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth"
 OTHER = ("Wurth_Other", "Würth Elektronik - other", "Parts of Würth Elektronik that fit no other pack", [])
 
 
@@ -47,6 +51,10 @@ def main():
         files = {f["name"]: f for p in old for f in p["files"]}.values()
     else:
         version, address, folder = sys.argv[2:5]
+        listed = {}
+        if address == "--libraries":
+            address = ADDRESS
+            listed = {f["name"]: f for p in data["packs"] if p["id"].startswith("Wurth_") for f in p["files"] if f["name"].endswith(".ctrlmodels")}
         files = []
         for name in sorted(os.listdir(folder)):
             path = os.path.join(folder, name)
@@ -57,6 +65,8 @@ def main():
                 for block in iter(lambda: handle.read(1 << 20), b""):
                     digest.update(block)
             files.append({"name": name, "url": f"{address}/{name}", "size": os.path.getsize(path), "sha256": digest.hexdigest()})
+            listed.pop(name, None)
+        files += listed.values()
     files = sorted(files, key=lambda f: f["name"])
     paper = [f for f in files if f["name"] == PAPER]
     if not paper:

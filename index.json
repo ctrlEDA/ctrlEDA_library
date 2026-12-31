@@ -1329,19 +1329,19 @@
    "title": "Würth Elektronik - capacitors and other passives",
    "description": "Capacitors, resistors, varistors and crystals with 3D models",
    "license": "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)",
-   "version": "2026.12.09",
+   "version": "2026.12.30",
    "files": [
     {
      "name": "License_Terms_WE_KiCad_library.pdf",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
     },
     {
      "name": "Wurth_Capacitor.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Capacitor.ctrllib",
-     "size": 6205642,
-     "sha256": "fd5d8f6e21d3a90d96819eac630c64fd662014a5e082d161af33ed96519d4a7d"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Capacitor.ctrllib",
+     "size": 6257240,
+     "sha256": "dedc49b1c4f970ccdee011335f2bad9723e3dbbba8b552c8661ef7af7d735f8a"
     },
     {
      "name": "Wurth_Capacitor.ctrlmodels",
@@ -1351,9 +1351,9 @@
     },
     {
      "name": "Wurth_Crystal.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Crystal.ctrllib",
-     "size": 992673,
-     "sha256": "89173b48a6f08c97d0d080d82026814041248341f7b85ed0644b552b66291f64"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Crystal.ctrllib",
+     "size": 1015356,
+     "sha256": "4ada461532920133d1226c5cafd38a84c37ab9cb6d8c6cbc7ac77686ec41d378"
     },
     {
      "name": "Wurth_Crystal.ctrlmodels",
@@ -1363,9 +1363,9 @@
     },
     {
      "name": "Wurth_Resistor.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Resistor.ctrllib",
-     "size": 755738,
-     "sha256": "99256fd9f04a141f0856d728689a503d68ea293b0271e2bfb8ef47dc90ee1400"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Resistor.ctrllib",
+     "size": 778727,
+     "sha256": "f357045dc54034c8c4818659faf206f92a9160c77c7f05c78008fd1e9e6fb059"
     },
     {
      "name": "Wurth_Resistor.ctrlmodels",
@@ -1375,9 +1375,9 @@
     },
     {
      "name": "Wurth_Varistor.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Varistor.ctrllib",
-     "size": 259270,
-     "sha256": "b7c539352a8af31f88a89a41e258fa5cb690d80f48cbc4aafa30a86852e0b67a"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Varistor.ctrllib",
+     "size": 260596,
+     "sha256": "db32fdf6ef579731f91d76deeba6c0ea6c85b66591010903294378e488da7d71"
     },
     {
      "name": "Wurth_Varistor.ctrlmodels",
@@ -1392,19 +1392,19 @@
    "title": "Würth Elektronik - connectors",
    "description": "Connectors and REDCUBE power terminals with 3D models",
    "license": "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)",
-   "version": "2026.12.09",
+   "version": "2026.12.30",
    "files": [
     {
      "name": "License_Terms_WE_KiCad_library.pdf",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
     },
     {
      "name": "Wurth_Connector.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Connector.ctrllib",
-     "size": 27464228,
-     "sha256": "d348937ea514bf64a6985037bf9d7fc1a5b62ca3178dd009d297403a4cd5b9e3"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Connector.ctrllib",
+     "size": 27645906,
+     "sha256": "9bdb9322542d8a76c2e34c93e36fd85d2064d1fb945d53a0f065b79e514e52ed"
     },
     {
      "name": "Wurth_Connector.ctrlmodels",
@@ -1414,9 +1414,9 @@
     },
     {
      "name": "Wurth_Redcube.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Redcube.ctrllib",
-     "size": 994526,
-     "sha256": "3cbace647b95a944634852839beddd91a7df6aea8d9ae2efa9411f58986bf7c2"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Redcube.ctrllib",
+     "size": 996497,
+     "sha256": "4a7f379df25720a4f75ab3c34417dc8fe49215829090c9af26cc864842fb7bb8"
     },
     {
      "name": "Wurth_Redcube.ctrlmodels",
@@ -1431,19 +1431,19 @@
    "title": "Würth Elektronik - inductors and transformers",
    "description": "Inductors, transformers, ferrites, baluns and filters with 3D models",
    "license": "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)",
-   "version": "2026.12.09",
+   "version": "2026.12.30",
    "files": [
     {
      "name": "License_Terms_WE_KiCad_library.pdf",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
     },
     {
      "name": "Wurth_Balun.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Balun.ctrllib",
-     "size": 36410,
-     "sha256": "e4213b40fe295075359a8a66bdeed67cf53dda7a4ffac2c508fabdafcf136c8c"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Balun.ctrllib",
+     "size": 37350,
+     "sha256": "60836fcb0a21ba4d88523f9b03bdd6cdcd3790165b08c9124df096b8500547d2"
     },
     {
      "name": "Wurth_Balun.ctrlmodels",
@@ -1453,9 +1453,9 @@
     },
     {
      "name": "Wurth_Ferrite.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Ferrite.ctrllib",
-     "size": 635003,
-     "sha256": "0e98b87198b702e4b98aa3f6ccc9997ab8885acca97affd05147cf3fa88cf5d3"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Ferrite.ctrllib",
+     "size": 631338,
+     "sha256": "e46ac9bd09cf46ccd1cd477d5ae8058f51a846ad3e7c20fe48b0c52583ac98a5"
     },
     {
      "name": "Wurth_Ferrite.ctrlmodels",
@@ -1465,9 +1465,9 @@
     },
     {
      "name": "Wurth_Filter.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Filter.ctrllib",
-     "size": 19984,
-     "sha256": "7f39bbc5caf516dbcbec5a9f07aef7e0dc8808c3ebb0cba8607f0af135f10481"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Filter.ctrllib",
+     "size": 20016,
+     "sha256": "b23adf76e17c10df727f8c8b7b590f8bd607501c919115cea8a68a8fdbfd471f"
     },
     {
      "name": "Wurth_Filter.ctrlmodels",
@@ -1477,9 +1477,9 @@
     },
     {
      "name": "Wurth_Inductor.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Inductor.ctrllib",
-     "size": 9406296,
-     "sha256": "cf01aabc5e51720197a0136b9a3613b985e24ddd9b6f889994bbe82e947a5b16"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Inductor.ctrllib",
+     "size": 9393892,
+     "sha256": "2ee73aa8c73c361e0796440f9e804341291218697e7f87b9fb4860c147716b8f"
     },
     {
      "name": "Wurth_Inductor.ctrlmodels",
@@ -1489,9 +1489,9 @@
     },
     {
      "name": "Wurth_Transformer.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Transformer.ctrllib",
-     "size": 4960018,
-     "sha256": "d8047e261963b08f35808df82c01e1615870c856779db1462c081961be0502f0"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Transformer.ctrllib",
+     "size": 5165172,
+     "sha256": "0d62a50e0eec395a2a278bdc27f6fdc5d63ece198767b05b17b0cfe5f4b9f0d2"
     },
     {
      "name": "Wurth_Transformer.ctrlmodels",
@@ -1506,19 +1506,19 @@
    "title": "Würth Elektronik - LEDs and optoelectronics",
    "description": "LEDs, IC LEDs, infrared, ultraviolet, lasers, displays, optocouplers and optical sensors with 3D models",
    "license": "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)",
-   "version": "2026.12.09",
+   "version": "2026.12.30",
    "files": [
     {
      "name": "License_Terms_WE_KiCad_library.pdf",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
     },
     {
      "name": "Wurth_Display7segment.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Display7segment.ctrllib",
-     "size": 347642,
-     "sha256": "6bac0c69ef155c4e431ed986ef1014fb0b0a017ddccb2ef45ad02db3ed958c2c"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Display7segment.ctrllib",
+     "size": 297096,
+     "sha256": "f9ce3edaac4d09e7becddf8373fdd9bfb10610de00b7efbb28aa3a196b7c48c1"
     },
     {
      "name": "Wurth_Display7segment.ctrlmodels",
@@ -1528,21 +1528,21 @@
     },
     {
      "name": "Wurth_Icled.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Icled.ctrllib",
-     "size": 23776,
-     "sha256": "cea3313f04eb12fe4bde669011d8ce0ce26106c001cb7aee9ae09b248f4a2232"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Icled.ctrllib",
+     "size": 22901,
+     "sha256": "7c0a30d71852d64c86171b146f2c3cfb62ca13904eee0ba08ce04235d62719b1"
     },
     {
      "name": "Wurth_Icled.ctrlmodels",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Icled.ctrlmodels",
-     "size": 1016420,
-     "sha256": "4e2575fdbb4d8b6262117160a17ed3a0680ed988bf92f8023477ee7623453309"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Icled.ctrlmodels",
+     "size": 1921772,
+     "sha256": "6e24d049d4943d93de8c4ec5496f86b64ace418608158c7f16126bb070bd0128"
     },
     {
      "name": "Wurth_Infrared.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Infrared.ctrllib",
-     "size": 283150,
-     "sha256": "64c5909db0807c3ee5b840ba48e26ec736cffba81437c3a88ebe022669764f90"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Infrared.ctrllib",
+     "size": 245717,
+     "sha256": "4342fc22ebf172b3cbe6b4e8ddc55276f9de1a0b5d02be9a077df4499676cbf4"
     },
     {
      "name": "Wurth_Infrared.ctrlmodels",
@@ -1552,9 +1552,9 @@
     },
     {
      "name": "Wurth_Laser.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Laser.ctrllib",
-     "size": 8736,
-     "sha256": "be1efa316ca95d4beeedfaf630f70d1f69c4a0ac7fd8a5ce404f2c0bf1a73300"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Laser.ctrllib",
+     "size": 8149,
+     "sha256": "10018dfc066d74da17adda0dd60e2525b2ebf935fd978737ee42745ffdda36b8"
     },
     {
      "name": "Wurth_Laser.ctrlmodels",
@@ -1564,9 +1564,9 @@
     },
     {
      "name": "Wurth_Led.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Led.ctrllib",
-     "size": 1013261,
-     "sha256": "319fbbf73b1e54adbd70eef8fcbdb6fbcee6cfdb8aa2863213a371fbd0ec0def"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Led.ctrllib",
+     "size": 924819,
+     "sha256": "6303a54062de3eb7d851b3d05e0279277135bd78ce45a8b6c1922eb20845ebb7"
     },
     {
      "name": "Wurth_Led.ctrlmodels",
@@ -1576,9 +1576,9 @@
     },
     {
      "name": "Wurth_Opticalsensor.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Opticalsensor.ctrllib",
-     "size": 15065,
-     "sha256": "dcb2b2489a0a564b96bb2b4e1ee79eb212aa4facdad7902c150bc43cb5241f29"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Opticalsensor.ctrllib",
+     "size": 14076,
+     "sha256": "9b484fbefa76c6900bc2cb7fa8676cbf28fd4e5ddff39aa63b3139255157b43e"
     },
     {
      "name": "Wurth_Opticalsensor.ctrlmodels",
@@ -1588,9 +1588,9 @@
     },
     {
      "name": "Wurth_Optocoupler.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Optocoupler.ctrllib",
-     "size": 761369,
-     "sha256": "86e03c44f868a935841c17c426efa9276c8975f48000d7f81eb454f304f47846"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Optocoupler.ctrllib",
+     "size": 760185,
+     "sha256": "6e1bc567761ea3aa29a0a4512ecba0059660bd13464bdbe487da8c0afaf920ea"
     },
     {
      "name": "Wurth_Optocoupler.ctrlmodels",
@@ -1600,9 +1600,9 @@
     },
     {
      "name": "Wurth_Ultraviolet.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Ultraviolet.ctrllib",
-     "size": 37710,
-     "sha256": "c6606feef81f32f9ae54e8d8b0f7b1de64cd8585e51ef3510a0e8f0881e943b5"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Ultraviolet.ctrllib",
+     "size": 36564,
+     "sha256": "56fd5cb65c5332161a02ffd8a39fc7c9ddbdfd03ec9793c682a74afe81b7b3ed"
     },
     {
      "name": "Wurth_Ultraviolet.ctrlmodels",
@@ -1617,19 +1617,19 @@
    "title": "Würth Elektronik - power modules, radio and sensors",
    "description": "MagI³C power modules, radio modules, antennas, sensors and diodes with 3D models",
    "license": "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)",
-   "version": "2026.12.09",
+   "version": "2026.12.30",
    "files": [
     {
      "name": "License_Terms_WE_KiCad_library.pdf",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
     },
     {
      "name": "Wurth_Antenna.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Antenna.ctrllib",
-     "size": 46666,
-     "sha256": "ad88e21ace23519b2457a4199f9f180ab0d4848b0f63d11da6d067b879d3a04f"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Antenna.ctrllib",
+     "size": 46942,
+     "sha256": "f45f0a4631f48d3752b674bb5ad8199a4a3526500a00ea128ddd3f2f6a2168eb"
     },
     {
      "name": "Wurth_Antenna.ctrlmodels",
@@ -1639,9 +1639,9 @@
     },
     {
      "name": "Wurth_Diode.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Diode.ctrllib",
-     "size": 753740,
-     "sha256": "35c9a45c5bcb7b6168ea4f5a903ce19dcf08cf70c3bfd8d692f644535ff028cc"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Diode.ctrllib",
+     "size": 714596,
+     "sha256": "b93ef7b383c2fe8f973851a4bdab162a6b07a6ebf0478e60dd7002c463425aad"
     },
     {
      "name": "Wurth_Diode.ctrlmodels",
@@ -1651,9 +1651,9 @@
     },
     {
      "name": "Wurth_Magic.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Magic.ctrllib",
-     "size": 426772,
-     "sha256": "214cc0e5da08c64e5e0330fa8b906a497b983186379f1568677515c2cb0659c6"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Magic.ctrllib",
+     "size": 435061,
+     "sha256": "8fc06125fccc7fd98d96ed81817713dd97db6407aad42f60b7ef3892684df8a5"
     },
     {
      "name": "Wurth_Magic.ctrlmodels",
@@ -1663,9 +1663,9 @@
     },
     {
      "name": "Wurth_Radio.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Radio.ctrllib",
-     "size": 41742,
-     "sha256": "76fe96ecf36f4f17fe00c7b3c617cf400ee223609fa60ce2b0205570a4471a7d"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Radio.ctrllib",
+     "size": 46434,
+     "sha256": "f80458706776fbee28f8c953a70a42a534f0ea49d28b28df6a56a5fbd4170f03"
     },
     {
      "name": "Wurth_Radio.ctrlmodels",
@@ -1675,9 +1675,9 @@
     },
     {
      "name": "Wurth_Sensor.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Sensor.ctrllib",
-     "size": 65437,
-     "sha256": "07c4c3d97d5ee92f841c818ae8c04c4fbeaeb0a7081c3589411cb7f654148c9f"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Sensor.ctrllib",
+     "size": 60538,
+     "sha256": "a40d67c99a70c729d24fd311797a1a93a00bf89240a5b8e931d5a7d026c272af"
     },
     {
      "name": "Wurth_Sensor.ctrlmodels",
@@ -1692,19 +1692,19 @@
    "title": "Würth Elektronik - switches, shielding and assembly",
    "description": "Switches, shielding cabinets and assembly parts (spacers, standoffs) with 3D models",
    "license": "Würth Elektronik eiSos licence terms (License_Terms_WE_KiCad_library.pdf)",
-   "version": "2026.12.09",
+   "version": "2026.12.30",
    "files": [
     {
      "name": "License_Terms_WE_KiCad_library.pdf",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/License_Terms_WE_KiCad_library.pdf",
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/License_Terms_WE_KiCad_library.pdf",
      "size": 72932,
      "sha256": "4f83f2b1aa0344747b40570bb5b63e7fb76acffd1380bef98a47e4ff2461dd32"
     },
     {
      "name": "Wurth_Assembly.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Assembly.ctrllib",
-     "size": 2467651,
-     "sha256": "865ebda438c1c130128a615e0f85a9efc8ac5168d4713b59f7e4679a7882de65"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Assembly.ctrllib",
+     "size": 2456838,
+     "sha256": "db2ef817f6446a5e0317bae81e108b2399c30926b9792241cb918c33db9c1650"
     },
     {
      "name": "Wurth_Assembly.ctrlmodels",
@@ -1714,9 +1714,9 @@
     },
     {
      "name": "Wurth_Shielding.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Shielding.ctrllib",
-     "size": 1861054,
-     "sha256": "baed32d8770b5e6ccad64bad14ce2d4189f747e18f53c4b54e6ff801ffa1c8ad"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Shielding.ctrllib",
+     "size": 4432564,
+     "sha256": "fd1e0d0f7672d6c1b4a5c6616536344ba350c347395216ece9100da8a5d4fa1d"
     },
     {
      "name": "Wurth_Shielding.ctrlmodels",
@@ -1726,9 +1726,9 @@
     },
     {
      "name": "Wurth_Switch.ctrllib",
-     "url": "https://github.com/ctrlEDA/ctrlEDA_library/releases/download/wurth-2026.12.09/Wurth_Switch.ctrllib",
-     "size": 1636380,
-     "sha256": "e522338b59f48973e2df38929a7ff995aa37b2db46e885cf35d4e5606cbc5d5f"
+     "url": "https://raw.githubusercontent.com/ctrlEDA/ctrlEDA_library/main/packs/Wurth/Wurth_Switch.ctrllib",
+     "size": 1640033,
+     "sha256": "3713ff7543e668f7e01a792e4c7861c87b8997a37b14abee6b4c87dd303be711"
     },
     {
      "name": "Wurth_Switch.ctrlmodels",
